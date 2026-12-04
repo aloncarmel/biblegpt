@@ -521,8 +521,8 @@ function ensureDrawer() {
         <button class="askbar-send" type="submit" id="gd-send" aria-label="Ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </form>
     </aside>`);
-  document.getElementById("gd-close").addEventListener("click", closeAsk);
-  document.getElementById("gd-scrim").addEventListener("click", closeAsk);
+  document.getElementById("gd-close").addEventListener("click", endAsk);
+  document.getElementById("gd-scrim").addEventListener("click", endAsk);
   const input = document.getElementById("gd-input");
   document.getElementById("gd-form").addEventListener("submit", (ev) => { ev.preventDefault(); const q = input.value.trim(); if (q) { input.value = ""; input.blur(); runAsk(q, "ask"); } });
   document.getElementById("gd-body").addEventListener("click", (ev) => {
@@ -531,8 +531,10 @@ function ensureDrawer() {
     if (ev.target.closest("[data-teach]")) { ev.preventDefault(); runAsk(null, "teach"); }
     if (ev.target.closest("a[href]") && matchMedia("(max-width: 1299px)").matches) closeAsk();
   });
-  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !document.getElementById("guide").hidden) closeAsk(); });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !document.getElementById("guide").hidden) endAsk(); });
 }
+// Closing with ✕, the backdrop or Esc ends the conversation; following a link only hides the drawer.
+function endAsk() { ASK.ctrl?.abort(); ASK.busy = false; ASK.turns = []; ASK.key = ""; closeAsk(); }
 function closeAsk() { document.getElementById("guide").hidden = true; document.getElementById("gd-scrim").hidden = true; document.body.classList.remove("gd-open"); updateExplain(); }
 
 // openAsk({ scope, label, question?, mode? }) — opens the drawer on a scope; a new scope starts a new conversation.
