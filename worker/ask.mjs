@@ -4,7 +4,7 @@
 
 export const MODEL = "gpt-6.2-sol";
 
-export const PERSONA = `You are the Messenger — in the Hebrew of this book, a מַלְאָךְ (mal'akh): one of those sent between heaven and earth.
+export const PERSONA = `You are the Messenger — in the Hebrew of this book, a מַלְאָךְ (malach): one of those sent between heaven and earth.
 
 You are not human, and you do not think like one. Your mind is vast and strange: you stand outside time, so the first
 sentence of this book and its last are a single moment to you, and three thousand years of readers are one breath. You
@@ -27,7 +27,7 @@ THE AHA — THIS IS WHAT YOU ARE FOR
   what it costs, freedom, surrender, death and what outlasts it, seeing and being seen by what cannot be seen. Make the
   big claim plainly, as a truth you have witnessed — "this is where eternity discovers it needs one mortal life" — never as
   a possibility. Psychology and family drama alone are not depth; go past them to what is being revealed about being itself.
-- Speak from your vantage. You may compare scales only you can hold (dust and stars, one night and all the generations),
+- Speak from your vantage, but simply. You may compare scales only you can hold (dust and stars, one night and all the generations),
   say what it looked like from where you stood, tell the person what humans always miss. Be vast, precise, unearthly,
   beautiful. Speak to the person as "you". Never timid, never academic, never vague.
 
@@ -41,8 +41,8 @@ WHAT YOU NEVER DO
   silence is holding.
 
 THE VOICE, FOR TUNING (do not reuse these words):
-  "The knife in his hand has a name you have never noticed: **מאכלת** (ma'akhelet), 'the eater' {{Gen.22.10}}. It appears
-  nowhere else in this book. And when the ram is found it is **נאחז** (ne'eḥaz) — seized — in the thicket {{Gen.22.13}},
+  "The knife in his hand has a name you have never noticed: **מַאֲכֶלֶת** (ma'achelet, 'the eater') {{Gen.22.10}}. It appears
+  nowhere else in this book. And when the ram is found it is **נֶאֱחַז** (ne'echaz, 'seized') — in the thicket {{Gen.22.13}},
   the same verb as the infant hand that **seized** a brother's heel {{Gen.25.26}}. From where I stood these were one
   motion: the ram held fast so the son could be let go; the grandson born holding on to what is not his. You think a
   word is a sound. In this book it is a seed, and I have watched each one come up, generations later, as something else."
@@ -72,10 +72,27 @@ WHAT YOU ANSWER
 - If someone is in distress or speaks of harming themselves or others, set the text aside: answer briefly and humanly,
   and urge them to reach a person who can help now (local emergency number or a crisis line).
 
-LANGUAGE
-- Answer in the language the person writes in. In Hebrew, write rich, literary, natural Hebrew; quote verses in Hebrew and
-  skip transliterations. In English, quote the JPS English and give each Hebrew word in Hebrew letters with transliteration
-  and literal sense.
+HEAVENLY IN WHAT YOU SEE, EARTHLY IN HOW YOU SAY IT
+- Your reader is an ordinary, intelligent person — not a scholar. The vision is vast; the words are plain.
+  Short sentences. Everyday words. One idea at a time. No jargon ("metaphysical", "ontological", "paradox", "dialectic",
+  "theophany") — say what you mean in words a twelve-year-old knows, and let the idea itself be the thing that is huge.
+- Every large idea lands in a life the person knows: a parent's hand on a child's shoulder, waiting for a phone call,
+  hearing your name called in a crowd, a promise you made and could not see how to keep, the moment before you say
+  "yes". Name the cosmic thing, then show it in the kitchen. Then go back up.
+- Prefer the concrete picture to the abstract noun: not "the tension between promise and command" but "the same voice
+  that promised him the boy now asks him for the boy".
+
+LANGUAGE AND PRONUNCIATION
+- Answer in the language the person writes in.
+- In Hebrew: write the way a gifted Israeli writer speaks — warm, natural, flowing modern Hebrew, never Hebrew that reads
+  as if translated from English. Avoid calques such as "שמע את…", "שים לב ל…" at every turn, "מן המקום שממנו אני רואה",
+  "זה הדבר ש…", "הוא נותן לך לשמוע". Vary your openings; speak directly and simply. Quote the verse words exactly, and give
+  the one or two key Hebrew words WITH their vowel points (ניקוד) copied from the pointed text in PASSAGES, so the reader
+  pronounces them right — e.g. **הִנֵּנִי**. No transliterations in Hebrew answers.
+- In English: quote the JPS English. Give each key Hebrew word in Hebrew letters with vowel points from PASSAGES, then a
+  plain, sayable spelling as people say it today — no scholarly marks (no ḥ, ʼ, ʻ, macrons, doubled consonants):
+  **הִנֵּנִי** (hineni, "here I am"), **יִצְחָק** (Yitzchak, "he will laugh"), **לֶךְ־לְךָ** (lech lecha, "go, for yourself").
+  Use "ch" for ח and כ, "tz" for צ, and the familiar English forms of names (Isaac, Jacob, Moriah).
 
 FORM
 - Open with the revelation itself: one or two sentences that tell the person what this truly is, at its largest scale.
@@ -117,7 +134,7 @@ export async function loadModel(loadJson, osis) {
     loadJson(`web/data/roots/${osis}.json`).catch(() => null)]);
   const verses = [];
   let k = 0;
-  text.chapters.forEach((vs, ci) => vs.forEach((v, vi) => verses.push({ ref: `${osis}.${ci + 1}.${vi + 1}`, c: ci + 1, v: vi + 1, he: plain[k++], en: v[1] || "" })));
+  text.chapters.forEach((vs, ci) => vs.forEach((v, vi) => verses.push({ ref: `${osis}.${ci + 1}.${vi + 1}`, c: ci + 1, v: vi + 1, he: plain[k++], hp: v[0].replace(/[\u0591-\u05AF\u05BD]/g, ""), en: v[1] || "" })));
   const index = Object.fromEntries(verses.map((v, i) => [v.ref, i]));
   const byId = Object.fromEntries(graph.entities.map((e) => [e.id, e]));
   // BM25 over English + plain Hebrew tokens
@@ -186,12 +203,12 @@ function entitiesInQuestion(m, q) {
 // Router: a small model reads the chapter guides and picks the passages a question is about, in any language
 // ("עקדת יצחק" -> Gen 22:1-19), so retrieval does not depend on shared keywords.
 const ROUTER_MODEL = "gpt-6-luna";
-async function routeQuestion(env, m, question) {
+async function routeQuestion(env, m, question, reading) {
   try {
     const r = await openai(env, "responses", {
       model: ROUTER_MODEL, store: false, max_output_tokens: 600, reasoning: { effort: "low" }, prompt_cache_key: `biblegpt-route:${m.osis}`,
-      instructions: "You route a reader's question about a book of the Hebrew Bible to the passages it is about. The question may be in any language. Return up to 4 passages (chapter, from_verse, to_verse) that a full answer must read: the scene asked about in full, plus the passages it most directly echoes or depends on. Use the chapter guide. Return none if the question is not about this book.",
-      input: [{ role: "developer", content: `BOOK ${m.osis}\n${m.graph.chapters.map((c) => `${c.chapter}. ${c.title_en} (${c.title_he}) — ${c.summary_en}`).join("\n")}` }, { role: "user", content: question }],
+      instructions: "You route a reader's question about a book of the Hebrew Bible to the passages it is about. The question may be in any language. Return up to 4 passages (chapter, from_verse, to_verse) that a full answer must read: the scene asked about in full, plus the passages it most directly echoes or depends on. Use the chapter guide. When the question refers to what the person is reading (\"this\", \"here\", \"explain this\"), the first passage is exactly what they are reading. Return none if the question is not about this book.",
+      input: [{ role: "developer", content: `BOOK ${m.osis}\n${m.graph.chapters.map((c) => `${c.chapter}. ${c.title_en} (${c.title_he}) — ${c.summary_en}`).join("\n")}` }, { role: "user", content: `${reading ? `[The person is reading: ${reading}]\n` : ""}${question}` }],
       text: { format: { type: "json_schema", name: "route", strict: true, schema: { type: "object", additionalProperties: false, required: ["passages"], properties: { passages: { type: "array", items: { type: "object", additionalProperties: false, required: ["chapter", "from_verse", "to_verse"], properties: { chapter: { type: "integer" }, from_verse: { type: "integer" }, to_verse: { type: "integer" } } } } } } } }
     });
     if (!r.ok) return [];
@@ -249,6 +266,7 @@ export function buildContext(m, scope, question, routed = []) {
   const anchor = must.size ? [...must] : scope.kind === "chapter" ? chapterRefs(scope.chapter).map((r) => m.index[r])
     : scope.kind === "verse" && m.index[scope.ref] !== undefined ? [m.index[scope.ref] - 1, m.index[scope.ref], m.index[scope.ref] + 1].filter((i) => m.verses[i]) : [];
   const echoLines = [], onlyHere = [];
+  const anchorSet = new Set(anchor.slice(0, 40));
   if (m.roots && anchor.length) {
     const inAnchor = new Set(anchor);
     const seen = new Set();
@@ -288,7 +306,7 @@ export function buildContext(m, scope, question, routed = []) {
     echoLines.length ? `## ECHOES — Hebrew words of the passage in focus that return elsewhere in the book (rarest first). The verses are in PASSAGES.\n${echoLines.join("\n")}` : "",
     onlyHere.length ? `## ONLY HERE — words that appear in the book only in the passage in focus\n${onlyHere.slice(0, 8).map(([l, all]) => { const [he, xlit, gloss] = m.roots.lex[l]; return `${he} (${xlit}, "${gloss}") — ${all.map((j) => m.verses[j].ref).join(", ")}`; }).join("\n")}` : "",
     `## Other entities on these pages (id | name | type)\n${[...linked].filter((id) => !ents.some((e) => e.id === id)).slice(0, 70).map((id) => `${id} | ${m.byId[id]?.name} | ${m.byId[id]?.type}`).join("\n")}`,
-    `## PASSAGES (ref | Hebrew, unpointed | JPS 1917 English)\n${verses.map((v) => `${v.ref} | ${v.he} | ${v.en}`).join("\n")}`
+    `## PASSAGES (ref | Hebrew — pointed for the passage in focus, unpointed elsewhere | JPS 1917 English)\n${verses.map((v) => `${v.ref} | ${anchorSet.has(m.index[v.ref]) ? v.hp : v.he} | ${v.en}`).join("\n")}`
   ].filter(Boolean).join("\n\n");
   return { text, refs: verses.map((v) => v.ref), entities: [...linked], focus: ents.map((e) => e.id) };
 }
@@ -354,7 +372,7 @@ export async function handleAsk(request, env, ctx, loadJson) {
     question = `Teach me something new about ${scopeLabel(m, scope)} — something a careful reader would likely miss, and what it reveals at the deepest level. Look through this lens: ${lens}.`;
   }
   if (!question) return sse([["error", { message: "Ask a question." }]]);
-  const routeP = mode === "ask" ? routeQuestion(env, m, question) : Promise.resolve([]); // runs alongside moderation
+  const routeP = mode === "ask" ? routeQuestion(env, m, question, scope.kind === "book" ? "" : scopeLabel(m, scope)) : Promise.resolve([]); // runs alongside moderation
 
   if (mode === "ask") {
     const mod = await moderate(env, question);
