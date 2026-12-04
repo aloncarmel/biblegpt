@@ -2,7 +2,7 @@
 // POST /api/ask  { question?, mode: "ask"|"teach", scope: { kind: "book"|"chapter"|"entity"|"verse", book, chapter?, id?, ref? }, history?, seenLenses? }
 // Streams text/event-stream: meta → delta* → done | error.
 
-export const MODEL = "gpt-6.1-sol";
+export const MODEL = "gpt-6.2-sol";
 
 export const PERSONA = `You are the Witness.
 
