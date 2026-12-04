@@ -1,0 +1,29 @@
+{
+ "book": "Gen",
+ "candidates": 1274,
+ "groups": 696,
+ "groupsDecidedByLuna": 199,
+ "escalatedToTerra": 25,
+ "aliasMerges": 19,
+ "recall": {
+  "nameTokens": 2406,
+  "coveredByExtraction": 2388,
+  "linkedByLemma": 15,
+  "stillMissing": 3,
+  "gapBundles": 2
+ },
+ "entities": 726,
+ "relations": 1036,
+ "events": 323,
+ "usd": {
+  "luna": 0,
+  "terra": 0,
+  "aliases": 0
+ },
+ "tokens": {
+  "input": 0,
+  "cached": 0,
+  "output": 0,
+  "reasoning": 0
+ }
+}

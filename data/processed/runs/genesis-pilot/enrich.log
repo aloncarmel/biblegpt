@@ -1,0 +1,13 @@
+cards 726/726  (spent $0.223)
+chapters 50/50  (spent $0.291)
+{
+  book: 'Gen',
+  refused: [],
+  cards: 726,
+  chapters: 50,
+  usd: {
+    cards: 0.010443064999999996,
+    chapters: 0.06809704999999999,
+    intro: 0.0041055
+  }
+}

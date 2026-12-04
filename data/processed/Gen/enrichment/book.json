@@ -1,0 +1,30 @@
+{
+ "book": "Gen",
+ "intro_en": "Genesis begins with God’s creation of the world and humankind, followed by life outside Eden, the flood, and the scattering of peoples at Babel. God calls Abraham and promises him descendants and land.\n\nThe story follows Abraham’s family through Isaac and Jacob. Jacob’s son Joseph is sold into Egypt, where he rises to power and is reunited with his brothers during a famine. Jacob’s family settles in Egypt, while looking toward the land God promised them.",
+ "sections": [
+  {
+   "title_en": "Creation, the Flood, and Babel",
+   "title_he": "הבריאה, המבול ומגדל בבל",
+   "start_chapter": 1,
+   "end_chapter": 11
+  },
+  {
+   "title_en": "Abraham and Sarah",
+   "title_he": "אברהם ושרה",
+   "start_chapter": 12,
+   "end_chapter": 24
+  },
+  {
+   "title_en": "Isaac, Jacob, and Esau",
+   "title_he": "יצחק, יעקב ועשו",
+   "start_chapter": 25,
+   "end_chapter": 36
+  },
+  {
+   "title_en": "Joseph and His Brothers",
+   "title_he": "יוסף ואחיו",
+   "start_chapter": 37,
+   "end_chapter": 50
+  }
+ ]
+}

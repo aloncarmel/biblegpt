@@ -1,0 +1,4745 @@
+{
+ "decisions": {
+  "god|deity": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b1:god_אלהים",
+      "b3:god_elohim",
+      "b4:god_elohim",
+      "b6:god_אלהים",
+      "b11:god_elohim",
+      "b12:god_אלהים",
+      "b13:god",
+      "b14:god_elohim",
+      "b16:god",
+      "b18:god",
+      "b19:god",
+      "b20:god_אלהים",
+      "b21:god",
+      "b22:god",
+      "b23:god_אלהים",
+      "b24:god_אלהים",
+      "b28:god",
+      "b29:god",
+      "b30:god",
+      "b31:god",
+      "b32:god",
+      "b33:god",
+      "b36:god_eloheim",
+      "b37:god",
+      "b1006:god"
+     ],
+     "name_en": "God",
+     "confidence": "high",
+     "reason": "The passages use אלהים for the same deity throughout Genesis; b32 and b1006 both refer to the deity in Genesis 44:16."
+    }
+   ]
+  },
+  "earth|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b1:earth",
+      "b4:earth",
+      "b6:earth"
+     ],
+     "name_en": "earth",
+     "confidence": "high",
+     "reason": "All refer to the same earth or ground; the differing Hebrew forms and contexts do not indicate distinct places."
+    }
+   ]
+  },
+  "birds|animal": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b1:birds",
+       "b5:birds"
+      ],
+      "name_en": "birds",
+      "confidence": "medium",
+      "reason": "The creation account and ark account refer to birds as the same broad animal kind."
+     },
+     {
+      "members": [
+       "b29:birds"
+      ],
+      "name_en": "birds in the baker’s dream",
+      "confidence": "high",
+      "reason": "These are the particular birds in the dream, distinct from the generic birds in creation and the ark account."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b1:birds"
+     ],
+     "name_en": "birds of creation",
+     "confidence": "high",
+     "reason": "The birds created in Genesis 1."
+    },
+    {
+     "members": [
+      "b5:birds"
+     ],
+     "name_en": "birds of the ark",
+     "confidence": "high",
+     "reason": "The birds taken into Noah’s ark."
+    },
+    {
+     "members": [
+      "b29:birds"
+     ],
+     "name_en": "birds in the baker’s dream",
+     "confidence": "high",
+     "reason": "Birds associated with the baker’s dream and its interpretation."
+    }
+   ]
+  },
+  "creeping things|animal": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b1:creeping_things",
+       "b5:creeping_things"
+      ],
+      "name_en": "creeping things",
+      "confidence": "medium",
+      "reason": "Both passages refer to the same broad class of creatures that move along the ground."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b1:creeping_things"
+     ],
+     "name_en": "creeping things",
+     "confidence": "medium",
+     "reason": "Creatures described at creation; not identified as the same animals in Noah's time."
+    },
+    {
+     "members": [
+      "b5:creeping_things"
+     ],
+     "name_en": "creeping things",
+     "confidence": "medium",
+     "reason": "Creatures described during the flood, including those entering the ark."
+    }
+   ]
+  },
+  "H3068|deity": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b2:yahweh",
+      "b3:yahweh",
+      "b4:yahweh",
+      "b5:yahweh",
+      "b6:yahweh",
+      "b7:yahweh",
+      "b8:yahweh",
+      "b9:yahweh",
+      "b10:yahweh",
+      "b11:yahweh",
+      "b12:yahweh",
+      "b13:yahweh",
+      "b14:yhwh",
+      "b15:yahweh",
+      "b16:yahweh",
+      "b17:yahweh",
+      "b18:yahweh",
+      "b19:yahweh",
+      "b20:yahweh",
+      "b21:yhwh",
+      "b22:yahweh",
+      "b27:yahweh",
+      "b28:yahweh",
+      "b36:yhwh",
+      "b1001:yahweh",
+      "b1003:yahweh"
+     ],
+     "name_en": "the LORD",
+     "confidence": "high",
+     "reason": "These mentions all name יהוה, the same deity throughout Genesis; the differing episodes and descriptors do not indicate different deities."
+    }
+   ]
+  },
+  "H121|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b2:adam",
+      "b3:adam"
+     ],
+     "name_en": "Adam",
+     "confidence": "high",
+     "reason": "Both mentions identify the first man, husband of Eve and father of Seth."
+    }
+   ]
+  },
+  "H5731|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b2:eden",
+      "b3:eden"
+     ],
+     "name_en": "Eden",
+     "confidence": "high",
+     "reason": "Both references identify Eden, the region of the garden; Genesis 4:16 locates Nod east of it."
+    }
+   ]
+  },
+  "H2341|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b2:havilah"
+      ],
+      "name_en": "Havilah",
+      "confidence": "medium",
+      "reason": "A land described by the Pishon’s course."
+     },
+     {
+      "members": [
+       "b6:havilah"
+      ],
+      "name_en": "Havilah",
+      "confidence": "high",
+      "reason": "This is Cush’s son, a person rather than a place."
+     },
+     {
+      "members": [
+       "b16:havilah"
+      ],
+      "name_en": "Havilah",
+      "confidence": "medium",
+      "reason": "A land marking the extent of Ishmael’s descendants; the text does not establish that it is the land in Genesis 2."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b2:havilah",
+      "b16:havilah"
+     ],
+     "name_en": "Havilah",
+     "confidence": "medium",
+     "reason": "Both refer to a land named Havilah; the text does not clearly distinguish them."
+    },
+    {
+     "members": [
+      "b6:havilah"
+     ],
+     "name_en": "Havilah",
+     "confidence": "high",
+     "reason": "A son of Cush, distinct from the land."
+    }
+   ]
+  },
+  "H3568|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b2:cush"
+      ],
+      "name_en": "Cush",
+      "confidence": "medium",
+      "reason": "A land associated with the Gihon."
+     },
+     {
+      "members": [
+       "b6:cush"
+      ],
+      "name_en": "Cush",
+      "confidence": "high",
+      "reason": "A person, son of Ham and father of the listed descendants."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b2:cush"
+     ],
+     "name_en": "Cush",
+     "confidence": "high",
+     "reason": "Land circled by the Gihon."
+    },
+    {
+     "members": [
+      "b6:cush"
+     ],
+     "name_en": "Cush",
+     "confidence": "high",
+     "reason": "Son of Ham and father of Nimrod."
+    }
+   ]
+  },
+  "H6578|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b2:euphrates",
+      "b9:euphrates"
+     ],
+     "name_en": "Euphrates",
+     "confidence": "high",
+     "reason": "Both references name the Euphrates River."
+    }
+   ]
+  },
+  "H2332|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b2:woman_eve",
+      "b3:eve"
+     ],
+     "name_en": "Eve",
+     "confidence": "high",
+     "reason": "Both references describe Adam’s wife and mother of the living."
+    }
+   ]
+  },
+  "H2585|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b3:enoch_cain_line"
+     ],
+     "name_en": "Enoch",
+     "confidence": "high",
+     "reason": "Son of Cain."
+    },
+    {
+     "members": [
+      "b3:enoch_seth_line"
+     ],
+     "name_en": "Enoch",
+     "confidence": "high",
+     "reason": "Son of Jared in Seth’s genealogy."
+    },
+    {
+     "members": [
+      "b16:hanoch"
+     ],
+     "name_en": "Hanoch",
+     "confidence": "high",
+     "reason": "Son of Midian."
+    },
+    {
+     "members": [
+      "b34:hanoch"
+     ],
+     "name_en": "Hanoch",
+     "confidence": "high",
+     "reason": "Son of Reuben."
+    }
+   ]
+  },
+  "city|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b3:cains_city"
+      ],
+      "name_en": "Cain’s city",
+      "confidence": "high",
+      "reason": "The city Cain built and named after his son."
+     },
+     {
+      "members": [
+       "b7:babel_city"
+      ],
+      "name_en": "Babel",
+      "confidence": "high",
+      "reason": "The city built by the people and later called Babel."
+     },
+     {
+      "members": [
+       "b11:city_of_refuge"
+      ],
+      "name_en": "Zoar",
+      "confidence": "high",
+      "reason": "The nearby small city Lot asks to flee to."
+     },
+     {
+      "members": [
+       "b32:city"
+      ],
+      "name_en": "The city",
+      "confidence": "medium",
+      "reason": "The city in the brothers’ departure and return narrative; it is distinct from the specifically identified cities above."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b3:cains_city"
+     ],
+     "name_en": "Enoch",
+     "confidence": "high",
+     "reason": "Cain named the city after his son."
+    },
+    {
+     "members": [
+      "b7:babel_city"
+     ],
+     "name_en": "Babel",
+     "confidence": "high",
+     "reason": "The city built by the people was called Babel."
+    },
+    {
+     "members": [
+      "b11:city_of_refuge"
+     ],
+     "name_en": "Zoar",
+     "confidence": "high",
+     "reason": "Lot fled to this city."
+    },
+    {
+     "members": [
+      "b32:city"
+     ],
+     "name_en": "the city",
+     "confidence": "high",
+     "reason": "The unnamed Egyptian city where Joseph met his brothers."
+    }
+   ]
+  },
+  "H3929|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b3:lamech_cain_line"
+     ],
+     "name_en": "Lamech",
+     "confidence": "high",
+     "reason": "Son of Methushael and husband of Adah and Zillah."
+    },
+    {
+     "members": [
+      "b3:lamech_seth_line",
+      "b4:lamech"
+     ],
+     "name_en": "Lamech",
+     "confidence": "high",
+     "reason": "The genealogy’s Lamech, son of Methuselah and father of Noah; the references describe the same person."
+    }
+   ]
+  },
+  "H5711|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b3:adah"
+     ],
+     "name_en": "Adah",
+     "confidence": "high",
+     "reason": "Wife of Lamech in Cain’s line."
+    },
+    {
+     "members": [
+      "b24:adah",
+      "b1005:adah"
+     ],
+     "name_en": "Adah",
+     "confidence": "high",
+     "reason": "Esau’s wife and mother of Eliphaz; both mentions refer to her."
+    }
+   ]
+  },
+  "H5146|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:noah",
+      "b5:noah",
+      "b6:noah",
+      "b7:noah"
+     ],
+     "name_en": "Noah",
+     "confidence": "high",
+     "reason": "All references concern the same Noah, from his genealogy and ark narrative through his descendants."
+    }
+   ]
+  },
+  "H8035|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:shem",
+      "b5:shem",
+      "b6:sheம்",
+      "b7:shem"
+     ],
+     "name_en": "Shem",
+     "confidence": "high",
+     "reason": "All references concern Noah’s son Shem."
+    }
+   ]
+  },
+  "H2526|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:ham",
+      "b5:ham",
+      "b6:ham",
+      "b7:ham"
+     ],
+     "name_en": "Ham",
+     "confidence": "high",
+     "reason": "All references concern Noah’s son Ham, father of Canaan."
+    }
+   ]
+  },
+  "H3315|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:japheth",
+      "b5:japheth",
+      "b6:japheth",
+      "b7:japheth"
+     ],
+     "name_en": "Japheth",
+     "confidence": "high",
+     "reason": "All references concern Noah’s son Japheth."
+    }
+   ]
+  },
+  "ark|object": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:ark",
+      "b5:ark"
+     ],
+     "name_en": "Noah’s ark",
+     "confidence": "high",
+     "reason": "The commanded vessel and the vessel Noah later built and entered are the same ark."
+    }
+   ]
+  },
+  "noah's sons|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:noah_sons",
+      "b6:noahs_sons"
+     ],
+     "name_en": "Noah’s sons",
+     "confidence": "high",
+     "reason": "Both references mean Shem, Ham, and Japheth."
+    }
+   ]
+  },
+  "noah's wife|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:noah_wife",
+      "b6:noahs_wife"
+     ],
+     "name_en": "Noah’s wife",
+     "confidence": "high",
+     "reason": "The wife instructed to enter the ark is the one who leaves it."
+    }
+   ]
+  },
+  "noah's sons' wives|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:sons_wives",
+      "b6:sons_wives"
+     ],
+     "name_en": "Noah’s sons’ wives",
+     "confidence": "high",
+     "reason": "The wives instructed to enter the ark are the ones who leave it."
+    }
+   ]
+  },
+  "living creatures|animal": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:animals",
+      "b6:living_creatures"
+     ],
+     "name_en": "Living creatures",
+     "confidence": "high",
+     "reason": "The creatures brought into the ark are those that leave it and are included in the covenant."
+    }
+   ]
+  },
+  "flood|object": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b4:flood",
+      "b5:flood"
+     ],
+     "name_en": "The flood",
+     "confidence": "high",
+     "reason": "Both references concern the flood God brought in Noah’s time."
+    }
+   ]
+  },
+  "altar|object": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:altar"
+     ],
+     "name_en": "Noah’s altar",
+     "confidence": "high",
+     "reason": "Built by Noah after leaving the ark."
+    },
+    {
+     "members": [
+      "b14:altar"
+     ],
+     "name_en": "Abraham’s altar",
+     "confidence": "high",
+     "reason": "Built by Abraham at the place of the offering."
+    },
+    {
+     "members": [
+      "b17:altar_isaac"
+     ],
+     "name_en": "Isaac’s altar",
+     "confidence": "high",
+     "reason": "Built by Isaac at Beer-sheba."
+    },
+    {
+     "members": [
+      "b23:altar_shechem"
+     ],
+     "name_en": "Jacob’s altar at Shechem",
+     "confidence": "high",
+     "reason": "Erected by Jacob and named El-elohe-Israel."
+    },
+    {
+     "members": [
+      "b23:altar_bethel"
+     ],
+     "name_en": "Jacob’s altar at Beth-el",
+     "confidence": "high",
+     "reason": "Built by Jacob at El-beth-el, a separate occasion and place from the Shechem altar."
+    }
+   ]
+  },
+  "H3667|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:canaan_person",
+      "b7:canaan_person"
+     ],
+     "name_en": "Canaan",
+     "confidence": "high",
+     "reason": "Both references concern Ham’s son Canaan, cursed by Noah and later listed as father of Sidon and Heth."
+    }
+   ]
+  },
+  "tent|object": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:tent"
+     ],
+     "name_en": "Noah’s tent",
+     "confidence": "high",
+     "reason": "The tent belongs to Noah’s episode."
+    },
+    {
+     "members": [
+      "b11:tent"
+     ],
+     "name_en": "Abraham and Sarah’s tent",
+     "confidence": "high",
+     "reason": "The tent is in Abraham and Sarah’s camp."
+    }
+   ]
+  },
+  "H4714|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:mizraim"
+     ],
+     "name_en": "Mizraim",
+     "confidence": "high",
+     "reason": "Mizraim is Ham’s son and the ancestor of the listed peoples."
+    },
+    {
+     "members": [
+      "b8:egypt",
+      "b9:egypt",
+      "b13:egypt",
+      "b16:egypt",
+      "b26:egypt",
+      "b29:egypt",
+      "b30:egypt_land",
+      "b31:egypt",
+      "b33:egypt",
+      "b34:egypt",
+      "b35:egypt",
+      "b35:egypt_land",
+      "b36:egypt",
+      "b37:egypt",
+      "b1003:egypt",
+      "b1007:egypt"
+     ],
+     "name_en": "Egypt",
+     "confidence": "high",
+     "reason": "These references describe the same land of Egypt in different episodes."
+    }
+   ]
+  },
+  "H5248|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:nimrod",
+      "b1001:nimrod"
+     ],
+     "name_en": "Nimrod",
+     "confidence": "high",
+     "reason": "Both entries describe the same mighty hunter and ruler."
+    }
+   ]
+  },
+  "H894|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:babel",
+      "b7:babel",
+      "b1001:babel"
+     ],
+     "name_en": "Babel",
+     "confidence": "high",
+     "reason": "The city in Nimrod’s kingdom is the same Babel where languages were confused."
+    }
+   ]
+  },
+  "H751|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:erech",
+      "b1001:erech"
+     ],
+     "name_en": "Erech",
+     "confidence": "high",
+     "reason": "Both entries refer to the city in Nimrod’s kingdom."
+    }
+   ]
+  },
+  "H390|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:accad",
+      "b1001:accad"
+     ],
+     "name_en": "Accad",
+     "confidence": "high",
+     "reason": "Both entries refer to the city in Nimrod’s kingdom."
+    }
+   ]
+  },
+  "H3641|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:calneh",
+      "b1001:calneh"
+     ],
+     "name_en": "Calneh",
+     "confidence": "high",
+     "reason": "Both entries refer to the city in Nimrod’s kingdom."
+    }
+   ]
+  },
+  "H8152|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:shinar",
+      "b7:shinar",
+      "b9:shinar",
+      "b1001:shinar"
+     ],
+     "name_en": "Shinar",
+     "confidence": "high",
+     "reason": "All references identify the same land or kingdom."
+    }
+   ]
+  },
+  "H804|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b6:asshur",
+       "b1001:asshur"
+      ],
+      "name_en": "Asshur, builder of cities",
+      "confidence": "medium",
+      "reason": "Both describe the figure who went out from the land and built cities."
+     },
+     {
+      "members": [
+       "b7:asshur"
+      ],
+      "name_en": "Asshur, son of Shem",
+      "confidence": "high",
+      "reason": "This is the separately listed son of Shem, distinct from the city-builder."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b6:asshur",
+      "b7:asshur",
+      "b1001:asshur"
+     ],
+     "name_en": "Asshur",
+     "confidence": "medium",
+     "reason": "The two city-builder mentions are identical; the identification with Shem’s son is plausible but not explicit."
+    }
+   ]
+  },
+  "H5210|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:nineveh",
+      "b1001:nineveh"
+     ],
+     "name_en": "Nineveh",
+     "confidence": "high",
+     "reason": "Both entries refer to the city built by Asshur."
+    }
+   ]
+  },
+  "H3625|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:calah",
+      "b1001:calah"
+     ],
+     "name_en": "Calah",
+     "confidence": "high",
+     "reason": "Both entries refer to the city built by Asshur."
+    }
+   ]
+  },
+  "H7449|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:resen",
+      "b1001:resen"
+     ],
+     "name_en": "Resen",
+     "confidence": "high",
+     "reason": "Both entries refer to the city between Nineveh and Calah."
+    }
+   ]
+  },
+  "H5892|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b6:ai",
+       "b1001:ai"
+      ],
+      "name_en": "Ai (tokenized city-name element)",
+      "confidence": "low",
+      "reason": "Both records reflect the same Hebrew token in Rehoboth-ir; the token means “city” and is not a separate place here."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b6:ai",
+      "b1001:ai"
+     ],
+     "name_en": "Rehoboth-ir",
+     "confidence": "high",
+     "reason": "Both refer to the same עיר token in Rehoboth-ir (Genesis 10:11), not the place Ai."
+    }
+   ]
+  },
+  "ludim|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:ludim",
+      "b1001:ludim"
+     ],
+     "name_en": "Ludim",
+     "confidence": "high",
+     "reason": "Both entries identify the people descended from Mizraim."
+    }
+   ]
+  },
+  "anamim|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:anamim",
+      "b1001:anamim"
+     ],
+     "name_en": "Anamim",
+     "confidence": "high",
+     "reason": "Both entries identify the people descended from Mizraim."
+    }
+   ]
+  },
+  "lehabim|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:lehabim",
+      "b1001:lehabim"
+     ],
+     "name_en": "Lehabim",
+     "confidence": "high",
+     "reason": "Both entries identify the people descended from Mizraim."
+    }
+   ]
+  },
+  "naphtuhim|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:naphtuhim",
+      "b1001:naphtuhim"
+     ],
+     "name_en": "Naphtuhim",
+     "confidence": "high",
+     "reason": "Both entries identify the people descended from Mizraim."
+    }
+   ]
+  },
+  "philistines|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b6:philistines",
+      "b13:phil,”istine_people",
+      "b17:people_philistines"
+     ],
+     "name_en": "Philistines",
+     "confidence": "high",
+     "reason": "All references identify the Philistine people, including their later encounters with Abraham and Isaac."
+    }
+   ]
+  },
+  "H6721|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b7:sidon"
+      ],
+      "name_en": "Sidon, son of Canaan",
+      "confidence": "high",
+      "reason": "This reference identifies Canaan’s firstborn, a person."
+     },
+     {
+      "members": [
+       "b36:sidon"
+      ],
+      "name_en": "Sidon",
+      "confidence": "medium",
+      "reason": "This is the place named in Zebulun’s boundary description; it is not the person."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b7:sidon"
+     ],
+     "name_en": "Sidon",
+     "confidence": "high",
+     "reason": "Canaan’s firstborn; the boundary reference also uses the place name."
+    },
+    {
+     "members": [
+      "b36:sidon"
+     ],
+     "name_en": "Sidon",
+     "confidence": "high",
+     "reason": "The place near Zebulun, distinct from Canaan’s son."
+    }
+   ]
+  },
+  "H2845|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:heth"
+     ],
+     "name_en": "Heth",
+     "confidence": "high",
+     "reason": "Heth is identified as a son of Canaan."
+    },
+    {
+     "members": [
+      "b14:children_of_heth",
+      "b16:heth",
+      "b18:heth",
+      "b37:heth_people"
+     ],
+     "name_en": "Hethites (people)",
+     "confidence": "high",
+     "reason": "These references describe the same people among whom Abraham lived and from whom land was purchased, and whose daughters Rebekah feared."
+    }
+   ]
+  },
+  "jebusite|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:jebusite",
+      "b9:jebusites"
+     ],
+     "name_en": "Jebusites",
+     "confidence": "high",
+     "reason": "Both refer to the Jebusite people."
+    }
+   ]
+  },
+  "amorite|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:amorite",
+      "b36:amorite"
+     ],
+     "name_en": "Amorites",
+     "confidence": "high",
+     "reason": "Both refer to the Amorite people."
+    }
+   ]
+  },
+  "girgashite|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:girgashite",
+      "b9:gir gashites"
+     ],
+     "name_en": "Girgashites",
+     "confidence": "high",
+     "reason": "Both refer to the Girgashite people."
+    }
+   ]
+  },
+  "hivite|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:hivite",
+      "b24:hivites"
+     ],
+     "name_en": "Hivites",
+     "confidence": "high",
+     "reason": "Both refer to the Hivite people."
+    }
+   ]
+  },
+  "canaanites|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:canaanites",
+      "b8:canaanites",
+      "b15:canaanites",
+      "b23:canaanites",
+      "b37:canaanites"
+     ],
+     "name_en": "Canaanites",
+     "confidence": "high",
+     "reason": "These references describe the Canaanite people inhabiting or associated with the land."
+    }
+   ]
+  },
+  "H6017|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:gomorrah",
+      "b8:gomorrah",
+      "b9:gomorrah",
+      "b11:gomorrah",
+      "b1003:gomorrah"
+     ],
+     "name_en": "Gomorrah",
+     "confidence": "high",
+     "reason": "All references identify the same city, including its border location, king, and destruction."
+    }
+   ]
+  },
+  "H126|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:admah",
+      "b9:admah"
+     ],
+     "name_en": "Admah",
+     "confidence": "high",
+     "reason": "Both references identify the same city."
+    }
+   ]
+  },
+  "H6636|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:zeboiim",
+      "b9:zeboiim"
+     ],
+     "name_en": "Zeboiim",
+     "confidence": "high",
+     "reason": "Both references identify the same city."
+    }
+   ]
+  },
+  "H5677|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:eber",
+      "b1002:eber"
+     ],
+     "name_en": "Eber",
+     "confidence": "high",
+     "reason": "Both are the ancestor Eber, father of Peleg."
+    }
+   ]
+  },
+  "H758|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:aram_person"
+     ],
+     "name_en": "Aram",
+     "confidence": "high",
+     "reason": "This Aram is Shem’s son and father of Uz, Hul, Gether, and Mash."
+    },
+    {
+     "members": [
+      "b14:aram"
+     ],
+     "name_en": "Aram",
+     "confidence": "high",
+     "reason": "This Aram is the son of Kemuel, in Nahor’s genealogy."
+    }
+   ]
+  },
+  "H5780|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:uz"
+     ],
+     "name_en": "Uz",
+     "confidence": "high",
+     "reason": "This Uz is Aram’s son."
+    },
+    {
+     "members": [
+      "b14:uz"
+     ],
+     "name_en": "Uz",
+     "confidence": "high",
+     "reason": "This Uz is Nahor and Milcah’s firstborn son."
+    },
+    {
+     "members": [
+      "b24:uz"
+     ],
+     "name_en": "Uz",
+     "confidence": "high",
+     "reason": "This Uz is Dishan’s son."
+    }
+   ]
+  },
+  "H6389|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:peleg",
+      "b1002:peleg"
+     ],
+     "name_en": "Peleg",
+     "confidence": "high",
+     "reason": "Both references describe Eber’s son and Reu’s father."
+    }
+   ]
+  },
+  "H7614|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:sheba"
+     ],
+     "name_en": "Sheba",
+     "confidence": "high",
+     "reason": "This Sheba is Joktan’s son."
+    },
+    {
+     "members": [
+      "b16:sheba"
+     ],
+     "name_en": "Sheba",
+     "confidence": "high",
+     "reason": "This Sheba is Jokshan’s son."
+    }
+   ]
+  },
+  "H3103|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:jobab"
+     ],
+     "name_en": "Jobab",
+     "confidence": "high",
+     "reason": "This Jobab is Joktan’s son."
+    },
+    {
+     "members": [
+      "b25:jobab"
+     ],
+     "name_en": "Jobab",
+     "confidence": "high",
+     "reason": "This Jobab is Zerah’s son and an Edomite king."
+    }
+   ]
+  },
+  "people|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:builders"
+     ],
+     "name_en": "People of Babel",
+     "confidence": "high",
+     "reason": "This is the collective that journeyed, settled, and built the city and tower."
+    },
+    {
+     "members": [
+      "b17:all_people"
+     ],
+     "name_en": "Abimelech’s people",
+     "confidence": "high",
+     "reason": "These are the people whom Abimelech warned not to touch Isaac or his wife."
+    }
+   ]
+  },
+  "H218|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:ur",
+      "b9:ur"
+     ],
+     "name_en": "Ur of the Chaldeans",
+     "confidence": "high",
+     "reason": "Both references identify the same place of origin associated with Abram’s family."
+    }
+   ]
+  },
+  "H3778|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:chaldeans",
+      "b9:chaldeans"
+     ],
+     "name_en": "Chaldeans",
+     "confidence": "high",
+     "reason": "Both references identify the people associated with Ur."
+    }
+   ]
+  },
+  "H3667|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b7:canaan_land",
+       "b8:canaan",
+       "b10:canaan",
+       "b14:canaan",
+       "b20:canaan",
+       "b23:canaan",
+       "b24:canaan",
+       "b26:canaan",
+       "b30:canaan",
+       "b31:canaan",
+       "b32:canaan",
+       "b33:canaan",
+       "b34:canaan",
+       "b35:canaan",
+       "b36:canaan",
+       "b37:canaan",
+       "b1003:canaan",
+       "b1007:canaan"
+      ],
+      "name_en": "Canaan",
+      "confidence": "high",
+      "reason": "All these references denote the land of Canaan; the differing events and visits do not indicate different places."
+     },
+     {
+      "members": [
+       "b18:canaan",
+       "b24:canaanites"
+      ],
+      "name_en": "Canaanites",
+      "confidence": "medium",
+      "reason": "These references use the people designation for Canaan’s inhabitants, including the Canaanites whose daughters were taken as wives."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b7:canaan_land",
+      "b8:canaan",
+      "b10:canaan",
+      "b14:canaan",
+      "b20:canaan",
+      "b23:canaan",
+      "b24:canaan",
+      "b26:canaan",
+      "b30:canaan",
+      "b31:canaan",
+      "b32:canaan",
+      "b33:canaan",
+      "b34:canaan",
+      "b35:canaan",
+      "b36:canaan",
+      "b37:canaan",
+      "b1003:canaan",
+      "b1007:canaan"
+     ],
+     "name_en": "Canaan",
+     "confidence": "high",
+     "reason": "All refer to the land of Canaan."
+    },
+    {
+     "members": [
+      "b18:canaan",
+      "b24:canaanites"
+     ],
+     "name_en": "Canaanites",
+     "confidence": "high",
+     "reason": "Both refer to the people of Canaan."
+    }
+   ]
+  },
+  "H2771|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:haran_place",
+      "b8:haran",
+      "b19:haran"
+     ],
+     "name_en": "Haran",
+     "confidence": "high",
+     "reason": "All refer to the same place in Mesopotamia, associated with Terah’s household and later journeys."
+    }
+   ]
+  },
+  "H8646|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:terah",
+      "b1002:terah"
+     ],
+     "name_en": "Terah",
+     "confidence": "high",
+     "reason": "Both are Abram’s father; the references describe the same person."
+    }
+   ]
+  },
+  "H87|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:abram",
+      "b8:abram",
+      "b9:abram",
+      "b10:abram_abraham",
+      "b1002:abram",
+      "b1003:abram",
+      "b1004:abram"
+     ],
+     "name_en": "Abram",
+     "confidence": "high",
+     "reason": "These passages describe the same son of Terah, husband of Sarai, later renamed Abraham."
+    }
+   ]
+  },
+  "H5152|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:nahor_person",
+      "b14:nahor",
+      "b15:nahor",
+      "b19:nahor",
+      "b21:nahor",
+      "b1002:nahor_son_terah"
+     ],
+     "name_en": "Nahor",
+     "confidence": "high",
+     "reason": "These references describe Nahor son of Terah, brother of Abraham, husband of Milcah, and ancestor of Laban."
+    },
+    {
+     "members": [
+      "b1002:nahor_son_serug"
+     ],
+     "name_en": "Nahor son of Serug",
+     "confidence": "high",
+     "reason": "This is the earlier Nahor, father of Terah, and is distinct from Terah’s son Nahor."
+    }
+   ]
+  },
+  "H2039|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:haran_person",
+      "b1002:haran"
+     ],
+     "name_en": "Haran",
+     "confidence": "high",
+     "reason": "Both are Terah’s son and Lot’s father."
+    }
+   ]
+  },
+  "H3876|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:lot",
+      "b8:lot",
+      "b9:lot",
+      "b11:lot",
+      "b12:lot",
+      "b1002:lot",
+      "b1003:lot",
+      "b1004:lot"
+     ],
+     "name_en": "Lot",
+     "confidence": "high",
+     "reason": "These passages describe the same son of Haran, Abram’s nephew, who lived near and in Sodom."
+    }
+   ]
+  },
+  "H8297|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:sarai",
+      "b8:saraI",
+      "b10:sarai"
+     ],
+     "name_en": "Sarai",
+     "confidence": "high",
+     "reason": "These references describe Abram’s wife, later renamed Sarah."
+    }
+   ]
+  },
+  "H4435|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b7:milcah",
+      "b14:milcah",
+      "b15:milcah"
+     ],
+     "name_en": "Milcah",
+     "confidence": "high",
+     "reason": "All describe Nahor’s wife, daughter of Haran, and mother of Bethuel and other sons."
+    }
+   ]
+  },
+  "H7927|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:shechem",
+      "b23:shechem_place",
+      "b26:shechem"
+     ],
+     "name_en": "Shechem",
+     "confidence": "high",
+     "reason": "The passages refer to the same city/place in Canaan."
+    }
+   ]
+  },
+  "H1008|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:bethel",
+      "b19:beth_el",
+      "b20:beth_el",
+      "b23:beth_el",
+      "b24:beth_el"
+     ],
+     "name_en": "Beth-el",
+     "confidence": "high",
+     "reason": "These references identify the same place, also called Luz, associated with Jacob’s altar and vow."
+    }
+   ]
+  },
+  "H6547|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b8:pharaoh"
+      ],
+      "name_en": "Pharaoh of Abram’s visit",
+      "confidence": "high",
+      "reason": "This is the ruler in the episode when Abram and Sarai are in Egypt; it is separate from the much later Joseph-era ruler."
+     },
+     {
+      "members": [
+       "b26:pharaoh",
+       "b28:pharaoh",
+       "b29:pharaoh",
+       "b30:pharaoh",
+       "b31:pharaoh",
+       "b33:pharaoh",
+       "b35:pharaoh",
+       "b37:pharaoh",
+       "b1006:pharaoh"
+      ],
+      "name_en": "Pharaoh of Joseph’s time",
+      "confidence": "medium",
+      "reason": "These references concern the ruler during Joseph’s service and his family’s arrival; the narrative gives no indication of a change of ruler."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b8:pharaoh"
+     ],
+     "name_en": "Pharaoh of Abram’s time",
+     "confidence": "high",
+     "reason": "The ruler who took Sarai into his house, generations before Joseph."
+    },
+    {
+     "members": [
+      "b26:pharaoh",
+      "b28:pharaoh",
+      "b29:pharaoh",
+      "b30:pharaoh",
+      "b31:pharaoh",
+      "b33:pharaoh",
+      "b35:pharaoh",
+      "b37:pharaoh",
+      "b1006:pharaoh"
+     ],
+     "name_en": "Pharaoh of Joseph’s time",
+     "confidence": "high",
+     "reason": "The ruler associated with Potiphar and Joseph throughout the Joseph narrative."
+    }
+   ]
+  },
+  "egyptians|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:egyptians",
+      "b28:egyptians",
+      "b30:egyptian_people"
+     ],
+     "name_en": "Egyptians",
+     "confidence": "high",
+     "reason": "All are designations for the people of Egypt."
+    }
+   ]
+  },
+  "perizzites|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:perizzites",
+      "b23:perizzites"
+     ],
+     "name_en": "Perizzites",
+     "confidence": "high",
+     "reason": "Both references designate the same people inhabiting the land of Canaan."
+    }
+   ]
+  },
+  "H3383|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:jordan",
+      "b22:jordan",
+      "b37:jordan",
+      "b1003:jordan"
+     ],
+     "name_en": "Jordan",
+     "confidence": "high",
+     "reason": "All refer to the same Jordan River and its associated plain."
+    }
+   ]
+  },
+  "H5467|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:sodom",
+      "b9:sodom",
+      "b1003:sodom",
+      "b1004:sodom",
+      "b11:sodom"
+     ],
+     "name_en": "Sodom",
+     "confidence": "high",
+     "reason": "All refer to the same city; the different passages describe distinct events involving it."
+    },
+    {
+     "members": [
+      "b11:sodomites"
+     ],
+     "name_en": "Men of Sodom",
+     "confidence": "high",
+     "reason": "A people designation, not the city itself."
+    }
+   ]
+  },
+  "H6820|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:zoar",
+      "b9:zoar",
+      "b11:zoar",
+      "b1003:zoar"
+     ],
+     "name_en": "Zoar",
+     "confidence": "high",
+     "reason": "The references consistently identify the same place, including its earlier name Bela."
+    }
+   ]
+  },
+  "H4471|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:mamre",
+      "b11:mamre",
+      "b14:mamre",
+      "b16:mamre",
+      "b24:mamre",
+      "b37:mamre"
+     ],
+     "name_en": "Mamre",
+     "confidence": "high",
+     "reason": "The passages refer to the same landmark near Hebron and Machpelah."
+    }
+   ]
+  },
+  "H2275|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b8:hebron",
+      "b14:hebron",
+      "b24:hebron",
+      "b26:hebron"
+     ],
+     "name_en": "Hebron",
+     "confidence": "high",
+     "reason": "All references identify the same place."
+    }
+   ]
+  },
+  "H3540|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:chedorlaomer",
+      "b1004:chedorlaomer"
+     ],
+     "name_en": "Chedorlaomer",
+     "confidence": "high",
+     "reason": "Both references identify the same king in the campaign against Abram."
+    }
+   ]
+  },
+  "H7740|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:shaveh",
+      "b1004:shaveh"
+     ],
+     "name_en": "Shaveh, the King's Vale",
+     "confidence": "high",
+     "reason": "Both identify the vale where the king of Sodom met Abram; the references are to the same place."
+    }
+   ]
+  },
+  "horites|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:horites",
+      "b24:horites",
+      "b1005:horites"
+     ],
+     "name_en": "Horites",
+     "confidence": "high",
+     "reason": "The passages refer to the same people associated with Seir."
+    }
+   ]
+  },
+  "H8165|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:seir",
+      "b22:seir",
+      "b24:seir_mountain"
+     ],
+     "name_en": "Seir",
+     "confidence": "high",
+     "reason": "The references describe the same region, including its mountain-land."
+    }
+   ]
+  },
+  "H364|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b9:el_paran"
+      ],
+      "name_en": "El-paran",
+      "confidence": "high",
+      "reason": "This is the full place-name in the campaign itinerary."
+     },
+     {
+      "members": [
+       "b9:paran"
+      ],
+      "name_en": "Paran",
+      "confidence": "medium",
+      "reason": "Paran is a distinct name component in El-paran, not the full place-name."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b9:el_paran",
+      "b9:paran"
+     ],
+     "name_en": "El-paran",
+     "confidence": "high",
+     "reason": "Both refer to the place-name El-paran in Genesis 14:6."
+    }
+   ]
+  },
+  "H6946|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:kadesh",
+      "b10:kadesh",
+      "b12:kadesh"
+     ],
+     "name_en": "Kadesh",
+     "confidence": "high",
+     "reason": "The references identify the same place, including the place also called En-mishpat."
+    }
+   ]
+  },
+  "H2327|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:hobah",
+      "b1004:hobah"
+     ],
+     "name_en": "Hobah",
+     "confidence": "high",
+     "reason": "Both references identify the place north of Damascus reached in Abram's pursuit."
+    }
+   ]
+  },
+  "H1834|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:damascus",
+      "b1004:damascus"
+     ],
+     "name_en": "Damascus",
+     "confidence": "high",
+     "reason": "Both references identify the same city."
+    }
+   ]
+  },
+  "king of sodom|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:king_of_sodom",
+      "b1004:sodom_king"
+     ],
+     "name_en": "King of Sodom",
+     "confidence": "high",
+     "reason": "The references describe the same unnamed king meeting Abram after the battle."
+    }
+   ]
+  },
+  "H4442|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:melchizedek",
+      "b1004:melchizedek"
+     ],
+     "name_en": "Melchizedek",
+     "confidence": "high",
+     "reason": "Both references identify the king of Salem and priest of God Most High."
+    }
+   ]
+  },
+  "H8004|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:salem",
+      "b1004:salem"
+     ],
+     "name_en": "Salem",
+     "confidence": "high",
+     "reason": "Both identify the city ruled by Melchizedek."
+    }
+   ]
+  },
+  "god most high|deity": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:god_most_high",
+      "b1004:god_most_high"
+     ],
+     "name_en": "God Most High",
+     "confidence": "high",
+     "reason": "Both references identify the deity called El Elyon."
+    }
+   ]
+  },
+  "hittite|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:hittites",
+      "b16:hittites",
+      "b24:hittites"
+     ],
+     "name_en": "Hittites",
+     "confidence": "high",
+     "reason": "These are references to the same people, though the passages name different individuals or contexts among them."
+    }
+   ]
+  },
+  "ram|animal": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:ram"
+     ],
+     "name_en": "Ram",
+     "confidence": "high",
+     "reason": "This is the animal included in Abram's commanded offering."
+    },
+    {
+     "members": [
+      "b14:ram"
+     ],
+     "name_en": "Ram",
+     "confidence": "high",
+     "reason": "This is the ram caught and offered in Isaac's place; it is a separate animal."
+    }
+   ]
+  },
+  "land|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b9:land"
+     ],
+     "name_en": "Promised land",
+     "confidence": "high",
+     "reason": "The land promised to Abram and his descendants."
+    },
+    {
+     "members": [
+      "b31:egyptian_land"
+     ],
+     "name_en": "Egyptian land",
+     "confidence": "high",
+     "reason": "The land described in the brothers' account is Egypt, distinct from the promised land."
+    }
+   ]
+  },
+  "mountain|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b9:mountain"
+      ],
+      "name_en": "Mountain in the Siddim campaign",
+      "confidence": "medium",
+      "reason": "The mountain is the refuge of the campaign's remaining fugitives."
+     },
+     {
+      "members": [
+       "b11:mountain"
+      ],
+      "name_en": "Mountain near Sodom",
+      "confidence": "high",
+      "reason": "This is the mountain Lot is told to flee to and later inhabits."
+     },
+     {
+      "members": [
+       "b21:mountain"
+      ],
+      "name_en": "Mountain where Jacob sacrificed",
+      "confidence": "high",
+      "reason": "A separate mountain in Jacob's journey."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b9:mountain"
+     ],
+     "name_en": "The mountain",
+     "confidence": "medium",
+     "reason": "The fugitives flee to unspecified hills near the Valley of Siddim; their identity with Lot's mountain is unclear."
+    },
+    {
+     "members": [
+      "b11:mountain"
+     ],
+     "name_en": "Lot's mountain",
+     "confidence": "medium",
+     "reason": "The mountain to which Lot flees is not clearly identified with the fugitives' hills."
+    },
+    {
+     "members": [
+      "b21:mountain"
+     ],
+     "name_en": "Mountain of Gilead",
+     "confidence": "high",
+     "reason": "Jacob's sacrifice takes place in the hill country of Gilead."
+    }
+   ]
+  },
+  "H1904|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:hagar",
+      "b13:hagar",
+      "b16:hagar"
+     ],
+     "name_en": "Hagar",
+     "confidence": "high",
+     "reason": "All references identify the Egyptian maidservant of Sarah and mother of Ishmael."
+    }
+   ]
+  },
+  "angel of the lord|heavenly_being": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b10:angel_yahweh"
+      ],
+      "name_en": "angel of the LORD",
+      "confidence": "medium",
+      "reason": "Appears in a distinct encounter with Hagar; the text does not identify this appearance with the later one."
+     },
+     {
+      "members": [
+       "b14:angel_of_yhwh"
+      ],
+      "name_en": "angel of the LORD",
+      "confidence": "medium",
+      "reason": "Appears in the binding of Isaac narrative, a separate encounter."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b10:angel_yahweh"
+     ],
+     "name_en": "angel of the LORD",
+     "confidence": "medium",
+     "reason": "Appears to Hagar; the text does not establish identity with the angel in Genesis 22."
+    },
+    {
+     "members": [
+      "b14:angel_of_yhwh"
+     ],
+     "name_en": "angel of the LORD",
+     "confidence": "medium",
+     "reason": "Calls to Abraham; the text does not establish identity with the angel in Genesis 16."
+    }
+   ]
+  },
+  "H7793|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:shur",
+      "b12:shur",
+      "b16:shur"
+     ],
+     "name_en": "Shur",
+     "confidence": "high",
+     "reason": "The passages refer to the same named place in different descriptions of its location or extent."
+    }
+   ]
+  },
+  "H3458|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:ishmael",
+      "b16:ishmael",
+      "b18:ishmael",
+      "b24:ishmael"
+     ],
+     "name_en": "Ishmael",
+     "confidence": "high",
+     "reason": "All refer to Abraham and Hagar’s son, father of the Ishmaelite line."
+    }
+   ]
+  },
+  "H883|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:beer_lahai_roi",
+      "b15:beer_lahai_roi",
+      "b16:beer_lahai_roi"
+     ],
+     "name_en": "Beer-lahai-roi",
+     "confidence": "high",
+     "reason": "The same named well or place is referenced in each passage."
+    }
+   ]
+  },
+  "H410|deity": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:god_el",
+      "b31:god_almighty"
+     ],
+     "name_en": "God",
+     "confidence": "high",
+     "reason": "Both descriptors identify the God of the patriarchs; El and El Shaddai are divine titles."
+    }
+   ]
+  },
+  "H7706|deity": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:god_shaddai",
+      "b18:god_almighty",
+      "b24:god_shaddai",
+      "b36:god_shaddai"
+     ],
+     "name_en": "God Almighty",
+     "confidence": "high",
+     "reason": "Shaddai/El Shaddai identifies the same deity in each passage."
+    }
+   ]
+  },
+  "H85|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:abraham_name",
+      "b11:abraham",
+      "b12:abraham",
+      "b13:abraham",
+      "b14:abraham",
+      "b15:abraham",
+      "b16:abraham",
+      "b17:abraham",
+      "b18:abraham",
+      "b19:abraham",
+      "b20:abraham",
+      "b21:abraham",
+      "b22:abraham",
+      "b24:abraham",
+      "b36:abraham",
+      "b37:abraham"
+     ],
+     "name_en": "Abraham",
+     "confidence": "high",
+     "reason": "All references concern the patriarch Abraham, formerly Abram."
+    }
+   ]
+  },
+  "H8283|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:sarah",
+      "b11:sarah",
+      "b12:sarah",
+      "b13:sarah",
+      "b14:sarah",
+      "b15:sarah",
+      "b16:sarah",
+      "b37:sarah"
+     ],
+     "name_en": "Sarah",
+     "confidence": "high",
+     "reason": "All references concern Abraham’s wife Sarah, formerly Sarai."
+    }
+   ]
+  },
+  "H3327|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b10:isaac",
+      "b13:isaac",
+      "b14:isaac",
+      "b15:isaac",
+      "b16:isaac",
+      "b17:isaac",
+      "b18:isaac",
+      "b19:isaac",
+      "b20:isaac",
+      "b21:isaac",
+      "b22:isaac",
+      "b24:isaac",
+      "b33:isaac",
+      "b36:isaac",
+      "b37:isaac"
+     ],
+     "name_en": "Isaac",
+     "confidence": "high",
+     "reason": "All references concern Abraham and Sarah’s son, father of Jacob and Esau."
+    }
+   ]
+  },
+  "nations|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b10:nations"
+      ],
+      "name_en": "nations",
+      "confidence": "medium",
+      "reason": "Nations promised to descend from Abraham and Sarah."
+     },
+     {
+      "members": [
+       "b18:nations"
+      ],
+      "name_en": "nations",
+      "confidence": "medium",
+      "reason": "Nations described in Isaac’s blessing as bowing to Jacob; a separate collective designation."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b10:nations"
+     ],
+     "name_en": "nations descended from Abraham and Sarah",
+     "confidence": "medium",
+     "reason": "Nations promised to Abraham and Sarah."
+    },
+    {
+     "members": [
+      "b18:nations"
+     ],
+     "name_en": "nations bowing to Jacob",
+     "confidence": "medium",
+     "reason": "Nations in Isaac's blessing; not identified with the promised nations."
+    }
+   ]
+  },
+  "peoples|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b10:peoples"
+      ],
+      "name_en": "peoples",
+      "confidence": "medium",
+      "reason": "Peoples whose kings are promised to come from Sarah."
+     },
+     {
+      "members": [
+       "b18:peoples"
+      ],
+      "name_en": "peoples",
+      "confidence": "medium",
+      "reason": "Peoples described in Isaac’s blessing as serving Jacob."
+     },
+     {
+      "members": [
+       "b36:peoples"
+      ],
+      "name_en": "peoples",
+      "confidence": "medium",
+      "reason": "Peoples in the separate prophecy about Judah’s authority."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b10:peoples"
+     ],
+     "name_en": "peoples",
+     "confidence": "medium",
+     "reason": "Peoples associated with Sarah’s descendants."
+    },
+    {
+     "members": [
+      "b18:peoples"
+     ],
+     "name_en": "peoples",
+     "confidence": "medium",
+     "reason": "Unspecified peoples said to serve Jacob."
+    },
+    {
+     "members": [
+      "b36:peoples"
+     ],
+     "name_en": "peoples",
+     "confidence": "medium",
+     "reason": "Unspecified peoples associated with Judah’s authority."
+    }
+   ]
+  },
+  "angel|heavenly_being": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b11:angel_1"
+      ],
+      "name_en": "angel of Sodom 1",
+      "confidence": "high",
+      "reason": "One of the two angels who visit Sodom."
+     },
+     {
+      "members": [
+       "b11:angel_2"
+      ],
+      "name_en": "angel of Sodom 2",
+      "confidence": "high",
+      "reason": "The other of the two angels who visit Sodom."
+     },
+     {
+      "members": [
+       "b15:abrahams_angel"
+      ],
+      "name_en": "Angel sent ahead of Abraham’s servant",
+      "confidence": "high",
+      "reason": "A distinct angel promised to guide the servant."
+     },
+     {
+      "members": [
+       "b36:angel_redeemer"
+      ],
+      "name_en": "Angel who redeemed Jacob",
+      "confidence": "medium",
+      "reason": "A separate reference; the text does not identify this angel with the others."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b11:angel_1"
+     ],
+     "name_en": "angel",
+     "confidence": "high",
+     "reason": "One of two distinct angels visiting Sodom."
+    },
+    {
+     "members": [
+      "b11:angel_2"
+     ],
+     "name_en": "angel",
+     "confidence": "high",
+     "reason": "The other angel visiting Sodom."
+    },
+    {
+     "members": [
+      "b15:abrahams_angel"
+     ],
+     "name_en": "Abraham's angel",
+     "confidence": "medium",
+     "reason": "Promised to accompany Abraham's servant; not identified with the others."
+    },
+    {
+     "members": [
+      "b36:angel_redeemer"
+     ],
+     "name_en": "the angel",
+     "confidence": "medium",
+     "reason": "Jacob's redeemer; not identified with the others."
+    }
+   ]
+  },
+  "lot’s daughter|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b11:lot_daughter_1"
+     ],
+     "name_en": "Lot’s daughter 1",
+     "confidence": "high",
+     "reason": "One of Lot’s two daughters; distinguished from her sister."
+    },
+    {
+     "members": [
+      "b11:lot_daughter_2"
+     ],
+     "name_en": "Lot’s daughter 2",
+     "confidence": "high",
+     "reason": "One of Lot’s two daughters; distinguished from her sister."
+    }
+   ]
+  },
+  "tree|object": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b11:tree"
+     ],
+     "name_en": "Tree at Abraham’s tent",
+     "confidence": "high",
+     "reason": "The tree beneath which Abraham’s visitors rest and eat."
+    },
+    {
+     "members": [
+      "b29:tree"
+     ],
+     "name_en": "Tree for the chief baker’s hanging",
+     "confidence": "high",
+     "reason": "A different tree in Pharaoh’s chief baker’s prediction."
+    }
+   ]
+  },
+  "H4124|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b12:moab_people"
+     ],
+     "name_en": "Moabites",
+     "confidence": "high",
+     "reason": "A people descended from Lot’s son Moab."
+    },
+    {
+     "members": [
+      "b25:moab"
+     ],
+     "name_en": "Moab",
+     "confidence": "high",
+     "reason": "A place where Hadad smote Midian."
+    }
+   ]
+  },
+  "H40|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b12:abimelech",
+      "b13:abimelech"
+     ],
+     "name_en": "Abimelech, king of Gerar in Abraham’s time",
+     "confidence": "high",
+     "reason": "The covenant-making Abimelech is the same king who took Sarah."
+    },
+    {
+     "members": [
+      "b17:abimelech"
+     ],
+     "name_en": "Abimelech, king of the Philistines in Isaac’s time",
+     "confidence": "high",
+     "reason": "Appears in Isaac’s generation, distinct from Abraham’s Abimelech."
+    }
+   ]
+  },
+  "H1642|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b12:gerar",
+      "b17:gerar"
+     ],
+     "name_en": "Gerar",
+     "confidence": "high",
+     "reason": "The same place in both accounts; the passages describe different visits."
+    }
+   ]
+  },
+  "land of the south|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b12:south_land",
+      "b15:negeb"
+     ],
+     "name_en": "Land of the South (Negeb)",
+     "confidence": "high",
+     "reason": "The same region described in Abraham’s and Isaac’s accounts."
+    }
+   ]
+  },
+  "angel of god|heavenly_being": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b13:angel_of_god"
+     ],
+     "name_en": "Angel of God who called to Hagar",
+     "confidence": "high",
+     "reason": "The messenger who calls to Hagar in the wilderness."
+    },
+    {
+     "members": [
+      "b20:angel_of_god"
+     ],
+     "name_en": "Angel of God in Jacob’s dream",
+     "confidence": "high",
+     "reason": "The messenger who speaks to Jacob about the flock; not identified with Hagar’s messenger."
+    }
+   ]
+  },
+  "H6369|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b13:phichol"
+      ],
+      "name_en": "Phichol in Abraham’s account",
+      "confidence": "medium",
+      "reason": "Captain of Abimelech’s host; the later occurrence may be the same man, but continuity is not explicit."
+     },
+     {
+      "members": [
+       "b17:phicol"
+      ],
+      "name_en": "Phichol in Isaac’s account",
+      "confidence": "medium",
+      "reason": "Captain of Abimelech’s host in a later generation; could be the same man or a namesake/title."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b13:phichol",
+      "b17:phicol"
+     ],
+     "name_en": "Phichol",
+     "confidence": "medium",
+     "reason": "Both are captains of Abimelech’s army, though the episodes involve different generations."
+    }
+   ]
+  },
+  "H884|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b13:beer_sheba",
+      "b14:beer_sheba",
+      "b17:beer_sheba",
+      "b19:beer_sheba",
+      "b33:beer_sheba"
+     ],
+     "name_en": "Beer-sheba",
+     "confidence": "high",
+     "reason": "The same place throughout Genesis, though the passages describe different events and visits."
+    }
+   ]
+  },
+  "well|object": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b13:well"
+     ],
+     "name_en": "Abraham’s well",
+     "confidence": "high",
+     "reason": "The well Abraham says he dug, involved in his dispute with Abimelech."
+    },
+    {
+     "members": [
+      "b19:well"
+     ],
+     "name_en": "Well in Jacob’s field",
+     "confidence": "high",
+     "reason": "A separate field well used by shepherds."
+    }
+   ]
+  },
+  "place|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b14:place_of_offering"
+     ],
+     "name_en": "Place of Abraham’s offering",
+     "confidence": "high",
+     "reason": "The place God directs Abraham to for the offering."
+    },
+    {
+     "members": [
+      "b19:place_of_dream"
+     ],
+     "name_en": "Place of Jacob’s dream",
+     "confidence": "high",
+     "reason": "The place where Jacob sleeps and dreams; not identified with Abraham’s place."
+    }
+   ]
+  },
+  "H1328|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b14:bethuel",
+      "b15:bethuel",
+      "b16:bethuel",
+      "b18:bethuel"
+     ],
+     "name_en": "Bethuel",
+     "confidence": "high",
+     "reason": "All references identify Rebekah’s father, son of Nahor and Milcah."
+    }
+   ]
+  },
+  "H7259|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b14:rebekah",
+      "b15:rebekah",
+      "b16:rebekah",
+      "b17:rebecca",
+      "b18:rebekah",
+      "b19:rebecca",
+      "b23:rebekah",
+      "b37:rebekah"
+     ],
+     "name_en": "Rebekah",
+     "confidence": "high",
+     "reason": "All references concern Isaac’s wife, Jacob and Esau’s mother."
+    }
+   ]
+  },
+  "H7153|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b14:kiriath_arba",
+      "b24:kiriath_arba"
+     ],
+     "name_en": "Kiriath-arba (Hebron)",
+     "confidence": "high",
+     "reason": "Both references identify the place as Hebron."
+    }
+   ]
+  },
+  "H6085|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b14:ephron",
+      "b16:ephron",
+      "b37:ephron"
+     ],
+     "name_en": "Ephron the Hittite",
+     "confidence": "high",
+     "reason": "The later references identify the same Ephron associated with the field and cave Abraham acquired."
+    }
+   ]
+  },
+  "H6714|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b14:zohar",
+      "b16:zohar"
+     ],
+     "name_en": "Zohar, father of Ephron",
+     "confidence": "high",
+     "reason": "Both references identify him as Ephron’s father."
+    },
+    {
+     "members": [
+      "b34:zohar"
+     ],
+     "name_en": "Zohar, son of Simeon",
+     "confidence": "high",
+     "reason": "A different person identified as Simeon’s son."
+    }
+   ]
+  },
+  "H4375|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b14:machpelah",
+      "b16:machpelah",
+      "b37:machpelah"
+     ],
+     "name_en": "Machpelah",
+     "confidence": "high",
+     "reason": "The same burial area and cave in all references."
+    }
+   ]
+  },
+  "people of the land|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b14:people_of_land"
+     ],
+     "name_en": "People of the land of Canaan",
+     "confidence": "high",
+     "reason": "The people before whom Abraham negotiates for Sarah’s burial."
+    },
+    {
+     "members": [
+      "b30:egyptian_land_people"
+     ],
+     "name_en": "People of Egypt",
+     "confidence": "high",
+     "reason": "The people under Joseph’s administration in Egypt."
+    }
+   ]
+  },
+  "H3837|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b15:laban",
+      "b16:laban",
+      "b18:laban",
+      "b19:laban",
+      "b20:laban",
+      "b21:laban",
+      "b22:laban",
+      "b34:laban"
+     ],
+     "name_en": "Laban",
+     "confidence": "high",
+     "reason": "All references concern Rebekah’s brother, Leah and Rachel’s father, and Jacob’s relative."
+    }
+   ]
+  },
+  "camels|animal": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b15:camels"
+     ],
+     "name_en": "Abraham’s camels",
+     "confidence": "high",
+     "reason": "These are the camels carried by Abraham’s servant."
+    },
+    {
+     "members": [
+      "b20:camels"
+     ],
+     "name_en": "Jacob’s camels",
+     "confidence": "high",
+     "reason": "These are Jacob’s camels, used to carry his household and goods."
+    }
+   ]
+  },
+  "H5032|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b16:nebaioth",
+      "b18:nebaioth",
+      "b24:nebaioth"
+     ],
+     "name_en": "Nebaioth",
+     "confidence": "high",
+     "reason": "All refer to Ishmael’s son Nebaioth."
+    }
+   ]
+  },
+  "H6307|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b16:paddan_aram",
+      "b18:paddan_aram",
+      "b20:paddan_aram",
+      "b23:paddan_aram",
+      "b24:paddan_aram",
+      "b34:paddan_aram",
+      "b36:paddan"
+     ],
+     "name_en": "Paddan-aram",
+     "confidence": "high",
+     "reason": "The passages refer to the same region; “Padan” is a shortened form here."
+    }
+   ]
+  },
+  "H6215|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b16:esau",
+      "b17:esau",
+      "b18:esau",
+      "b22:esau",
+      "b23:esau",
+      "b24:esau",
+      "b25:esau",
+      "b1005:esau"
+     ],
+     "name_en": "Esau",
+     "confidence": "high",
+     "reason": "All descriptors identify Isaac and Rebekah’s son Esau, also called Edom."
+    }
+   ]
+  },
+  "H3290|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b16:jacob",
+      "b18:jacob",
+      "b19:jacob",
+      "b20:jacob",
+      "b21:jacob",
+      "b22:jacob",
+      "b23:jacob",
+      "b24:jacob",
+      "b26:jacob",
+      "b30:jacob",
+      "b31:jacob",
+      "b33:jacob",
+      "b34:jacob",
+      "b35:jacob",
+      "b35:jacob_israel_same",
+      "b36:jacob",
+      "b37:jacob",
+      "b1007:jacob"
+     ],
+     "name_en": "Jacob (Israel)",
+     "confidence": "high",
+     "reason": "All references concern Isaac’s son Jacob, also named Israel; the overlapping records describe the same person."
+    }
+   ]
+  },
+  "H123|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b16:edom",
+      "b24:edom_person"
+     ],
+     "name_en": "Edom (Esau)",
+     "confidence": "high",
+     "reason": "Edom is the name given to Esau and later designates him in the genealogy."
+    }
+   ]
+  },
+  "egypt|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b17:egypt",
+      "b28:egypt"
+     ],
+     "name_en": "Egypt",
+     "confidence": "high",
+     "reason": "Both references describe the same land of Egypt."
+    }
+   ]
+  },
+  "H1315|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b17:bashemath"
+      ],
+      "name_en": "Bashemath, daughter of Elon",
+      "confidence": "medium",
+      "reason": "Genesis 26 identifies her as Elon’s daughter."
+     },
+     {
+      "members": [
+       "b24:bashemath",
+       "b1005:basemath"
+      ],
+      "name_en": "Bashemath, daughter of Ishmael",
+      "confidence": "high",
+      "reason": "These records identify Esau’s wife and Reuel’s mother; Genesis 36 names her as Ishmael’s daughter."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b17:bashemath"
+     ],
+     "name_en": "Bashemath",
+     "confidence": "high",
+     "reason": "Daughter of Elon the Hittite."
+    },
+    {
+     "members": [
+      "b24:bashemath",
+      "b1005:basemath"
+     ],
+     "name_en": "Basemath",
+     "confidence": "high",
+     "reason": "Both identify Esau’s wife and Reuel’s mother, daughter of Ishmael."
+    }
+   ]
+  },
+  "H356|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b17:elon",
+       "b24:elon"
+      ],
+      "name_en": "Elon the Hittite",
+      "confidence": "medium",
+      "reason": "The Hittite is associated with Esau’s wife: father of Bashemath in Genesis 26 and Adah in Genesis 36."
+     },
+     {
+      "members": [
+       "b34:elon"
+      ],
+      "name_en": "Elon son of Zebulun",
+      "confidence": "high",
+      "reason": "This is a different person, identified as Zebulun’s son."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b17:elon",
+      "b24:elon"
+     ],
+     "name_en": "Elon",
+     "confidence": "high",
+     "reason": "Both are Elon the Hittite, father of a wife of Esau."
+    },
+    {
+     "members": [
+      "b34:elon"
+     ],
+     "name_en": "Elon",
+     "confidence": "high",
+     "reason": "Son of Zebulun."
+    }
+   ]
+  },
+  "angels of god|heavenly_being": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:angels_of_god"
+     ],
+     "name_en": "Angels of God seen by Jacob at Bethel",
+     "confidence": "high",
+     "reason": "These are the angels in Jacob’s ladder vision."
+    },
+    {
+     "members": [
+      "b21:angels_of_god"
+     ],
+     "name_en": "Angels of God who meet Jacob",
+     "confidence": "high",
+     "reason": "These are the angels who meet Jacob on his journey; the text describes a separate occasion."
+    }
+   ]
+  },
+  "H3870|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:luz",
+      "b36:luz"
+     ],
+     "name_en": "Luz (Beth-el)",
+     "confidence": "high",
+     "reason": "Luz is the former name of Beth-el, where God appeared to Jacob."
+    }
+   ]
+  },
+  "H7354|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:rachel",
+      "b20:rachel",
+      "b22:rachel",
+      "b24:rachel",
+      "b34:rachel",
+      "b36:rachel"
+     ],
+     "name_en": "Rachel",
+     "confidence": "high",
+     "reason": "All references identify Laban’s daughter, Jacob’s wife, and mother of Joseph and Benjamin."
+    }
+   ]
+  },
+  "H3812|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:leah",
+      "b20:leah",
+      "b22:leah",
+      "b23:leah",
+      "b24:leah",
+      "b34:leah",
+      "b37:leah"
+     ],
+     "name_en": "Leah",
+     "confidence": "high",
+     "reason": "All references identify Laban’s daughter, Jacob’s wife, and mother of his children."
+    }
+   ]
+  },
+  "H2153|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:zilpah",
+      "b24:zilpah",
+      "b26:zilpah",
+      "b34:zilpah"
+     ],
+     "name_en": "Zilpah",
+     "confidence": "high",
+     "reason": "Leah’s handmaid, given by Laban, and mother of Jacob’s sons."
+    }
+   ]
+  },
+  "H1090|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:bilhah",
+      "b24:bilhah",
+      "b26:bilhah",
+      "b34:bilhah"
+     ],
+     "name_en": "Bilhah",
+     "confidence": "high",
+     "reason": "Rachel’s handmaid, given by Laban, and mother of Jacob’s sons."
+    }
+   ]
+  },
+  "H7205|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:reuben",
+      "b24:reuben",
+      "b26:reuben",
+      "b31:reuben",
+      "b34:reuben",
+      "b36:reuben"
+     ],
+     "name_en": "Reuben",
+     "confidence": "high",
+     "reason": "Jacob and Leah’s firstborn son, consistently identified in these passages."
+    }
+   ]
+  },
+  "H8095|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:simeon",
+      "b23:simeon",
+      "b24:simeon",
+      "b31:simeon",
+      "b34:simeon",
+      "b36:simeon"
+     ],
+     "name_en": "Simeon",
+     "confidence": "high",
+     "reason": "Jacob and Leah’s son, identified consistently across these passages."
+    }
+   ]
+  },
+  "H3878|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:levi",
+      "b23:levi",
+      "b24:levi",
+      "b34:levi",
+      "b36:levi"
+     ],
+     "name_en": "Levi",
+     "confidence": "high",
+     "reason": "Jacob and Leah’s son, identified consistently across these passages."
+    }
+   ]
+  },
+  "H3063|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:judah",
+      "b24:judah",
+      "b26:judah",
+      "b27:judah",
+      "b31:judah",
+      "b32:judah",
+      "b33:judah",
+      "b34:judah",
+      "b35:judah",
+      "b36:judah",
+      "b1006:judah"
+     ],
+     "name_en": "Judah",
+     "confidence": "high",
+     "reason": "Jacob and Leah’s son; the brother involved in Joseph’s sale, Judah’s family, and the later encounters with Joseph are the same man."
+    }
+   ]
+  },
+  "H1835|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:dan",
+      "b24:dan",
+      "b34:dan",
+      "b36:dan"
+     ],
+     "name_en": "Dan",
+     "confidence": "high",
+     "reason": "Jacob’s son by Bilhah, consistently identified across these passages."
+    }
+   ]
+  },
+  "H5321|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:naphtali",
+      "b24:naphtali",
+      "b34:naphtali",
+      "b36:naphtali"
+     ],
+     "name_en": "Naphtali",
+     "confidence": "high",
+     "reason": "Jacob’s son by Bilhah, consistently identified across these passages."
+    }
+   ]
+  },
+  "H1410|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:gad",
+      "b24:gad",
+      "b34:gad",
+      "b36:gad"
+     ],
+     "name_en": "Gad",
+     "confidence": "high",
+     "reason": "Jacob’s son by Zilpah, consistently identified across these passages."
+    }
+   ]
+  },
+  "H836|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:asher",
+      "b24:asher",
+      "b34:asher",
+      "b36:asher"
+     ],
+     "name_en": "Asher",
+     "confidence": "high",
+     "reason": "Jacob’s son by Zilpah, consistently identified across these passages."
+    }
+   ]
+  },
+  "H3485|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:issachar",
+      "b24:issachar",
+      "b34:issachar",
+      "b36:issachar"
+     ],
+     "name_en": "Issachar",
+     "confidence": "high",
+     "reason": "Jacob and Leah’s son, consistently identified across these passages."
+    }
+   ]
+  },
+  "H2074|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:zebulun",
+      "b24:zebulun",
+      "b34:zebulun",
+      "b36:zebulun"
+     ],
+     "name_en": "Zebulun",
+     "confidence": "high",
+     "reason": "Jacob and Leah’s son, consistently identified across these passages."
+    }
+   ]
+  },
+  "H1783|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b19:dinah",
+      "b23:dinah",
+      "b34:dinah"
+     ],
+     "name_en": "Dinah",
+     "confidence": "high",
+     "reason": "All references identify Jacob and Leah’s daughter."
+    }
+   ]
+  },
+  "H3130|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b20:joseph",
+      "b22:joseph",
+      "b24:joseph",
+      "b26:joseph",
+      "b28:joseph",
+      "b29:joseph",
+      "b30:joseph",
+      "b31:joseph",
+      "b32:joseph",
+      "b33:joseph",
+      "b34:joseph",
+      "b35:joseph",
+      "b36:joseph",
+      "b37:joseph",
+      "b1007:joseph"
+     ],
+     "name_en": "Joseph",
+     "confidence": "high",
+     "reason": "The passages follow the same son of Jacob and Rachel from his birth through his life in Egypt and death."
+    }
+   ]
+  },
+  "jacob's sons|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b20:jacob_sons",
+      "b26:jacobs_sons"
+     ],
+     "name_en": "Jacob’s sons",
+     "confidence": "high",
+     "reason": "Both refer to Jacob’s sons as a collective; the passages describe different events involving them."
+    }
+   ]
+  },
+  "H1568|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b20:gilead",
+      "b26:gilead"
+     ],
+     "name_en": "Gilead",
+     "confidence": "high",
+     "reason": "Both references name the same region."
+    }
+   ]
+  },
+  "teraphim|object": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b20:teraphim",
+      "b20:teraphim_object_plural"
+     ],
+     "name_en": "Laban’s teraphim",
+     "confidence": "high",
+     "reason": "Both entries refer to the household images Rachel stole and Laban searched for."
+    }
+   ]
+  },
+  "H123|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b22:edom",
+      "b25:edom_land"
+     ],
+     "name_en": "Edom",
+     "confidence": "high",
+     "reason": "Both refer to the land of Edom."
+    },
+    {
+     "members": [
+      "b24:edom_people",
+      "b25:edomites",
+      "b1005:edom_people"
+     ],
+     "name_en": "Edomites",
+     "confidence": "high",
+     "reason": "All refer to the people descended from Esau."
+    }
+   ]
+  },
+  "H6439|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b22:peniel",
+      "b22:penuel"
+     ],
+     "name_en": "Peniel (Penuel)",
+     "confidence": "high",
+     "reason": "The text treats these as variant names for the place Jacob named after his encounter."
+    }
+   ]
+  },
+  "H3478|geo": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b22:israel_people",
+       "b23:israel_people",
+       "b25:israel_people",
+       "b30:israel",
+       "b33:sons_israel",
+       "b36:israel_people",
+       "b37:israel_people"
+      ],
+      "name_en": "Israelites",
+      "confidence": "medium",
+      "reason": "These references use Israel or sons of Israel for Jacob’s descendants as a people."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b22:israel_people",
+      "b23:israel_people",
+      "b25:israel_people",
+      "b30:israel",
+      "b33:sons_israel",
+      "b36:israel_people",
+      "b37:israel_people"
+     ],
+     "name_en": "Israelites",
+     "confidence": "high",
+     "reason": "All refer to Israel’s family or descendants, the people of Israel."
+    }
+   ]
+  },
+  "sons of jacob|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b23:sons_of_jacob",
+      "b36:jacobs_sons"
+     ],
+     "name_en": "Sons of Jacob",
+     "confidence": "high",
+     "reason": "Both refer to Jacob’s sons as a collective."
+    }
+   ]
+  },
+  "H3478|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:israel",
+      "b26:israel",
+      "b31:israel",
+      "b33:israel_person",
+      "b34:israel",
+      "b35:israel_jacob",
+      "b36:israel",
+      "b37:israel_person"
+     ],
+     "name_en": "Jacob (Israel)",
+     "confidence": "high",
+     "reason": "Every reference identifies Jacob, also named Israel."
+    }
+   ]
+  },
+  "H672|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:ephrath",
+      "b36:ephrath"
+     ],
+     "name_en": "Ephrath",
+     "confidence": "high",
+     "reason": "Both refer to the place where Rachel died and was buried, identified with Bethlehem."
+    }
+   ]
+  },
+  "H1144|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:benjamin",
+      "b30:benjamin",
+      "b31:benjamin",
+      "b32:benjamin",
+      "b33:benjamin",
+      "b34:benjamin"
+     ],
+     "name_en": "Benjamin",
+     "confidence": "high",
+     "reason": "All references identify Rachel and Jacob’s youngest son."
+    }
+   ]
+  },
+  "H1035|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:bethlehem",
+      "b36:bethlehem"
+     ],
+     "name_en": "Bethlehem",
+     "confidence": "high",
+     "reason": "Both references identify Bethlehem as the place associated with Ephrath and Rachel’s burial."
+    }
+   ]
+  },
+  "H173|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:oholibamah",
+      "b1005:oholibamah"
+     ],
+     "name_en": "Oholibamah",
+     "confidence": "high",
+     "reason": "Both entries identify Esau’s wife and mother of Jeush, Jalam, and Korah."
+    },
+    {
+     "members": [
+      "b25:oholibamah"
+     ],
+     "name_en": "Oholibamah, Edomite chief",
+     "confidence": "high",
+     "reason": "This reference names an Edomite chief, distinct from Esau’s wife."
+    }
+   ]
+  },
+  "H6034|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:anah",
+      "b1005:anah"
+     ],
+     "name_en": "Anah",
+     "confidence": "high",
+     "reason": "Both are Anah, the child of Zibeon and parent of Oholibamah; the references overlap."
+    }
+   ]
+  },
+  "H6649|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:zibeon",
+      "b1005:zibeon"
+     ],
+     "name_en": "Zibeon",
+     "confidence": "high",
+     "reason": "Both are the Hivite, father of Anah and grandparent of Oholibamah."
+    }
+   ]
+  },
+  "H464|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:eliphaz",
+      "b1005:eliphaz"
+     ],
+     "name_en": "Eliphaz",
+     "confidence": "high",
+     "reason": "Both are Esau and Adah’s son, father of the listed sons and chiefs."
+    }
+   ]
+  },
+  "H7467|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:reuel",
+      "b1005:reuel"
+     ],
+     "name_en": "Reuel",
+     "confidence": "high",
+     "reason": "Both are Esau and Bashemath’s son and father of the listed chiefs."
+    }
+   ]
+  },
+  "H3274|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:jeush",
+      "b1005:jeush"
+     ],
+     "name_en": "Jeush",
+     "confidence": "high",
+     "reason": "Both identify Esau and Oholibamah’s son."
+    }
+   ]
+  },
+  "H3281|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:jalam",
+      "b1005:jalam"
+     ],
+     "name_en": "Jalam",
+     "confidence": "high",
+     "reason": "Both identify Esau and Oholibamah’s son."
+    }
+   ]
+  },
+  "H7141|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:korah_esau",
+      "b1005:korah"
+     ],
+     "name_en": "Korah",
+     "confidence": "high",
+     "reason": "Both identify Esau and Oholibamah’s son, listed among the chiefs."
+    }
+   ]
+  },
+  "H8487|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b24:teman",
+       "b1005:teman"
+      ],
+      "name_en": "Teman",
+      "confidence": "high",
+      "reason": "Both are Eliphaz’s son and a chief in the Edomite line."
+     },
+     {
+      "members": [
+       "b25:teman"
+      ],
+      "name_en": "Teman",
+      "confidence": "medium",
+      "reason": "This is a chief named in the separate list at Genesis 36:42, with no explicit identification as Eliphaz’s son."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b24:teman",
+      "b25:teman",
+      "b1005:teman"
+     ],
+     "name_en": "Teman",
+     "confidence": "medium",
+     "reason": "The first and third mentions explicitly identify Eliphaz’s son. The later chief likely represents the same Teman or his clan."
+    }
+   ]
+  },
+  "H201|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:omar",
+      "b1005:omar"
+     ],
+     "name_en": "Omar",
+     "confidence": "high",
+     "reason": "Both identify Eliphaz’s son and chief."
+    }
+   ]
+  },
+  "H6825|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:zepho",
+      "b1005:zepho"
+     ],
+     "name_en": "Zepho",
+     "confidence": "high",
+     "reason": "Both identify Eliphaz’s son and chief."
+    }
+   ]
+  },
+  "H1609|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:gatam",
+      "b1005:gatam"
+     ],
+     "name_en": "Gatam",
+     "confidence": "high",
+     "reason": "Both identify Eliphaz’s son and chief."
+    }
+   ]
+  },
+  "H7073|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b24:kenaz",
+       "b1005:kenaz"
+      ],
+      "name_en": "Kenaz",
+      "confidence": "high",
+      "reason": "Both are listed as chiefs among Eliphaz’s sons."
+     },
+     {
+      "members": [
+       "b25:kenaz"
+      ],
+      "name_en": "Kenaz",
+      "confidence": "medium",
+      "reason": "This is a chief named in the separate list at Genesis 36:42, with no explicit identification as Eliphaz’s son."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b24:kenaz",
+      "b1005:kenaz"
+     ],
+     "name_en": "Kenaz",
+     "confidence": "high",
+     "reason": "Both refer to Eliphaz’s son, listed as an Edomite chief."
+    },
+    {
+     "members": [
+      "b25:kenaz"
+     ],
+     "name_en": "Kenaz",
+     "confidence": "low",
+     "reason": "The later chief is not explicitly identified with Eliphaz’s son; they may be the same."
+    }
+   ]
+  },
+  "H8555|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b24:timna",
+       "b1005:timna"
+      ],
+      "name_en": "Timna",
+      "confidence": "high",
+      "reason": "Both identify Lotan’s sister; Genesis 36:12 also names her as Eliphaz’s concubine."
+     },
+     {
+      "members": [
+       "b25:timna"
+      ],
+      "name_en": "Timna",
+      "confidence": "medium",
+      "reason": "This is a chief named in the separate list at Genesis 36:40, not identified as the woman Timna."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b24:timna",
+      "b1005:timna"
+     ],
+     "name_en": "Timna",
+     "confidence": "high",
+     "reason": "Both identify Lotan’s sister."
+    },
+    {
+     "members": [
+      "b25:timna"
+     ],
+     "name_en": "Timna",
+     "confidence": "medium",
+     "reason": "An Edomite chief, not explicitly identified with Lotan’s sister."
+    }
+   ]
+  },
+  "H6002|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:amalek",
+      "b1005:amalek"
+     ],
+     "name_en": "Amalek",
+     "confidence": "high",
+     "reason": "Both identify Eliphaz and Timna’s son, listed among the chiefs."
+    }
+   ]
+  },
+  "H5184|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:nahath",
+      "b1005:nahath"
+     ],
+     "name_en": "Nahath",
+     "confidence": "high",
+     "reason": "Both identify Reuel’s son and chief."
+    }
+   ]
+  },
+  "H2226|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b24:zerah",
+       "b1005:zerah"
+      ],
+      "name_en": "Zerah",
+      "confidence": "high",
+      "reason": "Both identify Reuel’s son and chief."
+     },
+     {
+      "members": [
+       "b25:zerah"
+      ],
+      "name_en": "Zerah",
+      "confidence": "medium",
+      "reason": "This Zerah is identified as Jobab’s father, with no stated connection to Reuel’s son."
+     },
+     {
+      "members": [
+       "b27:zerah",
+       "b34:zerah"
+      ],
+      "name_en": "Zerah",
+      "confidence": "high",
+      "reason": "Both identify Judah and Tamar’s son, born as a twin with the scarlet thread."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b24:zerah",
+      "b1005:zerah"
+     ],
+     "name_en": "Zerah",
+     "confidence": "high",
+     "reason": "Both are Reuel’s son and an Edomite chief."
+    },
+    {
+     "members": [
+      "b25:zerah"
+     ],
+     "name_en": "Zerah",
+     "confidence": "medium",
+     "reason": "Jobab’s father; the text does not identify him with Reuel’s son."
+    },
+    {
+     "members": [
+      "b27:zerah",
+      "b34:zerah"
+     ],
+     "name_en": "Zerah",
+     "confidence": "high",
+     "reason": "Both refer to Judah and Tamar’s son."
+    }
+   ]
+  },
+  "H8048|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:shammah",
+      "b1005:shammah"
+     ],
+     "name_en": "Shammah",
+     "confidence": "high",
+     "reason": "Both identify Reuel’s son and chief."
+    }
+   ]
+  },
+  "H4199|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:mizzah",
+      "b1005:mizzah"
+     ],
+     "name_en": "Mizzah",
+     "confidence": "high",
+     "reason": "Both identify Reuel’s son and chief."
+    }
+   ]
+  },
+  "H8165|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:seir_person",
+      "b1005:seir"
+     ],
+     "name_en": "Seir",
+     "confidence": "high",
+     "reason": "Both identify the Horite ancestor and father of the listed sons."
+    }
+   ]
+  },
+  "H3877|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:lotan",
+      "b1005:lotan"
+     ],
+     "name_en": "Lotan",
+     "confidence": "high",
+     "reason": "Both identify Seir’s son, brother of Timna and father of Hori and Hemam."
+    }
+   ]
+  },
+  "H7732|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:shobal",
+      "b1005:shobal"
+     ],
+     "name_en": "Shobal",
+     "confidence": "high",
+     "reason": "Both identify Seir’s son and father of the listed descendants."
+    }
+   ]
+  },
+  "H1787|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:dishon",
+      "b1005:dishon"
+     ],
+     "name_en": "Dishon",
+     "confidence": "high",
+     "reason": "Both identify Seir’s son; the differing Hebrew spelling in the descriptors does not distinguish them."
+    }
+   ]
+  },
+  "H687|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:ezer",
+      "b1005:ezer"
+     ],
+     "name_en": "Ezer",
+     "confidence": "high",
+     "reason": "Both identify Seir’s son."
+    }
+   ]
+  },
+  "H1789|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:dishan",
+      "b1005:dishan"
+     ],
+     "name_en": "Dishan",
+     "confidence": "high",
+     "reason": "Both identify Seir’s son; the additional descendants in one descriptor are consistent."
+    }
+   ]
+  },
+  "H2753|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:hori",
+      "b1005:hori"
+     ],
+     "name_en": "Hori",
+     "confidence": "high",
+     "reason": "Both identify Lotan’s son."
+    }
+   ]
+  },
+  "H1967|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:hemam",
+      "b1005:hemam"
+     ],
+     "name_en": "Hemam",
+     "confidence": "high",
+     "reason": "Both identify Lotan’s son."
+    }
+   ]
+  },
+  "H5935|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:alvan",
+      "b1005:alvan"
+     ],
+     "name_en": "Alvan",
+     "confidence": "high",
+     "reason": "Both identify Shobal’s son."
+    }
+   ]
+  },
+  "H4506|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:manahath",
+      "b1005:manahath"
+     ],
+     "name_en": "Manahath",
+     "confidence": "high",
+     "reason": "Both are Shobal’s child in Genesis 36:23."
+    }
+   ]
+  },
+  "H5858|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:ebal",
+      "b1005:ebal"
+     ],
+     "name_en": "Ebal",
+     "confidence": "high",
+     "reason": "Both are Shobal’s child in Genesis 36:23."
+    }
+   ]
+  },
+  "H8195|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:shepho",
+      "b1005:shepho"
+     ],
+     "name_en": "Shepho",
+     "confidence": "high",
+     "reason": "Both are Shobal’s child in Genesis 36:23."
+    }
+   ]
+  },
+  "H208|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b24:onam",
+      "b1005:onam"
+     ],
+     "name_en": "Onam",
+     "confidence": "high",
+     "reason": "Both are Shobal’s child in Genesis 36:23."
+    }
+   ]
+  },
+  "H1106|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b25:bela"
+     ],
+     "name_en": "Bela",
+     "confidence": "high",
+     "reason": "This Bela is Beor’s son and an Edomite king."
+    },
+    {
+     "members": [
+      "b34:bela"
+     ],
+     "name_en": "Bela",
+     "confidence": "high",
+     "reason": "This Bela is Benjamin’s son."
+    }
+   ]
+  },
+  "H7586|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b25:shaul"
+     ],
+     "name_en": "Shaul",
+     "confidence": "high",
+     "reason": "This Shaul is an Edomite king who succeeded Samlah."
+    },
+    {
+     "members": [
+      "b34:shaul"
+     ],
+     "name_en": "Shaul",
+     "confidence": "high",
+     "reason": "This Shaul is Simeon’s son."
+    }
+   ]
+  },
+  "H7344|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b25:rehoboth"
+     ],
+     "name_en": "Rehoboth",
+     "confidence": "high",
+     "reason": "This is the place by the River associated with Shaul."
+    },
+    {
+     "members": [
+      "b1001:rehoboth"
+     ],
+     "name_en": "Rehoboth-ir",
+     "confidence": "high",
+     "reason": "This is the city built by Asshur, distinguished in the text as Rehoboth-ir."
+    }
+   ]
+  },
+  "ishmaelites|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b26:ishmaelites",
+      "b28:ishmaelites"
+     ],
+     "name_en": "Ishmaelites",
+     "confidence": "high",
+     "reason": "The people who sold Joseph are the same Ishmaelites from whose hand he was bought."
+    }
+   ]
+  },
+  "H6318|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b26:potiphar",
+      "b28:potiphar"
+     ],
+     "name_en": "Potiphar",
+     "confidence": "high",
+     "reason": "Both passages identify him as Pharaoh’s officer and captain of the guard, Joseph’s purchaser and master."
+    }
+   ]
+  },
+  "H6147|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b27:er",
+      "b34:er"
+     ],
+     "name_en": "Er",
+     "confidence": "high",
+     "reason": "Both are Judah’s son; Genesis 46:12 recalls the same son who died."
+    }
+   ]
+  },
+  "H209|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b27:onan",
+      "b34:onan"
+     ],
+     "name_en": "Onan",
+     "confidence": "high",
+     "reason": "Both are Judah’s son; Genesis 46:12 recalls the same son who died."
+    }
+   ]
+  },
+  "H7956|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b27:shelah",
+      "b34:shelah"
+     ],
+     "name_en": "Shelah",
+     "confidence": "high",
+     "reason": "Both are Judah’s son."
+    }
+   ]
+  },
+  "H6557|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b27:perez",
+      "b34:perez"
+     ],
+     "name_en": "Perez",
+     "confidence": "high",
+     "reason": "Both are Judah’s son, born to Tamar."
+    }
+   ]
+  },
+  "prison|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b28:prison",
+      "b29:prison"
+     ],
+     "name_en": "prison",
+     "confidence": "high",
+     "reason": "Both refer to the prison where Joseph and Pharaoh’s officials were confined."
+    }
+   ]
+  },
+  "chief butler|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b29:chief_butler",
+      "b30:chief_butler"
+     ],
+     "name_en": "chief butler",
+     "confidence": "high",
+     "reason": "The imprisoned cupbearer is restored and later recounts the events to Pharaoh."
+    }
+   ]
+  },
+  "chief baker|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b29:chief_baker",
+      "b30:chief_baker"
+     ],
+     "name_en": "chief baker",
+     "confidence": "high",
+     "reason": "Both describe the same official who dreamed with the cupbearer and was hanged."
+    }
+   ]
+  },
+  "captain of the guard|person": {
+   "by": "gpt-6.1-terra",
+   "escalated": true,
+   "previous": {
+    "by": "gpt-6-luna",
+    "individuals": [
+     {
+      "members": [
+       "b29:captain_guard",
+       "b30:captain_guard"
+      ],
+      "name_en": "captain of the guard",
+      "confidence": "medium",
+      "reason": "Both references concern the captain responsible for Joseph and the imprisoned officials; the context points to Potiphar."
+     }
+    ]
+   },
+   "individuals": [
+    {
+     "members": [
+      "b29:captain_guard",
+      "b30:captain_guard"
+     ],
+     "name_en": "captain of the guard",
+     "confidence": "high",
+     "reason": "Both references describe the captain responsible for the prison where Joseph served the two officials."
+    }
+   ]
+  },
+  "H4713|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b30:egyptians",
+      "b31:egyptians",
+      "b33:egyptians",
+      "b35:egyptians",
+      "b35:egyptian_people",
+      "b35:egyptian_field_sellers",
+      "b37:egyptians"
+     ],
+     "name_en": "Egyptians",
+     "confidence": "high",
+     "reason": "All members refer to the Egyptian people in the same land; the passages describe different events involving them."
+    }
+   ]
+  },
+  "H621|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b30:as_enath",
+      "b34:asenath"
+     ],
+     "name_en": "Asenath",
+     "confidence": "high",
+     "reason": "Both are Joseph’s wife, daughter of Poti-pherah, and mother of his sons."
+    }
+   ]
+  },
+  "H6319|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b30:poti_phera",
+      "b34:potipherah"
+     ],
+     "name_en": "Poti-pherah",
+     "confidence": "high",
+     "reason": "Both identify Asenath’s father, priest of On."
+    }
+   ]
+  },
+  "H204|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b30:on",
+      "b34:on"
+     ],
+     "name_en": "On",
+     "confidence": "high",
+     "reason": "Both references identify the city where Poti-pherah served as priest."
+    }
+   ]
+  },
+  "H4519|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b30:manasseh",
+      "b34:manasseh",
+      "b36:manasseh",
+      "b37:manasseh"
+     ],
+     "name_en": "Manasseh",
+     "confidence": "high",
+     "reason": "All references describe Joseph’s firstborn son; Genesis 50:23 mentions his descendant Machir."
+    }
+   ]
+  },
+  "H669|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b30:ephraim",
+      "b34:ephraim",
+      "b36:ephraim",
+      "b37:ephraim"
+     ],
+     "name_en": "Ephraim",
+     "confidence": "high",
+     "reason": "All references describe Joseph’s younger son and his descendants."
+    }
+   ]
+  },
+  "joseph’s brothers|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b30:joseph_brothers",
+      "b31:brothers"
+     ],
+     "name_en": "Joseph’s brothers",
+     "confidence": "high",
+     "reason": "Both refer to Jacob’s sons as a group; the passages describe their journeys and dealings in Egypt."
+    }
+   ]
+  },
+  "jacob’s father|person": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b31:father"
+     ],
+     "name_en": "Jacob (Israel)",
+     "confidence": "high",
+     "reason": "The passage explicitly identifies the brothers’ living father as Jacob/Israel."
+    },
+    {
+     "members": [
+      "b33:jacob_father"
+     ],
+     "name_en": "Isaac",
+     "confidence": "high",
+     "reason": "This refers to Jacob’s deceased father, Isaac."
+    }
+   ]
+  },
+  "judah's brothers|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b32:judahs_brothers",
+      "b1006:judahs_brothers"
+     ],
+     "name_en": "Judah’s brothers",
+     "confidence": "high",
+     "reason": "Both references concern Judah’s brothers accompanying him in the events surrounding Benjamin and their father."
+    }
+   ]
+  },
+  "H1657|geo": {
+   "by": "gpt-6-luna",
+   "individuals": [
+    {
+     "members": [
+      "b33:goshen",
+      "b35:goshen",
+      "b37:goshen"
+     ],
+     "name_en": "Goshen",
+     "confidence": "high",
+     "reason": "All references identify the same land in Egypt associated with Jacob’s family and Joseph’s household."
+    }
+   ]
+  }
+ },
+ "aliasMerges": [
+  {
+   "ns": [
+    0,
+    29,
+    285,
+    286,
+    318,
+    319,
+    508,
+    510,
+    529
+   ],
+   "name_en": "God",
+   "reason": "Names and titles of the God of Israel."
+  },
+  {
+   "ns": [
+    91,
+    97
+   ],
+   "name_en": "Noah’s wife",
+   "reason": "Both designate Noah’s wife."
+  },
+  {
+   "ns": [
+    131,
+    751
+   ],
+   "name_en": "Mizraim",
+   "reason": "Both designate the father of Ludim and related peoples."
+  },
+  {
+   "ns": [
+    218,
+    415
+   ],
+   "name_en": "Terah",
+   "reason": "Abraham’s father."
+  },
+  {
+   "ns": [
+    219,
+    320
+   ],
+   "name_en": "Abraham",
+   "reason": "Abram was renamed Abraham."
+  },
+  {
+   "ns": [
+    224,
+    321
+   ],
+   "name_en": "Sarah",
+   "reason": "Sarai was renamed Sarah."
+  },
+  {
+   "ns": [
+    251,
+    282
+   ],
+   "name_en": "Bera",
+   "reason": "The king of Sodom in the same account."
+  },
+  {
+   "ns": [
+    309,
+    371
+   ],
+   "name_en": "Hagar",
+   "reason": "Sarah’s bondwoman."
+  },
+  {
+   "ns": [
+    315,
+    361
+   ],
+   "name_en": "Ishmael",
+   "reason": "Hagar’s son by Abraham."
+  },
+  {
+   "ns": [
+    322,
+    372,
+    679
+   ],
+   "name_en": "Isaac",
+   "reason": "Sarah’s son and Jacob’s father."
+  },
+  {
+   "ns": [
+    412,
+    535
+   ],
+   "name_en": "Deborah",
+   "reason": "Rebekah’s nurse."
+  },
+  {
+   "ns": [
+    448,
+    450
+   ],
+   "name_en": "Esau",
+   "reason": "Esau was also called Edom."
+  },
+  {
+   "ns": [
+    449,
+    523,
+    539,
+    678,
+    690,
+    759
+   ],
+   "name_en": "Jacob",
+   "reason": "Jacob was renamed Israel; the other entries designate the brothers’ father."
+  },
+  {
+   "ns": [
+    462,
+    467
+   ],
+   "name_en": "Basemath",
+   "reason": "Esau’s wife, Ishmael’s daughter and Nebaioth’s sister, also called Mahalath."
+  },
+  {
+   "ns": [
+    475,
+    633
+   ],
+   "name_en": "Rachel",
+   "reason": "Joseph’s mother."
+  },
+  {
+   "ns": [
+    491,
+    672,
+    677,
+    757
+   ],
+   "name_en": "Joseph",
+   "reason": "Pharaoh named Joseph Zaphenath-paneah; Joseph was the Egyptian lord."
+  },
+  {
+   "ns": [
+    545,
+    546,
+    680,
+    758
+   ],
+   "name_en": "Benjamin",
+   "reason": "Ben-oni was renamed Benjamin, the youngest brother."
+  },
+  {
+   "ns": [
+    630,
+    662
+   ],
+   "name_en": "Potiphar",
+   "reason": "Pharaoh’s captain of the guard and Joseph’s master."
+  },
+  {
+   "ns": [
+    682,
+    686
+   ],
+   "name_en": "Joseph’s steward",
+   "reason": "The man over Joseph’s household in the same narrative."
+  }
+ ]
+}

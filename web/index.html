@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanakh — a reader and knowledge graph</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/"><span class="brand-he">תנ״ך</span><span class="brand-en">Tanakh</span></a>
+    <nav class="top-nav">
+      <a href="#/">Books</a>
+      <a href="#/entities/genesis">People &amp; places</a>
+      <a href="#/about">About</a>
+    </nav>
+    <form class="top-search" id="search-form" role="search">
+      <input id="search-input" type="search" placeholder="Search Hebrew or English…" aria-label="Search">
+    </form>
+  </div>
+</header>
+<main id="app" class="page" aria-live="polite"><p class="loading">Loading…</p></main>
+<footer class="foot">
+  <p>Hebrew text: Westminster Leningrad Codex (public domain) via the Open Scriptures Hebrew Bible (lemma and morphology CC BY 4.0).
+  English: JPS 1917 (public domain), via Sefaria. Graph, summaries and cards are machine-generated from the text and cite their verses; they are not reviewed scholarship.</p>
+</footer>
+<script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+ "book": "Gen",
+ "model": "gpt-6-luna",
+ "tier": "flex",
+ "prompt": "extract-v2",
+ "bundles": 7,
+ "failed": 0,
+ "entities": 100,
+ "relations": 101,
+ "events": 20,
+ "quarantined": 2,
+ "input_tokens": 15065,
+ "cached_tokens": 9100,
+ "output_tokens": 11109,
+ "usd": 0.003121,
+ "seconds": 62
+}

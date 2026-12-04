@@ -1,0 +1,55 @@
+Gen: 1533 verses, 93 passages -> 37 bundles; running 37 with gpt-6-luna
+  bundle 4 Gen.5.28–Gen.6.22: 19 ent, 16 rel, 6 ev, 4 quarantined, $0.0007  [1/37, spent $0.003]
+  bundle 5 Gen.7.1–Gen.8.14: 19 ent, 15 rel, 6 ev, 2 quarantined, $0.0008  [2/37, spent $0.004]
+  bundle 2 Gen.2.4–Gen.3.24: 17 ent, 16 rel, 9 ev, 0 quarantined, $0.0009  [3/37, spent $0.005]
+  bundle 1 Gen.1.1–Gen.2.3: 26 ent, 26 rel, 2 ev, 0 quarantined, $0.0009  [4/37, spent $0.006]
+  bundle 10 Gen.16.1–Gen.17.27: 21 ent, 36 rel, 7 ev, 1 quarantined, $0.0012  [5/37, spent $0.007]
+  bundle 8 Gen.12.1–Gen.13.18: 24 ent, 31 rel, 12 ev, 1 quarantined, $0.0012  [6/37, spent $0.008]
+  bundle 3 Gen.4.1–Gen.5.27: 32 ent, 40 rel, 16 ev, 1 quarantined, $0.0015  [7/37, spent $0.009]
+  bundle 12 Gen.19.31–Gen.20.18: 21 ent, 22 rel, 8 ev, 0 quarantined, $0.0008  [8/37, spent $0.010]
+  bundle 13 Gen.21.1–Gen.21.34: 19 ent, 22 rel, 10 ev, 1 quarantined, $0.0010  [9/37, spent $0.011]
+  bundle 7 Gen.10.15–Gen.11.32: 67 ent, 46 rel, 4 ev, 24 quarantined, $0.0020  [10/37, spent $0.013]
+  bundle 6 Gen.8.15–Gen.10.14: 61 ent, 39 rel, 9 ev, 27 quarantined, $0.0020  [11/37, spent $0.015]
+  bundle 11 Gen.18.1–Gen.19.30: 26 ent, 34 rel, 14 ev, 0 quarantined, $0.0014  [12/37, spent $0.017]
+  bundle 9 Gen.14.1–Gen.15.21: 77 ent, 62 rel, 7 ev, 1 quarantined, $0.0022  [13/37, spent $0.019]
+  bundle 15 Gen.24.1–Gen.24.65: 25 ent, 27 rel, 8 ev, 2 quarantined, $0.0013  [14/37, spent $0.020]
+  bundle 17 Gen.26.1–Gen.26.35: 24 ent, 27 rel, 8 ev, 1 quarantined, $0.0010  [15/37, spent $0.021]
+  bundle 14 Gen.22.1–Gen.23.20: 44 ent, 52 rel, 7 ev, 3 quarantined, $0.0017  [16/37, spent $0.023]
+  bundle 18 Gen.27.1–Gen.28.9: 18 ent, 31 rel, 5 ev, 1 quarantined, $0.0011  [17/37, spent $0.024]
+  bundle 21 Gen.31.43–Gen.32.3: 19 ent, 20 rel, 6 ev, 0 quarantined, $0.0007  [18/37, spent $0.025]
+  bundle 22 Gen.32.4–Gen.33.17: 27 ent, 12 rel, 10 ev, 1 quarantined, $0.0010  [19/37, spent $0.026]
+  bundle 16 Gen.24.66–Gen.25.34: 58 ent, 54 rel, 16 ev, 19 quarantined, $0.0021  [20/37, spent $0.028]
+  bundle 28 Gen.39.1–Gen.39.23: 13 ent, 13 rel, 5 ev, 2 quarantined, $0.0005  [21/37, spent $0.028]
+  bundle 26 Gen.37.1–Gen.37.36: 24 ent, 19 rel, 5 ev, 3 quarantined, $0.0009  [22/37, spent $0.029]
+  bundle 23 Gen.33.18–Gen.35.8: 29 ent, 35 rel, 13 ev, 0 quarantined, $0.0013  [23/37, spent $0.031]
+  bundle 25 Gen.36.31–Gen.36.43: 38 ent, 32 rel, 11 ev, 0 quarantined, $0.0011  [24/37, spent $0.032]
+  bundle 29 Gen.40.1–Gen.40.23: 12 ent, 12 rel, 9 ev, 0 quarantined, $0.0006  [25/37, spent $0.032]
+  bundle 27 Gen.38.1–Gen.38.30: 22 ent, 29 rel, 13 ev, 0 quarantined, $0.0010  [26/37, spent $0.033]
+  bundle 19 Gen.28.10–Gen.30.21: 35 ent, 64 rel, 16 ev, 1 quarantined, $0.0017  [27/37, spent $0.035]
+  bundle 32 Gen.43.33–Gen.44.17: 12 ent, 7 rel, 3 ev, 0 quarantined, $0.0004  [28/37, spent $0.035]
+  bundle 20 Gen.30.22–Gen.31.42: 25 ent, 31 rel, 8 ev, 1 quarantined, $0.0010  [29/37, spent $0.036]
+  bundle 33 Gen.44.18–Gen.46.7: 16 ent, 20 rel, 4 ev, 2 quarantined, $0.0009  [30/37, spent $0.037]
+  bundle 31 Gen.42.10–Gen.43.32: 24 ent, 27 rel, 7 ev, 0 quarantined, $0.0012  [31/37, spent $0.038]
+  bundle 35 Gen.46.28–Gen.47.31: 17 ent, 18 rel, 8 ev, 0 quarantined, $0.0010  [32/37, spent $0.039]
+  bundle 30 Gen.41.1–Gen.42.9: 24 ent, 29 rel, 12 ev, 0 quarantined, $0.0013  [33/37, spent $0.041]
+  bundle 37 Gen.49.27–Gen.50.26: 29 ent, 29 rel, 6 ev, 0 quarantined, $0.0009  [34/37, spent $0.042]
+  bundle 36 Gen.48.1–Gen.49.26: 34 ent, 37 rel, 4 ev, 0 quarantined, $0.0012  [35/37, spent $0.043]
+  bundle 24 Gen.35.9–Gen.36.30: 92 ent, 110 rel, 6 ev, 1 quarantined, $0.0028  [36/37, spent $0.046]
+  bundle 34 Gen.46.8–Gen.46.27: 84 ent, 94 rel, 4 ev, 1 quarantined, $0.0023  [37/37, spent $0.048]
+{
+  book: 'Gen',
+  model: 'gpt-6-luna',
+  tier: 'flex',
+  prompt: 'extract-v2',
+  bundles: 37,
+  failed: 0,
+  entities: 1174,
+  relations: 1234,
+  events: 304,
+  quarantined: 100,
+  input_tokens: 206473,
+  cached_tokens: 61023,
+  output_tokens: 152460,
+  usd: 0.04569261499999999,
+  seconds: 333
+}

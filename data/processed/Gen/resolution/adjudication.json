@@ -1,0 +1,7263 @@
+{
+ "counts": {
+  "keep": 747,
+  "correct": 126,
+  "reject": 163,
+  "unchecked": 0
+ },
+ "refusedBatches": 0,
+ "verdicts": {
+  "0": {
+   "n": 0,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "1": {
+   "n": 1,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "2": {
+   "n": 2,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "3": {
+   "n": 3,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "4": {
+   "n": 4,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "5": {
+   "n": 5,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "6": {
+   "n": 6,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "7": {
+   "n": 7,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "8": {
+   "n": 8,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "9": {
+   "n": 9,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "10": {
+   "n": 10,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "11": {
+   "n": 11,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "12": {
+   "n": 12,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "13": {
+   "n": 13,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "14": {
+   "n": 14,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "15": {
+   "n": 15,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "16": {
+   "n": 16,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "17": {
+   "n": 17,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "18": {
+   "n": 18,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "19": {
+   "n": 19,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "20": {
+   "n": 20,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "21": {
+   "n": 21,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "22": {
+   "n": 22,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "23": {
+   "n": 23,
+   "verdict": "reject",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": "Told to fill the seas, not part of them."
+  },
+  "24": {
+   "n": 24,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "25": {
+   "n": 25,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "26": {
+   "n": 26,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "27": {
+   "n": 27,
+   "verdict": "correct",
+   "predicate": "created",
+   "reversed": false,
+   "reason": "God planted the garden."
+  },
+  "28": {
+   "n": 28,
+   "verdict": "correct",
+   "predicate": "created",
+   "reversed": false,
+   "reason": "God formed the man."
+  },
+  "29": {
+   "n": 29,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "30": {
+   "n": 30,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Pishon encircles Havilah."
+  },
+  "31": {
+   "n": 31,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Gihon encircles Cush."
+  },
+  "32": {
+   "n": 32,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "The river flows east of Asshur."
+  },
+  "33": {
+   "n": 33,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God placed Adam in the garden."
+  },
+  "34": {
+   "n": 34,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "35": {
+   "n": 35,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "36": {
+   "n": 36,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "37": {
+   "n": 37,
+   "verdict": "keep",
+   "predicate": "cursed",
+   "reversed": false,
+   "reason": ""
+  },
+  "38": {
+   "n": 38,
+   "verdict": "reject",
+   "predicate": "cursed",
+   "reversed": false,
+   "reason": "The ground, not the garden, is cursed."
+  },
+  "39": {
+   "n": 39,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "40": {
+   "n": 40,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God placed the cherubim east of Eden."
+  },
+  "41": {
+   "n": 41,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "42": {
+   "n": 42,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "43": {
+   "n": 43,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "44": {
+   "n": 44,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "45": {
+   "n": 45,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "46": {
+   "n": 46,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "47": {
+   "n": 47,
+   "verdict": "correct",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "Cain dwelt in Nod."
+  },
+  "48": {
+   "n": 48,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Nod is east of Eden."
+  },
+  "49": {
+   "n": 49,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "50": {
+   "n": 50,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "51": {
+   "n": 51,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "52": {
+   "n": 52,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "53": {
+   "n": 53,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Cain named the city after his son."
+  },
+  "54": {
+   "n": 54,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "55": {
+   "n": 55,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "56": {
+   "n": 56,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "57": {
+   "n": 57,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "58": {
+   "n": 58,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "59": {
+   "n": 59,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "60": {
+   "n": 60,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "61": {
+   "n": 61,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "62": {
+   "n": 62,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Naamah is identified only as Tubal-cain’s sister."
+  },
+  "63": {
+   "n": 63,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "64": {
+   "n": 64,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "65": {
+   "n": 65,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "66": {
+   "n": 66,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "67": {
+   "n": 67,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "68": {
+   "n": 68,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "69": {
+   "n": 69,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "70": {
+   "n": 70,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "71": {
+   "n": 71,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Enoch walked with God."
+  },
+  "72": {
+   "n": 72,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "73": {
+   "n": 73,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "74": {
+   "n": 74,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "75": {
+   "n": 75,
+   "verdict": "keep",
+   "predicate": "cursed",
+   "reversed": false,
+   "reason": ""
+  },
+  "76": {
+   "n": 76,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "77": {
+   "n": 77,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Cain slew Abel."
+  },
+  "78": {
+   "n": 78,
+   "verdict": "reject",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "God speaks to Cain, not Abel."
+  },
+  "79": {
+   "n": 79,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The son is not named in the cited verse."
+  },
+  "80": {
+   "n": 80,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "81": {
+   "n": 81,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "82": {
+   "n": 82,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "83": {
+   "n": 83,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "84": {
+   "n": 84,
+   "verdict": "keep",
+   "predicate": "covenant_with",
+   "reversed": false,
+   "reason": ""
+  },
+  "85": {
+   "n": 85,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Noah entered the ark."
+  },
+  "86": {
+   "n": 86,
+   "verdict": "keep",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "87": {
+   "n": 87,
+   "verdict": "keep",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "88": {
+   "n": 88,
+   "verdict": "keep",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "89": {
+   "n": 89,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "90": {
+   "n": 90,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "91": {
+   "n": 91,
+   "verdict": "correct",
+   "predicate": "cursed",
+   "reversed": false,
+   "reason": "God cursed the ground."
+  },
+  "92": {
+   "n": 92,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "93": {
+   "n": 93,
+   "verdict": "correct",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": "Shem is one of Noah’s sons."
+  },
+  "94": {
+   "n": 94,
+   "verdict": "correct",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": "Ham is one of Noah’s sons."
+  },
+  "95": {
+   "n": 95,
+   "verdict": "correct",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": "Japheth is one of Noah’s sons."
+  },
+  "96": {
+   "n": 96,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "97": {
+   "n": 97,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "98": {
+   "n": 98,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "99": {
+   "n": 99,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "100": {
+   "n": 100,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "101": {
+   "n": 101,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "102": {
+   "n": 102,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "103": {
+   "n": 103,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "104": {
+   "n": 104,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "105": {
+   "n": 105,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "106": {
+   "n": 106,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "The altar’s location is not stated."
+  },
+  "107": {
+   "n": 107,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "108": {
+   "n": 108,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Noah is Japheth’s father."
+  },
+  "109": {
+   "n": 109,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "110": {
+   "n": 110,
+   "verdict": "reject",
+   "predicate": "covenant_with",
+   "reversed": false,
+   "reason": "The cited verse does not mention a covenant or God."
+  },
+  "111": {
+   "n": 111,
+   "verdict": "reject",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": "The speaker and recipient are not identified in the cited verse."
+  },
+  "112": {
+   "n": 112,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "113": {
+   "n": 113,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "114": {
+   "n": 114,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "115": {
+   "n": 115,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "116": {
+   "n": 116,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "117": {
+   "n": 117,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "118": {
+   "n": 118,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "119": {
+   "n": 119,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "120": {
+   "n": 120,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "121": {
+   "n": 121,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "122": {
+   "n": 122,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "123": {
+   "n": 123,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "124": {
+   "n": 124,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "125": {
+   "n": 125,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "126": {
+   "n": 126,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "127": {
+   "n": 127,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "128": {
+   "n": 128,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "129": {
+   "n": 129,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "130": {
+   "n": 130,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "131": {
+   "n": 131,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "132": {
+   "n": 132,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "133": {
+   "n": 133,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "134": {
+   "n": 134,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "135": {
+   "n": 135,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "136": {
+   "n": 136,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "137": {
+   "n": 137,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "138": {
+   "n": 138,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "139": {
+   "n": 139,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "140": {
+   "n": 140,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "141": {
+   "n": 141,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "142": {
+   "n": 142,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "143": {
+   "n": 143,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "144": {
+   "n": 144,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "145": {
+   "n": 145,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "146": {
+   "n": 146,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "147": {
+   "n": 147,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "148": {
+   "n": 148,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Resen lies between Nineveh and Calah."
+  },
+  "149": {
+   "n": 149,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Resen lies between Nineveh and Calah."
+  },
+  "150": {
+   "n": 150,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "151": {
+   "n": 151,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "152": {
+   "n": 152,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "153": {
+   "n": 153,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "154": {
+   "n": 154,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Mizraim is not mentioned in the cited verse."
+  },
+  "155": {
+   "n": 155,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Mizraim is not mentioned in the cited verse."
+  },
+  "156": {
+   "n": 156,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Mizraim is not mentioned in the cited verse."
+  },
+  "157": {
+   "n": 157,
+   "verdict": "keep",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": ""
+  },
+  "158": {
+   "n": 158,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "159": {
+   "n": 159,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "160": {
+   "n": 160,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Canaan is not mentioned in the cited verse."
+  },
+  "161": {
+   "n": 161,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Canaan is not mentioned in the cited verse."
+  },
+  "162": {
+   "n": 162,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Canaan is not mentioned in the cited verse."
+  },
+  "163": {
+   "n": 163,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Canaan is not mentioned in the cited verse."
+  },
+  "164": {
+   "n": 164,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Canaan is not mentioned in the cited verse."
+  },
+  "165": {
+   "n": 165,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Canaan is not mentioned in the cited verse."
+  },
+  "166": {
+   "n": 166,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "The verse does not state descent from Canaan."
+  },
+  "167": {
+   "n": 167,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "The verse does not state descent from Canaan."
+  },
+  "168": {
+   "n": 168,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "The verse does not state descent from Canaan."
+  },
+  "169": {
+   "n": 169,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Shem is not mentioned in the verse."
+  },
+  "170": {
+   "n": 170,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Shem is called father of Eber's children, not Eber's parent."
+  },
+  "171": {
+   "n": 171,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "172": {
+   "n": 172,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "173": {
+   "n": 173,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "174": {
+   "n": 174,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "175": {
+   "n": 175,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "176": {
+   "n": 176,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "177": {
+   "n": 177,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "178": {
+   "n": 178,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "179": {
+   "n": 179,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "180": {
+   "n": 180,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "181": {
+   "n": 181,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "182": {
+   "n": 182,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "183": {
+   "n": 183,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "184": {
+   "n": 184,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "185": {
+   "n": 185,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "186": {
+   "n": 186,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "187": {
+   "n": 187,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "188": {
+   "n": 188,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "189": {
+   "n": 189,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "190": {
+   "n": 190,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited fragment does not name the parent."
+  },
+  "191": {
+   "n": 191,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited fragment does not name the parent."
+  },
+  "192": {
+   "n": 192,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited fragment does not name the parent."
+  },
+  "193": {
+   "n": 193,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited fragment does not name the parent."
+  },
+  "194": {
+   "n": 194,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited fragment does not name the parent."
+  },
+  "195": {
+   "n": 195,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited fragment does not name the parent."
+  },
+  "196": {
+   "n": 196,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "197": {
+   "n": 197,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "198": {
+   "n": 198,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "199": {
+   "n": 199,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "200": {
+   "n": 200,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "201": {
+   "n": 201,
+   "verdict": "reject",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "The verse does not say God named the city."
+  },
+  "202": {
+   "n": 202,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "203": {
+   "n": 203,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "204": {
+   "n": 204,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "205": {
+   "n": 205,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "206": {
+   "n": 206,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "207": {
+   "n": 207,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "208": {
+   "n": 208,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "209": {
+   "n": 209,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "210": {
+   "n": 210,
+   "verdict": "keep",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "211": {
+   "n": 211,
+   "verdict": "keep",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "212": {
+   "n": 212,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "213": {
+   "n": 213,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "214": {
+   "n": 214,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "215": {
+   "n": 215,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "216": {
+   "n": 216,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "217": {
+   "n": 217,
+   "verdict": "reject",
+   "predicate": "cursed",
+   "reversed": false,
+   "reason": "God promises to curse those who curse Abram."
+  },
+  "218": {
+   "n": 218,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "219": {
+   "n": 219,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "220": {
+   "n": 220,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "221": {
+   "n": 221,
+   "verdict": "keep",
+   "predicate": "appeared_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "222": {
+   "n": 222,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "223": {
+   "n": 223,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "224": {
+   "n": 224,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Abram camped east of Beth-el."
+  },
+  "225": {
+   "n": 225,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "226": {
+   "n": 226,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "227": {
+   "n": 227,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "228": {
+   "n": 228,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Pharaoh treated Abram well; gifts are not specified."
+  },
+  "229": {
+   "n": 229,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God plagued Pharaoh."
+  },
+  "230": {
+   "n": 230,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "231": {
+   "n": 231,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Pharaoh ordered Abram sent away."
+  },
+  "232": {
+   "n": 232,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "They were kin; Lot was Abram’s nephew."
+  },
+  "233": {
+   "n": 233,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "234": {
+   "n": 234,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God destroyed Sodom."
+  },
+  "235": {
+   "n": 235,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God destroyed Gomorrah."
+  },
+  "236": {
+   "n": 236,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "237": {
+   "n": 237,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "238": {
+   "n": 238,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "239": {
+   "n": 239,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "240": {
+   "n": 240,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "241": {
+   "n": 241,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "242": {
+   "n": 242,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "243": {
+   "n": 243,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "244": {
+   "n": 244,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "245": {
+   "n": 245,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "246": {
+   "n": 246,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "247": {
+   "n": 247,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "248": {
+   "n": 248,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "249": {
+   "n": 249,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "250": {
+   "n": 250,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "251": {
+   "n": 251,
+   "verdict": "reject",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": "Others served Chedorlaomer, not himself."
+  },
+  "252": {
+   "n": 252,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "253": {
+   "n": 253,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "254": {
+   "n": 254,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "255": {
+   "n": 255,
+   "verdict": "reject",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": "The cited verse does not identify the attackers."
+  },
+  "256": {
+   "n": 256,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "Chedorlaomer is not identified in the cited verse."
+  },
+  "257": {
+   "n": 257,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "The travelers are not identified in the cited verse."
+  },
+  "258": {
+   "n": 258,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "259": {
+   "n": 259,
+   "verdict": "reject",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": "The attackers are not identified in the cited verse."
+  },
+  "260": {
+   "n": 260,
+   "verdict": "reject",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": "The attackers are not identified in the cited verse."
+  },
+  "261": {
+   "n": 261,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "262": {
+   "n": 262,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "The battle was in Siddim; Sodom's location is not stated."
+  },
+  "263": {
+   "n": 263,
+   "verdict": "reject",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": "The five opposing kings are not identified in this verse."
+  },
+  "264": {
+   "n": 264,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Lot was Abram's nephew."
+  },
+  "265": {
+   "n": 265,
+   "verdict": "correct",
+   "predicate": "allied_with",
+   "reversed": false,
+   "reason": "Mamre was Abram's ally."
+  },
+  "266": {
+   "n": 266,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "267": {
+   "n": 267,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "268": {
+   "n": 268,
+   "verdict": "keep",
+   "predicate": "allied_with",
+   "reversed": false,
+   "reason": ""
+  },
+  "269": {
+   "n": 269,
+   "verdict": "keep",
+   "predicate": "allied_with",
+   "reversed": false,
+   "reason": ""
+  },
+  "270": {
+   "n": 270,
+   "verdict": "keep",
+   "predicate": "allied_with",
+   "reversed": false,
+   "reason": ""
+  },
+  "271": {
+   "n": 271,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "272": {
+   "n": 272,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "273": {
+   "n": 273,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Hobah is near Damascus, not in it."
+  },
+  "274": {
+   "n": 274,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "275": {
+   "n": 275,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "276": {
+   "n": 276,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "277": {
+   "n": 277,
+   "verdict": "keep",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "278": {
+   "n": 278,
+   "verdict": "reject",
+   "predicate": "created",
+   "reversed": false,
+   "reason": "The promised land is not specifically mentioned."
+  },
+  "279": {
+   "n": 279,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "280": {
+   "n": 280,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "281": {
+   "n": 281,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "282": {
+   "n": 282,
+   "verdict": "reject",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "God promises numerous descendants to Abram."
+  },
+  "283": {
+   "n": 283,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Abram was brought out of Ur."
+  },
+  "284": {
+   "n": 284,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God promises to give the land to Abram."
+  },
+  "285": {
+   "n": 285,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "286": {
+   "n": 286,
+   "verdict": "reject",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "The cited verse does not identify the heifer."
+  },
+  "287": {
+   "n": 287,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "288": {
+   "n": 288,
+   "verdict": "reject",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": "The burial place is not stated."
+  },
+  "289": {
+   "n": 289,
+   "verdict": "keep",
+   "predicate": "covenant_with",
+   "reversed": false,
+   "reason": ""
+  },
+  "290": {
+   "n": 290,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "291": {
+   "n": 291,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "Egypt's river marks a boundary of the land."
+  },
+  "292": {
+   "n": 292,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Hagar was Sarah's handmaid."
+  },
+  "293": {
+   "n": 293,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "294": {
+   "n": 294,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Hagar was Sarah's handmaid."
+  },
+  "295": {
+   "n": 295,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "296": {
+   "n": 296,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "The angel found Hagar."
+  },
+  "297": {
+   "n": 297,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "298": {
+   "n": 298,
+   "verdict": "correct",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "Hagar was found in the wilderness."
+  },
+  "299": {
+   "n": 299,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "300": {
+   "n": 300,
+   "verdict": "reject",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "The angel, not God, speaks."
+  },
+  "301": {
+   "n": 301,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "302": {
+   "n": 302,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "303": {
+   "n": 303,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "304": {
+   "n": 304,
+   "verdict": "reject",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "The verse does not identify the namer."
+  },
+  "305": {
+   "n": 305,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "God is not described as their ancestor."
+  },
+  "306": {
+   "n": 306,
+   "verdict": "keep",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": ""
+  },
+  "307": {
+   "n": 307,
+   "verdict": "keep",
+   "predicate": "covenant_with",
+   "reversed": false,
+   "reason": ""
+  },
+  "308": {
+   "n": 308,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God promises Canaan; it is the gift, not the recipient."
+  },
+  "309": {
+   "n": 309,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "310": {
+   "n": 310,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "311": {
+   "n": 311,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "312": {
+   "n": 312,
+   "verdict": "reject",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "God instructs Abraham to name him; the naming is not stated."
+  },
+  "313": {
+   "n": 313,
+   "verdict": "keep",
+   "predicate": "covenant_with",
+   "reversed": false,
+   "reason": ""
+  },
+  "314": {
+   "n": 314,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "315": {
+   "n": 315,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Ishmael is not Sarah’s son."
+  },
+  "316": {
+   "n": 316,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "317": {
+   "n": 317,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "318": {
+   "n": 318,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "319": {
+   "n": 319,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "320": {
+   "n": 320,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The daughter is Lot’s, not Abraham’s."
+  },
+  "321": {
+   "n": 321,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The daughter is Lot’s, not Abraham’s."
+  },
+  "322": {
+   "n": 322,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "323": {
+   "n": 323,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "324": {
+   "n": 324,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "325": {
+   "n": 325,
+   "verdict": "reject",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": "The verse does not identify this daughter as married."
+  },
+  "326": {
+   "n": 326,
+   "verdict": "reject",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": "The verse does not identify this daughter as married."
+  },
+  "327": {
+   "n": 327,
+   "verdict": "keep",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "328": {
+   "n": 328,
+   "verdict": "keep",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "329": {
+   "n": 329,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "330": {
+   "n": 330,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "331": {
+   "n": 331,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "332": {
+   "n": 332,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "333": {
+   "n": 333,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "334": {
+   "n": 334,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "335": {
+   "n": 335,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "336": {
+   "n": 336,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God rained fire and brimstone upon Sodom."
+  },
+  "337": {
+   "n": 337,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God rained fire and brimstone upon Gomorrah."
+  },
+  "338": {
+   "n": 338,
+   "verdict": "reject",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "The verse does not say God named it."
+  },
+  "339": {
+   "n": 339,
+   "verdict": "reject",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": "Sodom is not identified among the cities here."
+  },
+  "340": {
+   "n": 340,
+   "verdict": "reject",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": "Gomorrah is not identified among the cities here."
+  },
+  "341": {
+   "n": 341,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "342": {
+   "n": 342,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "343": {
+   "n": 343,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "344": {
+   "n": 344,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "345": {
+   "n": 345,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "346": {
+   "n": 346,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The verse does not name the child."
+  },
+  "347": {
+   "n": 347,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "348": {
+   "n": 348,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The verse does not name the child."
+  },
+  "349": {
+   "n": 349,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "350": {
+   "n": 350,
+   "verdict": "keep",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": ""
+  },
+  "351": {
+   "n": 351,
+   "verdict": "keep",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": ""
+  },
+  "352": {
+   "n": 352,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "353": {
+   "n": 353,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "He dwelt between Kadesh and Shur."
+  },
+  "354": {
+   "n": 354,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "He dwelt between Kadesh and Shur."
+  },
+  "355": {
+   "n": 355,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "356": {
+   "n": 356,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "357": {
+   "n": 357,
+   "verdict": "keep",
+   "predicate": "appeared_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "358": {
+   "n": 358,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "359": {
+   "n": 359,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "360": {
+   "n": 360,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "361": {
+   "n": 361,
+   "verdict": "correct",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "He spoke to Sarah; he gave the silver to her brother."
+  },
+  "362": {
+   "n": 362,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "363": {
+   "n": 363,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "364": {
+   "n": 364,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "365": {
+   "n": 365,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "Her son dwelt there; her presence is not stated."
+  },
+  "366": {
+   "n": 366,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "367": {
+   "n": 367,
+   "verdict": "reject",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": "He became an archer, not a ruler."
+  },
+  "368": {
+   "n": 368,
+   "verdict": "reject",
+   "predicate": "born_in",
+   "reversed": false,
+   "reason": "His wife came from Egypt."
+  },
+  "369": {
+   "n": 369,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "370": {
+   "n": 370,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "371": {
+   "n": 371,
+   "verdict": "keep",
+   "predicate": "covenant_with",
+   "reversed": false,
+   "reason": ""
+  },
+  "372": {
+   "n": 372,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "373": {
+   "n": 373,
+   "verdict": "reject",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "The verse does not identify who named it."
+  },
+  "374": {
+   "n": 374,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "375": {
+   "n": 375,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "376": {
+   "n": 376,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "377": {
+   "n": 377,
+   "verdict": "keep",
+   "predicate": "created",
+   "reversed": false,
+   "reason": ""
+  },
+  "378": {
+   "n": 378,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "379": {
+   "n": 379,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "380": {
+   "n": 380,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "381": {
+   "n": 381,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "382": {
+   "n": 382,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "383": {
+   "n": 383,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "384": {
+   "n": 384,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "385": {
+   "n": 385,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "386": {
+   "n": 386,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "387": {
+   "n": 387,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Milcah bore children to Nahor; marriage is not stated."
+  },
+  "388": {
+   "n": 388,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Uz is not named in the cited verse."
+  },
+  "389": {
+   "n": 389,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Uz is not named in the cited verse."
+  },
+  "390": {
+   "n": 390,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Buz is not named in the cited verse."
+  },
+  "391": {
+   "n": 391,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Buz is not named in the cited verse."
+  },
+  "392": {
+   "n": 392,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Kemuel is not named in the cited verse."
+  },
+  "393": {
+   "n": 393,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Kemuel is not named in the cited verse."
+  },
+  "394": {
+   "n": 394,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "395": {
+   "n": 395,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Chesed is not named in the cited verse."
+  },
+  "396": {
+   "n": 396,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Chesed is not named in the cited verse."
+  },
+  "397": {
+   "n": 397,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Hazo is not named in the cited verse."
+  },
+  "398": {
+   "n": 398,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Hazo is not named in the cited verse."
+  },
+  "399": {
+   "n": 399,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Pildash is not named in the cited verse."
+  },
+  "400": {
+   "n": 400,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Pildash is not named in the cited verse."
+  },
+  "401": {
+   "n": 401,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Jidlaph is not named in the cited verse."
+  },
+  "402": {
+   "n": 402,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Jidlaph is not named in the cited verse."
+  },
+  "403": {
+   "n": 403,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "404": {
+   "n": 404,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "405": {
+   "n": 405,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "406": {
+   "n": 406,
+   "verdict": "correct",
+   "predicate": "concubine_of",
+   "reversed": true,
+   "reason": "Reumah is Nahor's concubine."
+  },
+  "407": {
+   "n": 407,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "408": {
+   "n": 408,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "409": {
+   "n": 409,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "410": {
+   "n": 410,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "411": {
+   "n": 411,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "412": {
+   "n": 412,
+   "verdict": "keep",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "413": {
+   "n": 413,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "414": {
+   "n": 414,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "415": {
+   "n": 415,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "416": {
+   "n": 416,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Zohar is Ephron's father."
+  },
+  "417": {
+   "n": 417,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "418": {
+   "n": 418,
+   "verdict": "keep",
+   "predicate": "bought_from",
+   "reversed": false,
+   "reason": ""
+  },
+  "419": {
+   "n": 419,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "420": {
+   "n": 420,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Abraham buried Sarah there."
+  },
+  "421": {
+   "n": 421,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "422": {
+   "n": 422,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "423": {
+   "n": 423,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Machpelah is before Mamre, not in it."
+  },
+  "424": {
+   "n": 424,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "425": {
+   "n": 425,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "426": {
+   "n": 426,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "The servant belongs to Abraham."
+  },
+  "427": {
+   "n": 427,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Abraham dwelt among the Canaanites."
+  },
+  "428": {
+   "n": 428,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "429": {
+   "n": 429,
+   "verdict": "correct",
+   "predicate": "part_of",
+   "reversed": true,
+   "reason": "The city is in Aram-naharaim."
+  },
+  "430": {
+   "n": 430,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "431": {
+   "n": 431,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "432": {
+   "n": 432,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "The destination is not stated."
+  },
+  "433": {
+   "n": 433,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "434": {
+   "n": 434,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "435": {
+   "n": 435,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "436": {
+   "n": 436,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "437": {
+   "n": 437,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "438": {
+   "n": 438,
+   "verdict": "correct",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": "Laban is Rebekah’s brother; the servant gave gifts."
+  },
+  "439": {
+   "n": 439,
+   "verdict": "reject",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "Others blessed Rebekah, not God."
+  },
+  "440": {
+   "n": 440,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "Isaac is not mentioned in the verse."
+  },
+  "441": {
+   "n": 441,
+   "verdict": "keep",
+   "predicate": "born_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "442": {
+   "n": 442,
+   "verdict": "correct",
+   "predicate": "born_in",
+   "reversed": false,
+   "reason": "It was his land of nativity; he left it."
+  },
+  "443": {
+   "n": 443,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "444": {
+   "n": 444,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Sarah was Isaac’s mother."
+  },
+  "445": {
+   "n": 445,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "446": {
+   "n": 446,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "447": {
+   "n": 447,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "448": {
+   "n": 448,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "449": {
+   "n": 449,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "450": {
+   "n": 450,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "451": {
+   "n": 451,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "452": {
+   "n": 452,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "453": {
+   "n": 453,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "454": {
+   "n": 454,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "455": {
+   "n": 455,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "456": {
+   "n": 456,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "457": {
+   "n": 457,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "458": {
+   "n": 458,
+   "verdict": "correct",
+   "predicate": "concubine_of",
+   "reversed": true,
+   "reason": "They were Abraham’s concubines."
+  },
+  "459": {
+   "n": 459,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Isaac was Abraham’s son."
+  },
+  "460": {
+   "n": 460,
+   "verdict": "correct",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": "Both were Abraham’s sons."
+  },
+  "461": {
+   "n": 461,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Abraham was Ishmael’s father."
+  },
+  "462": {
+   "n": 462,
+   "verdict": "keep",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "463": {
+   "n": 463,
+   "verdict": "reject",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": "Ishmael buried Abraham there."
+  },
+  "464": {
+   "n": 464,
+   "verdict": "keep",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "465": {
+   "n": 465,
+   "verdict": "keep",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "466": {
+   "n": 466,
+   "verdict": "keep",
+   "predicate": "bought_from",
+   "reversed": false,
+   "reason": ""
+  },
+  "467": {
+   "n": 467,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "468": {
+   "n": 468,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "469": {
+   "n": 469,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "470": {
+   "n": 470,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "471": {
+   "n": 471,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "472": {
+   "n": 472,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited verse lists names without identifying their father."
+  },
+  "473": {
+   "n": 473,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited verse lists names without identifying their father."
+  },
+  "474": {
+   "n": 474,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited verse lists names without identifying their father."
+  },
+  "475": {
+   "n": 475,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited verse lists names without identifying their father."
+  },
+  "476": {
+   "n": 476,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited verse lists names without identifying their father."
+  },
+  "477": {
+   "n": 477,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited verse lists names without identifying their father."
+  },
+  "478": {
+   "n": 478,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited verse lists names without identifying their father."
+  },
+  "479": {
+   "n": 479,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The cited verse lists names without identifying their father."
+  },
+  "480": {
+   "n": 480,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "The dwelling range is attributed to his descendants."
+  },
+  "481": {
+   "n": 481,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "The dwelling range is attributed to his descendants."
+  },
+  "482": {
+   "n": 482,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Abraham begot Isaac."
+  },
+  "483": {
+   "n": 483,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "484": {
+   "n": 484,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "485": {
+   "n": 485,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "486": {
+   "n": 486,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "487": {
+   "n": 487,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "488": {
+   "n": 488,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "489": {
+   "n": 489,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "490": {
+   "n": 490,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Esau sold Jacob his birthright."
+  },
+  "491": {
+   "n": 491,
+   "verdict": "keep",
+   "predicate": "appeared_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "492": {
+   "n": 492,
+   "verdict": "correct",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "God promised Isaac the lands."
+  },
+  "493": {
+   "n": 493,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "494": {
+   "n": 494,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "495": {
+   "n": 495,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "496": {
+   "n": 496,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "497": {
+   "n": 497,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "He went to the valley of Gerar, not Gerar itself."
+  },
+  "498": {
+   "n": 498,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "499": {
+   "n": 499,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "500": {
+   "n": 500,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "501": {
+   "n": 501,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "502": {
+   "n": 502,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "503": {
+   "n": 503,
+   "verdict": "correct",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "Isaac called upon the LORD."
+  },
+  "504": {
+   "n": 504,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "Abimelech traveled to Isaac."
+  },
+  "505": {
+   "n": 505,
+   "verdict": "correct",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "Abimelech proposed a covenant."
+  },
+  "506": {
+   "n": 506,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "507": {
+   "n": 507,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "508": {
+   "n": 508,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "509": {
+   "n": 509,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "510": {
+   "n": 510,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "511": {
+   "n": 511,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "512": {
+   "n": 512,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "513": {
+   "n": 513,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "514": {
+   "n": 514,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "515": {
+   "n": 515,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "516": {
+   "n": 516,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "517": {
+   "n": 517,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Nebaioth is called Mahalath's brother, not Ishmael's son."
+  },
+  "518": {
+   "n": 518,
+   "verdict": "reject",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": "The verse names Mahalath, not Basemath."
+  },
+  "519": {
+   "n": 519,
+   "verdict": "reject",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "The cited verses do not identify the blesser as Isaac."
+  },
+  "520": {
+   "n": 520,
+   "verdict": "reject",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "The addressee is not identified in the verse."
+  },
+  "521": {
+   "n": 521,
+   "verdict": "reject",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "The verses express a wish and blessings through Jacob."
+  },
+  "522": {
+   "n": 522,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "523": {
+   "n": 523,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Isaac sent Jacob away."
+  },
+  "524": {
+   "n": 524,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "525": {
+   "n": 525,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "The verse places Laban in Haran, not Paddan-aram."
+  },
+  "526": {
+   "n": 526,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "No self-location is stated."
+  },
+  "527": {
+   "n": 527,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "528": {
+   "n": 528,
+   "verdict": "reject",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "Neither speaker nor addressee is identified in the verse."
+  },
+  "529": {
+   "n": 529,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "530": {
+   "n": 530,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "531": {
+   "n": 531,
+   "verdict": "reject",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": "The blessing wishes for rule; it does not state it occurred."
+  },
+  "532": {
+   "n": 532,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "533": {
+   "n": 533,
+   "verdict": "reject",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "No relation of God to himself is stated."
+  },
+  "534": {
+   "n": 534,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "535": {
+   "n": 535,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "Jacob departs Beer-sheba; Israel is not identified as Jacob."
+  },
+  "536": {
+   "n": 536,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "537": {
+   "n": 537,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "538": {
+   "n": 538,
+   "verdict": "keep",
+   "predicate": "appeared_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "539": {
+   "n": 539,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "540": {
+   "n": 540,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Jacob lived with Laban, not in him."
+  },
+  "541": {
+   "n": 541,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "542": {
+   "n": 542,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "543": {
+   "n": 543,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "544": {
+   "n": 544,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "545": {
+   "n": 545,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "546": {
+   "n": 546,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "547": {
+   "n": 547,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "548": {
+   "n": 548,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "549": {
+   "n": 549,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "550": {
+   "n": 550,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "551": {
+   "n": 551,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "552": {
+   "n": 552,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "553": {
+   "n": 553,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "554": {
+   "n": 554,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "555": {
+   "n": 555,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Zilpah was Laban's handmaid."
+  },
+  "556": {
+   "n": 556,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Bilhah was Laban's handmaid."
+  },
+  "557": {
+   "n": 557,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Bilhah was Rachel's handmaid."
+  },
+  "558": {
+   "n": 558,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "559": {
+   "n": 559,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Zilpah was Leah's handmaid."
+  },
+  "560": {
+   "n": 560,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "561": {
+   "n": 561,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "562": {
+   "n": 562,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "563": {
+   "n": 563,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "564": {
+   "n": 564,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "565": {
+   "n": 565,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "566": {
+   "n": 566,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "567": {
+   "n": 567,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "568": {
+   "n": 568,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "569": {
+   "n": 569,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "570": {
+   "n": 570,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "571": {
+   "n": 571,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "572": {
+   "n": 572,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "573": {
+   "n": 573,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "574": {
+   "n": 574,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "575": {
+   "n": 575,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Jacob went in unto Leah; marriage is not stated."
+  },
+  "576": {
+   "n": 576,
+   "verdict": "reject",
+   "predicate": "bought_from",
+   "reversed": false,
+   "reason": "Laban is not mentioned in the verse."
+  },
+  "577": {
+   "n": 577,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "578": {
+   "n": 578,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "579": {
+   "n": 579,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "580": {
+   "n": 580,
+   "verdict": "reject",
+   "predicate": "covenant_with",
+   "reversed": false,
+   "reason": "Jacob makes a vow, not a covenant."
+  },
+  "581": {
+   "n": 581,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "God opened Leah's womb."
+  },
+  "582": {
+   "n": 582,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "583": {
+   "n": 583,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "584": {
+   "n": 584,
+   "verdict": "reject",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "The verse does not attribute the naming to Leah."
+  },
+  "585": {
+   "n": 585,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "586": {
+   "n": 586,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "587": {
+   "n": 587,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "588": {
+   "n": 588,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "589": {
+   "n": 589,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "590": {
+   "n": 590,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "591": {
+   "n": 591,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "592": {
+   "n": 592,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "593": {
+   "n": 593,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Reuben found the mandrakes."
+  },
+  "594": {
+   "n": 594,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "595": {
+   "n": 595,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Jacob sent for Leah; the verse does not identify her as his wife."
+  },
+  "596": {
+   "n": 596,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "597": {
+   "n": 597,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "598": {
+   "n": 598,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "599": {
+   "n": 599,
+   "verdict": "keep",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "600": {
+   "n": 600,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "Gathering property there does not state residence."
+  },
+  "601": {
+   "n": 601,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "602": {
+   "n": 602,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "603": {
+   "n": 603,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "604": {
+   "n": 604,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "605": {
+   "n": 605,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "606": {
+   "n": 606,
+   "verdict": "keep",
+   "predicate": "appeared_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "607": {
+   "n": 607,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "608": {
+   "n": 608,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "609": {
+   "n": 609,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "Canaan is not identified in the verse."
+  },
+  "610": {
+   "n": 610,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "611": {
+   "n": 611,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "612": {
+   "n": 612,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "613": {
+   "n": 613,
+   "verdict": "reject",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Jacob is not mentioned."
+  },
+  "614": {
+   "n": 614,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "They are his sons."
+  },
+  "615": {
+   "n": 615,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "Rachel and her residence are not mentioned."
+  },
+  "616": {
+   "n": 616,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Laban calls them his daughters."
+  },
+  "617": {
+   "n": 617,
+   "verdict": "correct",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "The children are his daughters’ children."
+  },
+  "618": {
+   "n": 618,
+   "verdict": "reject",
+   "predicate": "covenant_with",
+   "reversed": false,
+   "reason": "Laban proposes a covenant; its making is not stated here."
+  },
+  "619": {
+   "n": 619,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "620": {
+   "n": 620,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "621": {
+   "n": 621,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "622": {
+   "n": 622,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "623": {
+   "n": 623,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "624": {
+   "n": 624,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "625": {
+   "n": 625,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "626": {
+   "n": 626,
+   "verdict": "reject",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "Jacob swears by God, not to God."
+  },
+  "627": {
+   "n": 627,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "628": {
+   "n": 628,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "629": {
+   "n": 629,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "The verse does not identify the place."
+  },
+  "630": {
+   "n": 630,
+   "verdict": "keep",
+   "predicate": "appeared_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "631": {
+   "n": 631,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "632": {
+   "n": 632,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "633": {
+   "n": 633,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "634": {
+   "n": 634,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "635": {
+   "n": 635,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "636": {
+   "n": 636,
+   "verdict": "correct",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "Jacob journeyed to Succoth, not built it."
+  },
+  "637": {
+   "n": 637,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "638": {
+   "n": 638,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "639": {
+   "n": 639,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "640": {
+   "n": 640,
+   "verdict": "reject",
+   "predicate": "bought_from",
+   "reversed": false,
+   "reason": "He bought it from Hamor’s children."
+  },
+  "641": {
+   "n": 641,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "642": {
+   "n": 642,
+   "verdict": "reject",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "Jacob named the altar, not God."
+  },
+  "643": {
+   "n": 643,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "The cited verse does not identify the location."
+  },
+  "644": {
+   "n": 644,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "645": {
+   "n": 645,
+   "verdict": "reject",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": "Shechem requested her as a wife."
+  },
+  "646": {
+   "n": 646,
+   "verdict": "reject",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "Hamor went to speak to Jacob."
+  },
+  "647": {
+   "n": 647,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "648": {
+   "n": 648,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "649": {
+   "n": 649,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "650": {
+   "n": 650,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "651": {
+   "n": 651,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "652": {
+   "n": 652,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "653": {
+   "n": 653,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "654": {
+   "n": 654,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "655": {
+   "n": 655,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "The verses command and propose the journey."
+  },
+  "656": {
+   "n": 656,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Jacob hid the foreign gods."
+  },
+  "657": {
+   "n": 657,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "658": {
+   "n": 658,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "659": {
+   "n": 659,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "660": {
+   "n": 660,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "661": {
+   "n": 661,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "The place of death is not stated."
+  },
+  "662": {
+   "n": 662,
+   "verdict": "reject",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": "She was buried below Beth-el, not in it."
+  },
+  "663": {
+   "n": 663,
+   "verdict": "reject",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "The verse does not identify the namer."
+  },
+  "664": {
+   "n": 664,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "665": {
+   "n": 665,
+   "verdict": "correct",
+   "predicate": "appeared_to",
+   "reversed": true,
+   "reason": "God appeared to Jacob."
+  },
+  "666": {
+   "n": 666,
+   "verdict": "correct",
+   "predicate": "named",
+   "reversed": false,
+   "reason": "God named Jacob Israel."
+  },
+  "667": {
+   "n": 667,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "668": {
+   "n": 668,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "669": {
+   "n": 669,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "670": {
+   "n": 670,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "671": {
+   "n": 671,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "The verse does not say she died in Ephrath."
+  },
+  "672": {
+   "n": 672,
+   "verdict": "reject",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": "She was buried on the way to Ephrath."
+  },
+  "673": {
+   "n": 673,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "674": {
+   "n": 674,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Reuben lay with Bilhah."
+  },
+  "675": {
+   "n": 675,
+   "verdict": "correct",
+   "predicate": "concubine_of",
+   "reversed": true,
+   "reason": "Bilhah was Jacob's concubine."
+  },
+  "676": {
+   "n": 676,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "677": {
+   "n": 677,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "678": {
+   "n": 678,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "679": {
+   "n": 679,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "680": {
+   "n": 680,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "681": {
+   "n": 681,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "The verse does not state where Isaac died."
+  },
+  "682": {
+   "n": 682,
+   "verdict": "reject",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": "Esau buried Isaac; his own burial is not stated."
+  },
+  "683": {
+   "n": 683,
+   "verdict": "reject",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": "Jacob buried Isaac; his own burial is not stated."
+  },
+  "684": {
+   "n": 684,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "685": {
+   "n": 685,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "686": {
+   "n": 686,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "687": {
+   "n": 687,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "688": {
+   "n": 688,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "689": {
+   "n": 689,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "690": {
+   "n": 690,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "691": {
+   "n": 691,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "692": {
+   "n": 692,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "693": {
+   "n": 693,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "694": {
+   "n": 694,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "695": {
+   "n": 695,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "696": {
+   "n": 696,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "697": {
+   "n": 697,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "698": {
+   "n": 698,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "699": {
+   "n": 699,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "700": {
+   "n": 700,
+   "verdict": "correct",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "Esau dwelt in Seir."
+  },
+  "701": {
+   "n": 701,
+   "verdict": "keep",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": ""
+  },
+  "702": {
+   "n": 702,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "703": {
+   "n": 703,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "704": {
+   "n": 704,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "705": {
+   "n": 705,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "706": {
+   "n": 706,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "707": {
+   "n": 707,
+   "verdict": "correct",
+   "predicate": "concubine_of",
+   "reversed": true,
+   "reason": "Timna was Eliphaz’s concubine."
+  },
+  "708": {
+   "n": 708,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "709": {
+   "n": 709,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "710": {
+   "n": 710,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "711": {
+   "n": 711,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "712": {
+   "n": 712,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "713": {
+   "n": 713,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "714": {
+   "n": 714,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "715": {
+   "n": 715,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "716": {
+   "n": 716,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "717": {
+   "n": 717,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "718": {
+   "n": 718,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "719": {
+   "n": 719,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "720": {
+   "n": 720,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "721": {
+   "n": 721,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "722": {
+   "n": 722,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "723": {
+   "n": 723,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "724": {
+   "n": 724,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "725": {
+   "n": 725,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "726": {
+   "n": 726,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "727": {
+   "n": 727,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "728": {
+   "n": 728,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "729": {
+   "n": 729,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "730": {
+   "n": 730,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "731": {
+   "n": 731,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "732": {
+   "n": 732,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "733": {
+   "n": 733,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "734": {
+   "n": 734,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "735": {
+   "n": 735,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "736": {
+   "n": 736,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "737": {
+   "n": 737,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "738": {
+   "n": 738,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "739": {
+   "n": 739,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "740": {
+   "n": 740,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Beor was Bela's father."
+  },
+  "741": {
+   "n": 741,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "742": {
+   "n": 742,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "743": {
+   "n": 743,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "His place of death is not stated."
+  },
+  "744": {
+   "n": 744,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Dinhabah was his city; he is not said to have named it."
+  },
+  "745": {
+   "n": 745,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Zerah was Jobab's father."
+  },
+  "746": {
+   "n": 746,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "747": {
+   "n": 747,
+   "verdict": "reject",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": "Edom is not mentioned in the cited verse."
+  },
+  "748": {
+   "n": 748,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "His place of death is not stated."
+  },
+  "749": {
+   "n": 749,
+   "verdict": "reject",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": "Edom is not mentioned in the cited verse."
+  },
+  "750": {
+   "n": 750,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "His place of death is not stated."
+  },
+  "751": {
+   "n": 751,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Bedad was Hadad's father."
+  },
+  "752": {
+   "n": 752,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "753": {
+   "n": 753,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "754": {
+   "n": 754,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "755": {
+   "n": 755,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "756": {
+   "n": 756,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Avith was his city; he is not said to have named it."
+  },
+  "757": {
+   "n": 757,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "758": {
+   "n": 758,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "759": {
+   "n": 759,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Achbor was Baal-hanan's father."
+  },
+  "760": {
+   "n": 760,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "761": {
+   "n": 761,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "762": {
+   "n": 762,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "His place of death is not stated."
+  },
+  "763": {
+   "n": 763,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "764": {
+   "n": 764,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "The city was his; he is not said to have named it."
+  },
+  "765": {
+   "n": 765,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "766": {
+   "n": 766,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Matred was Mehetabel's parent."
+  },
+  "767": {
+   "n": 767,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "768": {
+   "n": 768,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Me-zahab was Matred's parent."
+  },
+  "769": {
+   "n": 769,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "770": {
+   "n": 770,
+   "verdict": "reject",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": "Esau is called father of the Edomites, not part of the land."
+  },
+  "771": {
+   "n": 771,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "772": {
+   "n": 772,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "773": {
+   "n": 773,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "774": {
+   "n": 774,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "775": {
+   "n": 775,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "776": {
+   "n": 776,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "777": {
+   "n": 777,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "778": {
+   "n": 778,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "779": {
+   "n": 779,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "780": {
+   "n": 780,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "781": {
+   "n": 781,
+   "verdict": "reject",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "The sale is only proposed."
+  },
+  "782": {
+   "n": 782,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "The verse states a sale into Egypt, not their travel."
+  },
+  "783": {
+   "n": 783,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "784": {
+   "n": 784,
+   "verdict": "keep",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "785": {
+   "n": 785,
+   "verdict": "correct",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": "They are Joseph’s brothers."
+  },
+  "786": {
+   "n": 786,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "787": {
+   "n": 787,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The verse does not state their relationship."
+  },
+  "788": {
+   "n": 788,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "789": {
+   "n": 789,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "790": {
+   "n": 790,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "791": {
+   "n": 791,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "792": {
+   "n": 792,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "793": {
+   "n": 793,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "794": {
+   "n": 794,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "795": {
+   "n": 795,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "796": {
+   "n": 796,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "797": {
+   "n": 797,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "798": {
+   "n": 798,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "799": {
+   "n": 799,
+   "verdict": "reject",
+   "predicate": "born_in",
+   "reversed": false,
+   "reason": "The verse says Judah was at Chezib."
+  },
+  "800": {
+   "n": 800,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Er is Judah’s firstborn son."
+  },
+  "801": {
+   "n": 801,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "802": {
+   "n": 802,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": true,
+   "reason": "God slew Er."
+  },
+  "803": {
+   "n": 803,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "804": {
+   "n": 804,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "805": {
+   "n": 805,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "806": {
+   "n": 806,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "He is Tamar’s father."
+  },
+  "807": {
+   "n": 807,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "808": {
+   "n": 808,
+   "verdict": "correct",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": "She was Judah’s wife."
+  },
+  "809": {
+   "n": 809,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "810": {
+   "n": 810,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "811": {
+   "n": 811,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "She sat at its entrance."
+  },
+  "812": {
+   "n": 812,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Enaim was on the road to Timnah."
+  },
+  "813": {
+   "n": 813,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "814": {
+   "n": 814,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "815": {
+   "n": 815,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "816": {
+   "n": 816,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "817": {
+   "n": 817,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "818": {
+   "n": 818,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "819": {
+   "n": 819,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Potiphar was Pharaoh’s officer."
+  },
+  "820": {
+   "n": 820,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Joseph was bought from the Ishmaelites."
+  },
+  "821": {
+   "n": 821,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "822": {
+   "n": 822,
+   "verdict": "keep",
+   "predicate": "bought_from",
+   "reversed": false,
+   "reason": ""
+  },
+  "823": {
+   "n": 823,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Joseph served Potiphar."
+  },
+  "824": {
+   "n": 824,
+   "verdict": "reject",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "God blessed Potiphar’s house and possessions."
+  },
+  "825": {
+   "n": 825,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "The verse does not locate the house in Egypt."
+  },
+  "826": {
+   "n": 826,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "827": {
+   "n": 827,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "828": {
+   "n": 828,
+   "verdict": "reject",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": "Joseph spoke about God, not to God."
+  },
+  "829": {
+   "n": 829,
+   "verdict": "correct",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "Joseph was confined there."
+  },
+  "830": {
+   "n": 830,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "831": {
+   "n": 831,
+   "verdict": "keep",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "832": {
+   "n": 832,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "833": {
+   "n": 833,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "834": {
+   "n": 834,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "835": {
+   "n": 835,
+   "verdict": "keep",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "836": {
+   "n": 836,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "837": {
+   "n": 837,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "838": {
+   "n": 838,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "839": {
+   "n": 839,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "840": {
+   "n": 840,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Pharaoh will hang him on the tree."
+  },
+  "841": {
+   "n": 841,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "842": {
+   "n": 842,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "843": {
+   "n": 843,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "844": {
+   "n": 844,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "845": {
+   "n": 845,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "846": {
+   "n": 846,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "847": {
+   "n": 847,
+   "verdict": "keep",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "848": {
+   "n": 848,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "849": {
+   "n": 849,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "850": {
+   "n": 850,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "851": {
+   "n": 851,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "852": {
+   "n": 852,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Pharaoh gave Asenath to Joseph in marriage."
+  },
+  "853": {
+   "n": 853,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "854": {
+   "n": 854,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "855": {
+   "n": 855,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Joseph was Manasseh's father."
+  },
+  "856": {
+   "n": 856,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Joseph was Ephraim's father."
+  },
+  "857": {
+   "n": 857,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "858": {
+   "n": 858,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "859": {
+   "n": 859,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "860": {
+   "n": 860,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "861": {
+   "n": 861,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "862": {
+   "n": 862,
+   "verdict": "keep",
+   "predicate": "named",
+   "reversed": false,
+   "reason": ""
+  },
+  "863": {
+   "n": 863,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "864": {
+   "n": 864,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "865": {
+   "n": 865,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "866": {
+   "n": 866,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "867": {
+   "n": 867,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "868": {
+   "n": 868,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "The verse does not locate Egypt in Canaan."
+  },
+  "869": {
+   "n": 869,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "870": {
+   "n": 870,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "871": {
+   "n": 871,
+   "verdict": "reject",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "Jacob prays for mercy; no blessing is stated."
+  },
+  "872": {
+   "n": 872,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "873": {
+   "n": 873,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "874": {
+   "n": 874,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "875": {
+   "n": 875,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "876": {
+   "n": 876,
+   "verdict": "reject",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": "Jacob, not Joseph, gives the command."
+  },
+  "877": {
+   "n": 877,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "878": {
+   "n": 878,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "879": {
+   "n": 879,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "Their father is in Canaan; their residence is not stated."
+  },
+  "880": {
+   "n": 880,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "881": {
+   "n": 881,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "882": {
+   "n": 882,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "883": {
+   "n": 883,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "884": {
+   "n": 884,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "885": {
+   "n": 885,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "886": {
+   "n": 886,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "887": {
+   "n": 887,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "888": {
+   "n": 888,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "The goblet was in Benjamin's sack, not Benjamin."
+  },
+  "889": {
+   "n": 889,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "890": {
+   "n": 890,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "891": {
+   "n": 891,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "892": {
+   "n": 892,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Joseph is a figurative father to Pharaoh."
+  },
+  "893": {
+   "n": 893,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "894": {
+   "n": 894,
+   "verdict": "reject",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": "The recipients are Jacob's sons, not the Israelite people."
+  },
+  "895": {
+   "n": 895,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "896": {
+   "n": 896,
+   "verdict": "reject",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": "Pharaoh's location is not stated."
+  },
+  "897": {
+   "n": 897,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "898": {
+   "n": 898,
+   "verdict": "reject",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "Joseph's destination is not stated in the cited verses."
+  },
+  "899": {
+   "n": 899,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "900": {
+   "n": 900,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "901": {
+   "n": 901,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "902": {
+   "n": 902,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "903": {
+   "n": 903,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "904": {
+   "n": 904,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "905": {
+   "n": 905,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "906": {
+   "n": 906,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "907": {
+   "n": 907,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "908": {
+   "n": 908,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "909": {
+   "n": 909,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "910": {
+   "n": 910,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "911": {
+   "n": 911,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "912": {
+   "n": 912,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "913": {
+   "n": 913,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "914": {
+   "n": 914,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "915": {
+   "n": 915,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "916": {
+   "n": 916,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "917": {
+   "n": 917,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "918": {
+   "n": 918,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "919": {
+   "n": 919,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "920": {
+   "n": 920,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "921": {
+   "n": 921,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "922": {
+   "n": 922,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "923": {
+   "n": 923,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "924": {
+   "n": 924,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "925": {
+   "n": 925,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "926": {
+   "n": 926,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "Bearing children there does not explicitly establish residence."
+  },
+  "927": {
+   "n": 927,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "928": {
+   "n": 928,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "929": {
+   "n": 929,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "930": {
+   "n": 930,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "931": {
+   "n": 931,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "932": {
+   "n": 932,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "933": {
+   "n": 933,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "934": {
+   "n": 934,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "935": {
+   "n": 935,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "936": {
+   "n": 936,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "937": {
+   "n": 937,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "938": {
+   "n": 938,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "939": {
+   "n": 939,
+   "verdict": "correct",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Asher is Heber’s grandfather."
+  },
+  "940": {
+   "n": 940,
+   "verdict": "correct",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Asher is Malchiel’s grandfather."
+  },
+  "941": {
+   "n": 941,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": "Zilpah was given to Leah as her handmaid."
+  },
+  "942": {
+   "n": 942,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Zilpah bore children to Jacob."
+  },
+  "943": {
+   "n": 943,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "944": {
+   "n": 944,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Poti-pherah was priest of On."
+  },
+  "945": {
+   "n": 945,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "946": {
+   "n": 946,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "947": {
+   "n": 947,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "948": {
+   "n": 948,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "949": {
+   "n": 949,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "950": {
+   "n": 950,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "951": {
+   "n": 951,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "952": {
+   "n": 952,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "953": {
+   "n": 953,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "954": {
+   "n": 954,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "955": {
+   "n": 955,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "956": {
+   "n": 956,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "957": {
+   "n": 957,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "958": {
+   "n": 958,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "959": {
+   "n": 959,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "960": {
+   "n": 960,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "They are co-parents, not parent and child."
+  },
+  "961": {
+   "n": 961,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "The verse mentions Jacob’s household, not his residence."
+  },
+  "962": {
+   "n": 962,
+   "verdict": "keep",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "963": {
+   "n": 963,
+   "verdict": "keep",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "964": {
+   "n": 964,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "965": {
+   "n": 965,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "966": {
+   "n": 966,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "967": {
+   "n": 967,
+   "verdict": "reject",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": "The verse does not mention Joseph."
+  },
+  "968": {
+   "n": 968,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "969": {
+   "n": 969,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": true,
+   "reason": "Joseph is Jacob’s son."
+  },
+  "970": {
+   "n": 970,
+   "verdict": "keep",
+   "predicate": "bought_from",
+   "reversed": false,
+   "reason": ""
+  },
+  "971": {
+   "n": 971,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Joseph bought the people, not from them."
+  },
+  "972": {
+   "n": 972,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "973": {
+   "n": 973,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "974": {
+   "n": 974,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "975": {
+   "n": 975,
+   "verdict": "reject",
+   "predicate": "part_of",
+   "reversed": false,
+   "reason": "The verse does not state this relation."
+  },
+  "976": {
+   "n": 976,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "977": {
+   "n": 977,
+   "verdict": "keep",
+   "predicate": "sibling_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "978": {
+   "n": 978,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "979": {
+   "n": 979,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "980": {
+   "n": 980,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "981": {
+   "n": 981,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "982": {
+   "n": 982,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "No place of death is stated."
+  },
+  "983": {
+   "n": 983,
+   "verdict": "keep",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "984": {
+   "n": 984,
+   "verdict": "reject",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": "Jacob buried Rachel on the way to Ephrath."
+  },
+  "985": {
+   "n": 985,
+   "verdict": "correct",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": "Jacob came to Egypt; his birth there is not stated."
+  },
+  "986": {
+   "n": 986,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "987": {
+   "n": 987,
+   "verdict": "reject",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": "No rulership is stated."
+  },
+  "988": {
+   "n": 988,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "The verse identifies Jacob as his sons’ father, not the Israelites’ ancestor."
+  },
+  "989": {
+   "n": 989,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Zebulun’s flank is to reach Sidon."
+  },
+  "990": {
+   "n": 990,
+   "verdict": "keep",
+   "predicate": "ruler_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "991": {
+   "n": 991,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "992": {
+   "n": 992,
+   "verdict": "keep",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "993": {
+   "n": 993,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "994": {
+   "n": 994,
+   "verdict": "keep",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "995": {
+   "n": 995,
+   "verdict": "keep",
+   "predicate": "buried_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "996": {
+   "n": 996,
+   "verdict": "keep",
+   "predicate": "located_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "997": {
+   "n": 997,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Atad is beyond the Jordan, not in it."
+  },
+  "998": {
+   "n": 998,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Abel-mizraim is beyond the Jordan, not in it."
+  },
+  "999": {
+   "n": 999,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "1000": {
+   "n": 1000,
+   "verdict": "reject",
+   "predicate": "servant_of",
+   "reversed": false,
+   "reason": "Pharaoh's servants accompanied Joseph."
+  },
+  "1001": {
+   "n": 1001,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "1002": {
+   "n": 1002,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "1003": {
+   "n": 1003,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Joseph made them swear an oath."
+  },
+  "1004": {
+   "n": 1004,
+   "verdict": "reject",
+   "predicate": "died_in",
+   "reversed": false,
+   "reason": "The coffin's location is stated, not the place of death."
+  },
+  "1005": {
+   "n": 1005,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "1006": {
+   "n": 1006,
+   "verdict": "keep",
+   "predicate": "renamed_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "1007": {
+   "n": 1007,
+   "verdict": "keep",
+   "predicate": "built",
+   "reversed": false,
+   "reason": ""
+  },
+  "1008": {
+   "n": 1008,
+   "verdict": "reject",
+   "predicate": "built",
+   "reversed": false,
+   "reason": "Asshur built the city, not a word in its name."
+  },
+  "1009": {
+   "n": 1009,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "1010": {
+   "n": 1010,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "1011": {
+   "n": 1011,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "1012": {
+   "n": 1012,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "1013": {
+   "n": 1013,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "1014": {
+   "n": 1014,
+   "verdict": "keep",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "1015": {
+   "n": 1015,
+   "verdict": "keep",
+   "predicate": "spoke_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "1016": {
+   "n": 1016,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "Lot chose the plain; his destination is not stated."
+  },
+  "1017": {
+   "n": 1017,
+   "verdict": "keep",
+   "predicate": "traveled_to",
+   "reversed": false,
+   "reason": ""
+  },
+  "1018": {
+   "n": 1018,
+   "verdict": "keep",
+   "predicate": "lived_in",
+   "reversed": false,
+   "reason": ""
+  },
+  "1019": {
+   "n": 1019,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "1020": {
+   "n": 1020,
+   "verdict": "keep",
+   "predicate": "other",
+   "reversed": false,
+   "reason": ""
+  },
+  "1021": {
+   "n": 1021,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "The plain is associated with the Jordan, not located in the river."
+  },
+  "1022": {
+   "n": 1022,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "1023": {
+   "n": 1023,
+   "verdict": "keep",
+   "predicate": "fought_against",
+   "reversed": false,
+   "reason": ""
+  },
+  "1024": {
+   "n": 1024,
+   "verdict": "keep",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": ""
+  },
+  "1025": {
+   "n": 1025,
+   "verdict": "correct",
+   "predicate": "blessed",
+   "reversed": false,
+   "reason": "He blessed Abram; the quoted words refer to him in the third person."
+  },
+  "1026": {
+   "n": 1026,
+   "verdict": "keep",
+   "predicate": "same_as",
+   "reversed": false,
+   "reason": ""
+  },
+  "1027": {
+   "n": 1027,
+   "verdict": "keep",
+   "predicate": "spouse_of",
+   "reversed": false,
+   "reason": ""
+  },
+  "1028": {
+   "n": 1028,
+   "verdict": "reject",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The listed chief is not identified as Oholibamah's son."
+  },
+  "1029": {
+   "n": 1029,
+   "verdict": "reject",
+   "predicate": "ancestor_of_people",
+   "reversed": false,
+   "reason": "Oholibamah is not mentioned."
+  },
+  "1030": {
+   "n": 1030,
+   "verdict": "keep",
+   "predicate": "commanded",
+   "reversed": false,
+   "reason": ""
+  },
+  "1031": {
+   "n": 1031,
+   "verdict": "correct",
+   "predicate": "servant_of",
+   "reversed": true,
+   "reason": "Benjamin is to be Joseph's servant."
+  },
+  "1032": {
+   "n": 1032,
+   "verdict": "correct",
+   "predicate": "other",
+   "reversed": false,
+   "reason": "The cup was found in his hand."
+  },
+  "1033": {
+   "n": 1033,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "Jacob is Benjamin's father."
+  },
+  "1034": {
+   "n": 1034,
+   "verdict": "correct",
+   "predicate": "parent_of",
+   "reversed": false,
+   "reason": "The verse describes a father and son, not a blessing."
+  },
+  "1035": {
+   "n": 1035,
+   "verdict": "keep",
+   "predicate": "gave_to",
+   "reversed": false,
+   "reason": ""
+  }
+ }
+}
