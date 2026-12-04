@@ -1,6 +1,6 @@
 // Tanakh reader + knowledge graph. Static single-page app; all data under ./data.
 const app = document.getElementById("app");
-const cache = { text: {}, graph: {}, search: {} };
+const cache = { text: {}, graph: {}, search: {}, q: {} };
 let BOOKS = null;
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -115,20 +115,50 @@ function bindControls(rerender) {
 // ---------- views
 async function viewHome() {
   await loadBooks();
+  const [g, q] = await Promise.all([loadGraph("Gen"), loadQuestions("Gen")]);
+  setScope({ kind: "book", book: "Gen" }, "Genesis");
+  graphIndex(g);
+  for (const e of g.entities) e._book = "genesis";
   const card = (b) => `<a class="card${b.graph ? " featured" : ""}" href="#/book/${b.slug}">
       <div class="card-he">${esc(b.he)}</div><div class="card-en">${esc(b.en)}</div>
-      <div class="meta">${b.chapters} chapters · ${b.verses.toLocaleString()} verses ${b.graph ? '<br><span class="badge">Knowledge graph</span> <span class="badge green">English</span>' : b.english ? '<br><span class="badge green">English</span>' : ""}</div></a>`;
+      <div class="meta">${b.chapters} chapters · ${b.verses.toLocaleString()} verses ${b.graph ? '<br><span class="badge">Ask · graph</span> <span class="badge green">English</span>' : b.english ? '<br><span class="badge green">English</span>' : ""}</div></a>`;
+  const people = g.entities.filter((e) => e.type === "person").sort((a, b) => b.refs.length - a.refs.length).slice(0, 14);
+  const places = g.entities.filter((e) => e.type === "place").sort((a, b) => b.refs.length - a.refs.length).slice(0, 8);
+  const qs = q?.book_questions || [];
+  const pick = qs.length ? [...qs].sort(() => Math.random() - 0.5).slice(0, 4) : [];
+  const [he1] = (await loadText("Gen")).chapters[0][0];
   app.innerHTML = `
-    <div class="hero"><div>
-      <div class="eyebrow">The Hebrew Bible</div>
-      <h1>Read the Tanakh, and walk its people and places</h1>
-      <p class="lede">The full Westminster Leningrad Codex: 39 books, 929 chapters, 23,213 verses.
-      Genesis is the pilot of the knowledge graph: every person, place and people in it is linked to the verses that name them.</p>
-      <p><a class="btn primary" href="#/book/genesis">Start with Genesis</a> <a class="btn" href="#/entities/genesis">People &amp; places of Genesis</a></p>
-    </div><div class="he-big">בְּרֵאשִׁית</div></div>
-    ${Object.entries(BOOKS.sections).map(([key, s]) => `
-      <div class="section-head"><h2>${esc(s.en)}</h2><span class="he muted">${esc(s.he)}</span></div>
+    <section class="home-hero">
+      <div class="hh-text">
+        <div class="eyebrow">Genesis · בְּרֵאשִׁית · the first book of the Tanakh</div>
+        <h1>Don’t just read the Bible.<br><em>Understand it.</em></h1>
+        <p class="lede">Ask anything about Genesis. The Witness answers only from the text, in Hebrew and English, shows you every verse it stands on,
+          and traces the threads between the people and places it names.</p>
+        <form class="hero-ask" id="hero-ask"><input id="hero-q" maxlength="600" autocomplete="off" placeholder="Why does Jacob wrestle until dawn?" aria-label="Ask about Genesis"><button class="btn primary" type="submit">Ask</button></form>
+        <div class="hero-qs">${pick.map((x) => `<button class="qbtn" data-ask-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+        <button class="btn teach big" data-ask-teach>✦ Teach me something new about Genesis</button>
+      </div>
+      <div class="hh-verse" aria-hidden="true"><div class="he">${esc(he1)}</div><div class="hh-ref">Genesis 1:1</div></div>
+    </section>
+    <section class="paths">
+      <a class="path" href="#/book/genesis/1"><div class="eyebrow">Read</div><h3>Verse by verse</h3><p>The Leningrad Codex with vowels and cantillation beside the JPS 1917 English. Every name is a doorway.</p><span class="go">Open chapter 1 →</span></a>
+      <a class="path" href="#/entities/genesis"><div class="eyebrow">Walk the graph</div><h3>${g.entities.length} people, places and things</h3><p>${g.relations.length} relations and ${g.events.length} events, each tied to the verse that says so.</p><span class="go">Explore →</span></a>
+      <button class="path" type="button" data-ask-open><div class="eyebrow">Understand</div><h3>Ask the Witness</h3><p>A voice that has watched every verse unfold. It cites everything, and stays inside the text.</p><span class="go">Ask a question →</span></button>
+    </section>
+    <section>
+      <div class="section-head"><h2>The arc of Genesis</h2><span class="he muted">${esc(BOOKS.books[0].he)}</span></div>
+      <div class="arc">${g.sections.map((x, i) => `<a class="arc-step" href="#/book/genesis/${x.start_chapter}"><span class="num">${i + 1}</span><strong>${esc(x.title_en)}</strong><span class="he">${esc(x.title_he)}</span><span class="muted small">Chapters ${x.start_chapter}–${x.end_chapter}</span></a>`).join("")}</div>
+    </section>
+    <section class="home-two">
+      <div><div class="section-head"><h2>Who is who</h2></div><div class="chips big">${people.map((e) => `<a class="chip" href="#/e/genesis/${e.id}">${esc(e.name)} <span class="he">${esc(e.he)}</span></a>`).join("")}</div></div>
+      <div><div class="section-head"><h2>Where it happens</h2></div><div class="chips big">${places.map((e) => `<a class="chip" href="#/e/genesis/${e.id}">${esc(e.name)} <span class="he">${esc(e.he)}</span></a>`).join("")}</div></div>
+    </section>
+    <div class="section-head library-head"><h2>The whole Tanakh</h2><span class="muted">Hebrew text of all 39 books; Genesis has the graph, the English and the guide</span></div>
+    ${Object.entries(BOOKS.sections).map(([key, x]) => `
+      <div class="section-head sub"><h3>${esc(x.en)}</h3><span class="he muted">${esc(x.he)}</span></div>
       <div class="grid">${BOOKS.books.filter((b) => b.section === key).map(card).join("")}</div>`).join("")}`;
+  document.getElementById("hero-ask").addEventListener("submit", (ev) => { ev.preventDefault(); const v = document.getElementById("hero-q").value.trim(); if (v) openAsk({ question: v }); });
+  bindAskButtons();
 }
 
 async function viewBook(slug) {
@@ -152,9 +182,12 @@ async function viewBook(slug) {
   let side = "";
   if (g) {
     graphIndex(g);
+    setScope({ kind: "book", book: book.osis }, book.en);
+    const q = await loadQuestions(book.osis);
     const top = (types, n) => g.entities.filter((e) => types.includes(e.type)).sort((a, b) => b.refs.length - a.refs.length).slice(0, n);
     const chips = (list) => `<div class="chips">${list.map((e) => `<a class="chip" href="#/e/${book.slug}/${e.id}">${esc(e.name)} <small>${e.refs.length}</small></a>`).join("")}</div>`;
     side = `<aside class="side">
+      ${askPanelHtml(`Understand ${book.en}`, q?.book_questions || [], 5)}
       <div class="panel"><h3>Main people</h3>${chips(top(["person", "deity"], 24))}</div>
       <div class="panel"><h3>Main places</h3>${chips(top(["place"], 16))}</div>
       <div class="panel"><h3>Peoples</h3>${chips(top(["people"], 12))}</div>
@@ -164,6 +197,7 @@ async function viewBook(slug) {
   app.innerHTML = `<div class="crumbs"><a href="#/">Tanakh</a> › ${esc(BOOKS.sections[book.section].en)}</div>
     <div class="book-layout"><div><div class="eyebrow">${esc(BOOKS.sections[book.section].en)}</div>
     <h1>${esc(book.en)} <span class="he muted" style="font-size:1.8rem">${esc(book.he)}</span></h1>${main}</div>${side}</div>`;
+  bindAskButtons();
 }
 
 async function viewChapter(slug, chapter, verse) {
@@ -176,6 +210,8 @@ async function viewChapter(slug, chapter, verse) {
   if (g) for (const e of g.entities) e._book = slug;
   const verses = text.chapters[chapter - 1];
   const guide = g?.chapters.find((c) => c.chapter === chapter);
+  const qs = g ? (await loadQuestions(book.osis))?.chapters?.[String(chapter)] || [] : [];
+  if (g) setScope({ kind: "chapter", book: book.osis, chapter }, `${book.en} ${chapter}`);
   const render = () => {
     const refs = verses.map((_, i) => `${book.osis}.${chapter}.${i + 1}`);
     const inCh = idx ? [...new Set(refs.flatMap((r) => idx.byRef[r] || []))] : [];
@@ -192,6 +228,8 @@ async function viewChapter(slug, chapter, verse) {
           ${chapter < book.chapters ? `<a class="btn" href="#/book/${slug}/${chapter + 1}">Chapter ${chapter + 1} →</a>` : ""}</div>
       </div>
       <aside class="side">${g ? `
+        ${askPanelHtml(`Understand chapter ${chapter}`, qs, 4)}
+        <div class="panel tip">Tap a verse number to ask about that verse.</div>
         <div class="panel"><h3>People</h3>${chips(group(["person", "deity", "heavenly_being"]))}</div>
         <div class="panel"><h3>Places &amp; peoples</h3>${chips(group(["place", "people"]))}</div>
         <div class="panel"><h3>Things</h3>${chips(group(["object", "animal"]))}</div>
@@ -199,6 +237,14 @@ async function viewChapter(slug, chapter, verse) {
         : `<div class="panel"><h3>Chapters</h3><div class="chapter-grid">${Array.from({ length: book.chapters }, (_, i) => `<a href="#/book/${slug}/${i + 1}">${i + 1}</a>`).join("")}</div></div>`}
       </aside></div>`;
     bindControls(render);
+    bindAskButtons();
+    if (g) app.querySelectorAll(".verses .vnum").forEach((n) => {
+      const v = Number(n.closest(".verse").id.split("-")[1]);
+      n.setAttribute("role", "button"); n.setAttribute("tabindex", "0"); n.title = "Ask about this verse";
+      const go = () => openAsk({ scope: { kind: "verse", book: book.osis, ref: `${book.osis}.${chapter}.${v}` }, label: `${book.en} ${chapter}:${v}` });
+      n.addEventListener("click", go);
+      n.addEventListener("keydown", (ev) => { if (ev.key === "Enter") go(); });
+    });
     fixLinks(app);
   };
   render();
@@ -238,6 +284,8 @@ async function viewEntity(slug, id) {
   for (const e of g.entities) e._book = slug;
   const e = byId[id];
   if (!e) return notFound();
+  setScope({ kind: "entity", book: book.osis, id }, e.name);
+  const eqs = (await loadQuestions(book.osis))?.entities?.[id] || [`Who is ${e.name} in ${book.en}?`, `What does ${book.en} leave unsaid about ${e.name}?`];
   // One row per (label, other entity): symmetric predicates and repeated claims are folded together.
   const SYM = new Set(["spouse_of", "sibling_of", "same_as", "covenant_with", "allied_with"]);
   const folded = {};
@@ -277,9 +325,11 @@ async function viewEntity(slug, id) {
       ${e.refs.length > SHOW ? `<p><button class="btn" id="more">Show all ${e.refs.length} verses</button></p>` : ""}
     </div>
     <aside class="side">
+      ${askPanelHtml(`Understand ${e.name}`, eqs, 3)}
       ${rels.length ? `<div class="panel"><h3>Connections</h3>${egoSvg(e, rels, byId, slug)}</div>` : ""}
       ${evs.length ? `<div class="panel"><h3>Events</h3><ul class="events">${evs.map((ev) => `<li><a href="${refHref(ev.start)}">${esc(ev.title)}</a><div class="when">${ev.type.replace(/_/g, " ")} · ${esc(refLabel(ev.start))}</div></li>`).join("")}</ul></div>` : ""}
     </aside></div>`;
+  bindAskButtons();
   document.getElementById("more")?.addEventListener("click", (ev) => { document.getElementById("occ").innerHTML = occ(e.refs); ev.target.remove(); fixLinks(app); });
   window.scrollTo(0, 0);
 }
@@ -388,7 +438,11 @@ function viewAbout() {
   English is the 1917 Jewish Publication Society translation (public domain), aligned verse by verse.</p>
   <h2>Graph</h2><p>Each passage was read by a language model that listed the people, places, peoples, objects, relations and events it names, with an exact Hebrew quote for each relation.
   Quotes that do not occur in the verse were rejected. Mentions were joined into individuals using the Hebrew lexicon entry of each name and a second model pass
-  (two Lamechs stay two; Abram and Abraham become one). Summaries and chapter guides are generated from the text and are not reviewed scholarship.</p>`;
+  (two Lamechs stay two; Abram and Abraham become one). Summaries and chapter guides are generated from the text and are not reviewed scholarship.</p>
+  <h2>The Witness</h2><p>The guide answers questions about Genesis in the voice of a witness who has watched the whole book unfold. It is given the passages
+  relevant to your question, the chapter guides and the graph, and is told that the text is the only ground: it cites every claim as a verse,
+  marks people and places as links into the graph, and declines anything that is not about the text. It is a language model, not a teacher or a tradition:
+  read the verses it shows you and judge for yourself. Each answer costs the site a few cents; questions are rate-limited.</p>`;
 }
 
 function notFound() { app.innerHTML = `<h1>Not found</h1><p><a href="#/">Back to the books</a></p>`; }
@@ -398,6 +452,269 @@ const hebNum = (n) => {
   if (n === 15) return s + "טו"; if (n === 16) return s + "טז";
   return s + tens[Math.floor(n / 10)] + ones[n % 10];
 };
+
+// ---------- the guide ("Ask the Witness")
+// A drawer that streams grounded answers from /api/ask (Worker only), renders {{refs}} as passage chips and
+// [[id|Name]] as graph links, then shows the cited passages, the graph threads between the people it named, and follow-ups.
+const ASK = { status: null, scope: null, key: "", label: "", turns: [], busy: false, ctrl: null, suggestions: [] };
+let CURRENT = { scope: { kind: "book", book: "Gen" }, label: "Genesis" };
+let seenLenses = [];
+try { seenLenses = JSON.parse(localStorage.getItem("tanakh-lenses") || "[]"); } catch { /* storage unavailable */ }
+const loadQuestions = async (osis) => { if (!(osis in cache.q)) cache.q[osis] = await getJson(`${DATA}ask/${osis}.json`).catch(() => null); return cache.q[osis]; };
+const VERSE_QS = ["What would a careful reader notice in this verse?", "Which Hebrew word here carries the most weight?", "Where else in the book does this verse echo?"];
+async function askStatus() {
+  if (ASK.status) return ASK.status;
+  if (!PATH_MODE) return (ASK.status = { ask: false, offline: true });
+  try { ASK.status = await getJson("/api/status"); } catch { ASK.status = { ask: false }; }
+  return ASK.status;
+}
+const scopeKey = (s) => [s.kind, s.book, s.chapter, s.id, s.ref].filter(Boolean).join(":");
+async function suggestionsFor(scope) {
+  const q = await loadQuestions(scope.book);
+  if (scope.kind === "chapter") return q?.chapters?.[String(scope.chapter)] || [];
+  if (scope.kind === "entity") return q?.entities?.[scope.id] || [];
+  if (scope.kind === "verse") return VERSE_QS;
+  return (q?.book_questions || []).slice(0, 8);
+}
+function setScope(scope, label) { CURRENT = { scope, label }; const el = document.getElementById("ask-open"); if (el) el.title = `Ask about ${label}`; }
+
+function ensureDrawer() {
+  if (document.getElementById("guide")) return;
+  document.body.insertAdjacentHTML("beforeend", `
+    <div class="gd-scrim" id="gd-scrim" hidden></div>
+    <aside class="guide-drawer" id="guide" aria-label="Ask the Witness" hidden>
+      <div class="gd-head">
+        <div><div class="gd-title"><span class="gd-mark">✦</span> Ask the Witness</div><div class="gd-scope" id="gd-scope"></div></div>
+        <div class="gd-head-actions"><button class="gd-icon" id="gd-new" title="New conversation">New</button><button class="gd-icon" id="gd-close" aria-label="Close">✕</button></div>
+      </div>
+      <div class="gd-body" id="gd-body"></div>
+      <form class="gd-form" id="gd-form">
+        <textarea id="gd-input" rows="2" maxlength="600" placeholder="Ask anything about the text…"></textarea>
+        <div class="gd-actions"><button type="button" class="btn teach" id="gd-teach">✦ Teach me something new</button><button class="btn primary" type="submit" id="gd-send">Ask</button></div>
+      </form>
+    </aside>`);
+  document.getElementById("gd-close").addEventListener("click", closeAsk);
+  document.getElementById("gd-scrim").addEventListener("click", closeAsk);
+  document.getElementById("gd-new").addEventListener("click", () => { ASK.ctrl?.abort(); ASK.turns = []; renderDrawer(); });
+  document.getElementById("gd-teach").addEventListener("click", () => runAsk(null, "teach"));
+  const input = document.getElementById("gd-input");
+  document.getElementById("gd-form").addEventListener("submit", (ev) => { ev.preventDefault(); const q = input.value.trim(); if (q) { input.value = ""; runAsk(q, "ask"); } });
+  input.addEventListener("keydown", (ev) => { if (ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); document.getElementById("gd-form").requestSubmit(); } });
+  document.getElementById("gd-body").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-q]");
+    if (b) { ev.preventDefault(); runAsk(b.dataset.q, "ask"); }
+    if (ev.target.closest("[data-teach]")) { ev.preventDefault(); runAsk(null, "teach"); }
+    if (ev.target.closest("a[href]") && matchMedia("(max-width: 900px)").matches) closeAsk();
+  });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !document.getElementById("guide").hidden) closeAsk(); });
+}
+function closeAsk() { document.getElementById("guide").hidden = true; document.getElementById("gd-scrim").hidden = true; document.body.classList.remove("gd-open"); }
+
+// openAsk({ scope, label, question?, mode? }) — opens the drawer on a scope; a new scope starts a new conversation.
+async function openAsk({ scope = CURRENT.scope, label = CURRENT.label, question = null, mode = null } = {}) {
+  ensureDrawer();
+  const key = scopeKey(scope);
+  if (key !== ASK.key) { ASK.ctrl?.abort(); ASK.turns = []; ASK.key = key; ASK.scope = scope; ASK.label = label; ASK.suggestions = await suggestionsFor(scope); }
+  document.getElementById("guide").hidden = false;
+  document.getElementById("gd-scrim").hidden = false;
+  document.body.classList.add("gd-open");
+  document.getElementById("gd-scope").textContent = `About ${label}`;
+  document.getElementById("gd-input").placeholder = `Ask anything about ${label}…`;
+  loadText(scope.book).catch(() => {});
+  loadGraph(scope.book).catch(() => {});
+  renderDrawer();
+  if (question || mode === "teach") runAsk(question, mode || "ask");
+  else if (!matchMedia("(max-width: 900px)").matches) document.getElementById("gd-input").focus();
+}
+
+async function runAsk(question, mode) {
+  if (ASK.busy) return;
+  const status = await askStatus();
+  const turn = { q: question, mode, a: "", meta: null, state: "streaming", error: null };
+  if (!status.ask) {
+    turn.state = "error";
+    turn.error = status.offline ? "The guide answers on the live site (biblegpt.alontest.workers.dev); this copy is read-only." : "The guide is not switched on yet: the site needs its OpenAI key.";
+    ASK.turns.push(turn); renderDrawer(); return;
+  }
+  ASK.turns.push(turn);
+  ASK.busy = true;
+  renderDrawer(true);
+  const history = ASK.turns.filter((t) => t !== turn && t.state === "done").slice(-4).map((t) => ({ q: t.q || t.meta?.question || "", a: t.a }));
+  ASK.ctrl = new AbortController();
+  let pending = false;
+  const paint = () => { if (!pending) { pending = true; requestAnimationFrame(() => { pending = false; renderDrawer(); }); } };
+  try {
+    const r = await fetch("/api/ask", { method: "POST", headers: { "content-type": "application/json" }, signal: ASK.ctrl.signal,
+      body: JSON.stringify({ question, mode, scope: ASK.scope, history, seenLenses: seenLenses.slice(-10) }) });
+    if (!r.ok || !r.body) throw new Error(r.status === 429 ? "Too many questions at once. Give it a minute." : "The guide could not answer just now.");
+    const reader = r.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let cut;
+      while ((cut = buf.indexOf("\n\n")) >= 0) {
+        const block = buf.slice(0, cut); buf = buf.slice(cut + 2);
+        const ev = /^event: (\w+)/m.exec(block)?.[1];
+        const data = block.split("\n").filter((l) => l.startsWith("data: ")).map((l) => l.slice(6)).join("");
+        let d = {}; try { d = JSON.parse(data || "{}"); } catch { continue; }
+        if (ev === "meta") {
+          turn.meta = d;
+          if (d.lens) { seenLenses = [...seenLenses.filter((l) => l !== d.lens), d.lens].slice(-20); try { localStorage.setItem("tanakh-lenses", JSON.stringify(seenLenses)); } catch { /* storage unavailable */ } }
+        } else if (ev === "delta") { turn.a += d.t; paint(); }
+        else if (ev === "done") turn.state = "done";
+        else if (ev === "error") { turn.state = "error"; turn.error = d.message; }
+      }
+    }
+    if (turn.state === "streaming") turn.state = turn.a ? "done" : "error";
+    if (turn.state === "error" && !turn.error) turn.error = "The answer was cut off. Ask again.";
+  } catch (error) {
+    if (error.name === "AbortError") { ASK.busy = false; return; }
+    turn.state = "error"; turn.error = error.message;
+  }
+  ASK.busy = false;
+  renderDrawer();
+}
+
+// ---- answer rendering
+const REF_RE = /\{\{([^{}]{3,80})\}\}/g;
+const ONE_REF = /^([1-3]?[A-Z][A-Za-z]{1,4})\.(\d+)\.(\d+)(?:\s*[-–]\s*(?:[1-3]?[A-Z][A-Za-z]{1,4}\.)?(?:\d+\.)?(\d+))?$/;
+const ENT_RE = /\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g;
+const verseAt = (osis, c, v) => cache.text[osis]?.chapters?.[c - 1]?.[v - 1] || null;
+function refInfo(osis, c, v, v2) {
+  const b = bookByOsis(osis);
+  return { osis, c, v, v2: v2 && v2 > v ? v2 : v, ok: Boolean(b && verseAt(osis, c, v)), label: `${b?.en || osis} ${c}:${v}${v2 && v2 > v ? `–${v2}` : ""}`, href: b ? `#/book/${b.slug}/${c}?v=${v}` : "#/" };
+}
+function splitAnswer(raw, streaming) {
+  let body = raw;
+  let follow = [];
+  const m = /(?:^|\n)\s*>>\s*(.*)$/s.exec(raw);
+  if (m) { body = raw.slice(0, m.index); follow = streaming ? [] : m[1].split("|").map((s) => s.trim().replace(/^["“]|["”]$/g, "")).filter((s) => s.length > 3).slice(0, 3); }
+  if (streaming) body = body.replace(/\{\{[^}]*$|\[\[[^\]]*$|\n\s*>?\s*$/, "");
+  return { body: body.trim(), follow };
+}
+function inlineAnswer(s, osis, cited, named) {
+  const g = cache.graph[osis];
+  const byId = g ? graphIndex(g).byId : {};
+  return esc(s)
+    .replace(REF_RE, (_, inner) => inner.split(/[,;]\s*/).map((part) => {
+      const m = ONE_REF.exec(part.trim());
+      if (!m) return `<span class="cite bad" title="Not a verse reference">${part}?</span>`;
+      const r = refInfo(m[1], Number(m[2]), Number(m[3]), Number(m[4]) || 0);
+      if (!r.ok) return `<span class="cite bad" title="Not a verse in this text">${esc(r.label)}?</span>`;
+      if (!cited.some((x) => x.label === r.label)) cited.push(r);
+      const en = verseAt(r.osis, r.c, r.v)?.[1] || "";
+      return `<a class="cite" href="${r.href}" title="${esc(en.slice(0, 220))}">${esc(r.label)}</a>`;
+    }).join(""))
+    .replace(ENT_RE, (_, id, name) => {
+      const e = byId[id];
+      if (!e) return name;
+      if (!named.includes(id)) named.push(id);
+      return `<a class="ent-link t-${e.type}" href="#/e/${bookByOsis(osis).slug}/${id}">${name}</a>`;
+    })
+    .replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g, "$1<em>$2</em>");
+}
+function answerHtml(body, osis, cited, named) {
+  return body.split(/\n{2,}/).map((p) => {
+    p = p.trim();
+    if (!p) return "";
+    const h = /^#{1,4}\s+(.*)$/.exec(p);
+    if (h) return `<h4>${inlineAnswer(h[1], osis, cited, named)}</h4>`;
+    if (/^[-•] /m.test(p) && p.split("\n").every((l) => /^[-•] /.test(l))) return `<ul>${p.split("\n").map((l) => `<li>${inlineAnswer(l.slice(2), osis, cited, named)}</li>`).join("")}</ul>`;
+    return `<p>${inlineAnswer(p, osis, cited, named).replace(/\n/g, "<br>")}</p>`;
+  }).join("");
+}
+function passagesHtml(all) {
+  // drop a passage wholly inside another cited passage (Gen 32:18–19 inside 32:17–20)
+  const cited = all.filter((r, i) => !all.some((o, j) => j !== i && o.osis === r.osis && o.c === r.c && o.v <= r.v && o.v2 >= r.v2 && (o.v2 - o.v > r.v2 - r.v || j < i)));
+  if (!cited.length) return "";
+  const card = (r) => {
+    const last = Math.min(r.v2, r.v + 7);
+    const vs = [];
+    for (let v = r.v; v <= last; v++) { const x = verseAt(r.osis, r.c, v); if (x) vs.push([v, x]); }
+    return `<div class="pcard"><a class="pref" href="${r.href}">${esc(r.label)} →</a>
+      ${vs.map(([v, [he, en]]) => `<div class="pv"><span class="vnum">${v}</span><div class="he">${esc(pointHe(he))}</div>${en ? `<div class="en">${esc(en)}</div>` : ""}</div>`).join("")}
+      ${r.v2 > last ? `<div class="muted small">…and ${r.v2 - last} more verse${r.v2 - last === 1 ? "" : "s"}</div>` : ""}</div>`;
+  };
+  return `<details class="gd-section" open><summary>Passages cited <span class="muted">${cited.length}</span></summary>${cited.map(card).join("")}</details>`;
+}
+function threadsHtml(named, osis, cited) {
+  const g = cache.graph[osis];
+  if (!g || named.length < 1) return "";
+  const { byId } = graphIndex(g);
+  const set = new Set(named);
+  const citedRefs = new Set(cited.flatMap((r) => Array.from({ length: r.v2 - r.v + 1 }, (_, k) => `${r.osis}.${r.c}.${r.v + k}`)));
+  const seen = new Set();
+  const rows = [];
+  // relations between two named entities first, then named entity ↔ other where the evidence is a cited verse
+  for (const pass of [0, 1]) for (const r of g.relations) {
+    const inner = set.has(r.s) && set.has(r.o);
+    const viaCited = (set.has(r.s) || set.has(r.o)) && r.ev.some((x) => citedRefs.has(x[0]));
+    if (pass === 0 ? !inner : inner || !viaCited) continue;
+    const k = [r.s, r.p, r.o].join("|");
+    if (seen.has(k) || !byId[r.s] || !byId[r.o]) continue;
+    seen.add(k);
+    rows.push(r);
+  }
+  if (!rows.length) return "";
+  const shown = rows.slice(0, 14);
+  const nodes = [...new Set(shown.flatMap((r) => [r.s, r.o]))].slice(0, 14);
+  const W = 340, H = 230, cx = W / 2, cy = H / 2;
+  const pos = Object.fromEntries(nodes.map((id, i) => { const a = (i / nodes.length) * Math.PI * 2 - Math.PI / 2; return [id, [cx + 135 * Math.cos(a), cy + 85 * Math.sin(a)]]; }));
+  const slug = bookByOsis(osis).slug;
+  const svg = `<svg class="threads" viewBox="0 0 ${W} ${H}" role="img" aria-label="Graph threads">
+    ${shown.filter((r) => pos[r.s] && pos[r.o]).map((r) => `<line x1="${pos[r.s][0]}" y1="${pos[r.s][1]}" x2="${pos[r.o][0]}" y2="${pos[r.o][1]}"><title>${esc(byId[r.s].name)} ${esc(PRED[r.p]?.[0] || r.p)} ${esc(byId[r.o].name)}</title></line>`).join("")}
+    ${nodes.map((id) => `<a href="#/e/${slug}/${id}"><circle cx="${pos[id][0]}" cy="${pos[id][1]}" r="${set.has(id) ? 6 : 4}" class="${set.has(id) ? "named" : ""}"/><text x="${pos[id][0]}" y="${pos[id][1] + (pos[id][1] > cy ? 16 : -9)}" text-anchor="middle">${esc(byId[id].name.length > 15 ? byId[id].name.slice(0, 14) + "…" : byId[id].name)}</text></a>`).join("")}
+  </svg>`;
+  const row = (r) => `<li><a href="#/e/${slug}/${r.s}">${esc(byId[r.s].name)}</a> <span class="pred">${esc(PRED[r.p]?.[0] || r.p)}</span> <a href="#/e/${slug}/${r.o}">${esc(byId[r.o].name)}</a>
+    <span class="refs">${r.ev.slice(0, 2).map((x) => `<a href="${refHref(x[0])}" title="${esc(x[1])}">${refParts(x[0]).chapter}:${refParts(x[0]).verse}</a>`).join(", ")}</span></li>`;
+  return `<details class="gd-section" open><summary>Threads in the graph <span class="muted">${rows.length}</span></summary>${svg}<ul class="thread-list">${shown.map(row).join("")}</ul></details>`;
+}
+function turnHtml(t, osis) {
+  const lens = t.meta?.lens ? `<div class="lens">Lens: ${esc(t.meta.lens.split(":")[0])}</div>` : "";
+  const q = t.mode === "teach" ? `<div class="q teach">✦ Teach me something new${lens}</div>` : `<div class="q">${esc(t.q)}</div>`;
+  if (t.state === "error" && !t.a) return `${q}<div class="a error">${esc(t.error)}</div>`;
+  const streaming = t.state === "streaming";
+  const { body, follow } = splitAnswer(t.a, streaming);
+  const cited = [], named = [];
+  const html = body ? answerHtml(body, osis, cited, named) : `<p class="thinking"><span></span><span></span><span></span> ${t.mode === "teach" ? "Looking for something you have not seen…" : "Reading the whole book for you…"}</p>`;
+  return `${q}<div class="a${streaming ? " streaming" : ""}">${html}</div>
+    ${t.state === "error" ? `<div class="a error">${esc(t.error)}</div>` : ""}
+    ${!streaming ? passagesHtml(cited) + threadsHtml(named, osis, cited) : ""}
+    ${follow.length ? `<div class="follow"><div class="eyebrow">Go further</div>${follow.map((f) => `<button class="qbtn" data-q="${esc(f)}">${esc(f)}</button>`).join("")}</div>` : ""}`;
+}
+function renderDrawer(scrollEnd = false) {
+  const body = document.getElementById("gd-body");
+  if (!body) return;
+  const osis = ASK.scope?.book || "Gen";
+  const nearEnd = body.scrollHeight - body.scrollTop - body.clientHeight < 80;
+  const intro = `<div class="gd-intro">
+      <p>I have watched every verse of this book unfold. Ask me anything about <strong>${esc(ASK.label)}</strong> — I answer only from the text, and I will show you where it says so.</p>
+      ${ASK.suggestions.length ? `<div class="eyebrow">Begin with a question</div>${ASK.suggestions.map((s) => `<button class="qbtn" data-q="${esc(s)}">${esc(s)}</button>`).join("")}` : ""}
+      <button class="qbtn teach" data-teach>✦ Teach me something new about ${esc(ASK.label)}</button>
+    </div>`;
+  body.innerHTML = ASK.turns.length ? ASK.turns.map((t) => `<div class="turn">${turnHtml(t, osis)}</div>`).join("") : intro;
+  fixLinks(body);
+  document.getElementById("gd-send").disabled = ASK.busy;
+  document.getElementById("gd-teach").disabled = ASK.busy;
+  if (scrollEnd) { const last = body.querySelector(".turn:last-child"); if (last) body.scrollTop = last.offsetTop - 8; }
+  else if (ASK.busy && nearEnd) body.scrollTop = body.scrollHeight;
+}
+
+// Inline panel used on book, chapter and entity pages.
+function askPanelHtml(title, questions, n = 4) {
+  return `<div class="panel ask-panel"><h3><span class="gd-mark">✦</span> ${esc(title)}</h3>
+    ${questions.slice(0, n).map((q) => `<button class="qbtn" data-ask-q="${esc(q)}">${esc(q)}</button>`).join("")}
+    <div class="ask-panel-actions"><button class="btn teach" data-ask-teach>✦ Teach me something new</button><button class="btn" data-ask-open>Ask your own</button></div></div>`;
+}
+function bindAskButtons(root = app) {
+  root.querySelectorAll("[data-ask-q]").forEach((b) => b.addEventListener("click", () => openAsk({ question: b.dataset.askQ })));
+  root.querySelectorAll("[data-ask-teach]").forEach((b) => b.addEventListener("click", () => openAsk({ mode: "teach" })));
+  root.querySelectorAll("[data-ask-open]").forEach((b) => b.addEventListener("click", () => openAsk()));
+}
 
 // ---------- router
 // In path mode every "#/x" link written by the views is turned into "/x" and handled with pushState.
@@ -410,6 +727,7 @@ function navigate(to) {
   else location.hash = `#${to}`;
 }
 async function route() {
+  setScope({ kind: "book", book: "Gen" }, "Genesis");
   const here = PATH_MODE && !location.hash.startsWith("#/") ? location.pathname + location.search : location.hash.replace(/^#/, "") || "/";
   const [pathPart, query = ""] = here.split("?");
   const parts = pathPart.split("/").filter(Boolean);
@@ -432,6 +750,7 @@ async function route() {
   document.title = `${app.querySelector("h1")?.textContent?.trim() || "Tanakh"} — ${titleBits[parts[0]] || "a reader and knowledge graph"}`;
   if (!params.get("v")) window.scrollTo(0, 0);
 }
+document.getElementById("ask-open")?.addEventListener("click", () => openAsk());
 document.getElementById("search-form").addEventListener("submit", (ev) => {
   ev.preventDefault();
   navigate(`/search?q=${encodeURIComponent(document.getElementById("search-input").value.trim())}`);

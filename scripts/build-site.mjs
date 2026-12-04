@@ -4,6 +4,7 @@
 //   web/data/text/<osis>.json      { chapters: [[ [he, en|null, break], … ], …] }   pointed Hebrew + JPS 1917 where fetched
 //   web/data/graph/<osis>.json     entities (with cards), relations, events, chapter guides, book intro
 //   web/data/search/<osis>.json    plain Hebrew per verse, for search without vowel points
+//   web/data/ask/<osis>.json       suggested questions for the Ask guide (book, chapters, entities)
 // Usage: node scripts/build-site.mjs
 import fs from "node:fs";
 import path from "node:path";
@@ -11,7 +12,7 @@ import { BOOKS, SECTIONS } from "./lib/books.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const WEB = path.join(ROOT, "web/data");
-for (const d of ["text", "graph", "search"]) fs.mkdirSync(path.join(WEB, d), { recursive: true });
+for (const d of ["text", "graph", "search", "ask"]) fs.mkdirSync(path.join(WEB, d), { recursive: true });
 const readJsonl = (f) => fs.readFileSync(f, "utf8").trim().split("\n").map(JSON.parse);
 const verses = readJsonl(path.join(ROOT, "data/processed/text/verses.jsonl"));
 const meta = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, "data/processed/text/books.json"), "utf8")).map((b) => [b.osis, b]));
@@ -44,6 +45,12 @@ for (const b of BOOKS) {
       relations: g.relations.filter((r) => r.adjudication?.status !== "reject").map((r) => ({ s: r.subject, p: r.predicate, o: r.object, ev: r.evidence.map((x) => [x.ref, x.quote, r.predicate !== "other" ? "" : r.adjudication?.status === "correct" ? r.adjudication.reason || "" : x.note_en || ""]) })),
       events: g.events.map((e) => ({ id: e.id, type: e.type, title: e.title_en, start: e.ref_start, end: e.ref_end, quote: e.quote, who: e.participants, where: e.places }))
     }));
+    // Suggested questions for the Ask guide (scripts/ask-questions.mjs), if generated.
+    const qFile = path.join(dir, "enrichment/questions.json");
+    if (fs.existsSync(qFile)) {
+      const q = JSON.parse(fs.readFileSync(qFile, "utf8"));
+      fs.writeFileSync(path.join(WEB, "ask", `${b.osis}.json`), JSON.stringify({ book: b.osis, book_questions: q.book_questions, chapters: q.chapters, entities: q.entities }));
+    }
     hasGraph = true;
   }
   books.push({ ...b, chapters: meta[b.osis].chapters, verses: meta[b.osis].verses, words: meta[b.osis].words, english: Boolean(en), graph: hasGraph });

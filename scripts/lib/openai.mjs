@@ -15,6 +15,7 @@ export const PRICES = {
   standard: {
     "gpt-6-luna": [0.1, 0.01, 0.5],
     "gpt-6.1-terra": [1, 0.05, 5],
+    "gpt-6.1-sol": [2, 0.1, 10],
     "gpt-5.6-luna": [0.2, 0.02, 1.2],
     "gpt-5.6-terra": [2, 0.2, 12],
     "text-embedding-3-small": [0.02, 0, 0]
@@ -22,6 +23,7 @@ export const PRICES = {
   flex: {
     "gpt-6-luna": [0.05, 0.005, 0.25],
     "gpt-6.1-terra": [0.5, 0.025, 2.5],
+    "gpt-6.1-sol": [1, 0.05, 5],
     "gpt-5.6-luna": [0.1, 0.01, 0.6],
     "gpt-5.6-terra": [1, 0.1, 6]
   }

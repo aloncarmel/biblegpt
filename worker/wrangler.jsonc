@@ -8,7 +8,13 @@
     "GITHUB_REPO": "aloncarmel/biblegpt",
     // Branch, tag or commit the site reads. Switch to "main" once the pilot branch is merged.
     "DATA_REF": "claude/beautiful-pasteur-3anmj9",
-    "CACHE_SECONDS": "300"
+    "CACHE_SECONDS": "300",
+    // Ask guide: questions answered per UTC day across all visitors (counted in ASK_KV).
+    "ASK_DAILY_LIMIT": "500"
   },
+  // Secret (not in this file): OPENAI_API_KEY — `npx wrangler secret put OPENAI_API_KEY --name biblegpt`.
+  "kv_namespaces": [{ "binding": "ASK_KV", "id": "da119d047ccf44d2afe04cd03ff5da1d" }],
+  // 6 questions per minute per visitor IP.
+  "ratelimits": [{ "name": "ASK_LIMITER", "namespace_id": "1001", "simple": { "limit": 6, "period": 60 } }],
   "observability": { "enabled": true }
 }
