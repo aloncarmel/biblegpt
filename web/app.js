@@ -351,18 +351,27 @@ async function viewSearch(q) {
     for (const e of g.entities) if ((isHe ? e.names_he.some((n) => n.replace(/[֑-ׇ]/g, "").includes(needle)) : (e.name + " " + e.names_en.join(" ")).toLowerCase().includes(needle))) entityHits.push([b, e]);
   }
   entityHits.sort((a, b) => exact(b[1]) - exact(a[1]) || b[1].refs.length - a[1].refs.length);
-  for (const b of BOOKS.books) {
-    if (results.length >= 300) break;
+  // Load every book's search index in parallel; fetch full text only for books with a hit.
+  let loaded = 0;
+  const progress = () => { const el = app.querySelector(".loading"); if (el) el.textContent = `Searching… ${loaded}/${BOOKS.books.length} books`; };
+  const perBook = await Promise.all(BOOKS.books.map(async (b) => {
+    let hits = [];
     if (isHe) {
       const plain = await loadSearch(b.osis);
-      const text = await loadText(b.osis);
-      let k = 0;
-      text.chapters.forEach((vs, ci) => vs.forEach((v, vi) => { if (plain[k++].includes(needle) && results.length < 300) results.push([b, ci + 1, vi + 1, v]); }));
+      plain.forEach((t, k) => { if (t.includes(needle)) hits.push(k); });
+      if (hits.length) {
+        const text = await loadText(b.osis);
+        const flat = text.chapters.flatMap((vs, ci) => vs.map((v, vi) => [ci + 1, vi + 1, v]));
+        hits = hits.map((k) => [b, ...flat[k]]);
+      }
     } else if (b.english) {
       const text = await loadText(b.osis);
-      text.chapters.forEach((vs, ci) => vs.forEach((v, vi) => { if (v[1]?.toLowerCase().includes(needle) && results.length < 300) results.push([b, ci + 1, vi + 1, v]); }));
+      text.chapters.forEach((vs, ci) => vs.forEach((v, vi) => { if (v[1]?.toLowerCase().includes(needle)) hits.push([b, ci + 1, vi + 1, v]); }));
     }
-  }
+    loaded++; progress();
+    return hits;
+  }));
+  results.push(...perBook.flat().slice(0, 300));
   const hl = (s) => isHe ? esc(s) : esc(s).replace(new RegExp(needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi"), (m) => `<mark>${m}</mark>`);
   app.innerHTML = `<h1>Search: ${esc(q)}</h1>
     ${entityHits.length ? `<h2>People, places and things</h2><div class="ent-grid">${entityHits.slice(0, 24).map(([b, e]) => `<a class="ent-card" href="#/e/${b.slug}/${e.id}"><div class="row"><span class="name">${esc(e.name)}</span><span class="he">${esc(e.he)}</span></div><p>${esc(e.summary)}</p></a>`).join("")}</div>` : ""}

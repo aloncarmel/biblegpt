@@ -36,7 +36,7 @@ export default {
     const cacheKey = new Request(`https://cache.internal/${env.DATA_REF}/${source}`);
     let res = await cache.match(cacheKey);
     if (!res) {
-      const upstream = await fetch(`https://raw.githubusercontent.com/${env.GITHUB_REPO}/${encodeURIComponent(env.DATA_REF).replace(/%2F/g, "/")}/${source}`, { cf: { cacheTtl: Number(env.CACHE_SECONDS || 300), cacheEverything: true } });
+      const upstream = await fetch(`https://raw.githubusercontent.com/${env.GITHUB_REPO}/${encodeURIComponent(env.DATA_REF).replace(/%2F/g, "/")}/${source}?w=2`, { cf: { cacheEverything: true, cacheTtlByStatus: { "200-299": Number(env.CACHE_SECONDS || 300), "300-599": 0 } } });
       if (upstream.status === 404) return isFile ? new Response("Not found", { status: 404 }) : unavailable();
       if (!upstream.ok) return new Response(`Upstream ${upstream.status}`, { status: 502 });
       let body = await upstream.arrayBuffer();
