@@ -279,7 +279,6 @@ a.ent-link:hover { background: var(--accent-tint); }
 .gd-name { font-family: var(--display); font-size: 1.5rem; margin: .2rem 3rem .1rem 0; }
 .gd-name .he { font-size: 1.15rem; color: var(--ink-faint); margin-left: .3rem; }
 .gd-about { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 1rem; }
-.turn:first-child { padding-top: 2rem; }
 .turn .q { padding-right: 2.5rem; }
 
 .verses .verse { cursor: pointer; transition: background .15s; }
@@ -331,3 +330,19 @@ a.ent-link:hover { background: var(--accent-tint); }
 }
 .home-hero > * { min-width: 0; }
 html, body { overflow-x: clip; }
+
+/* v4: close really closes; ghost send arrow; ask bar lifted off the bottom edge; no top gap */
+.guide-drawer[hidden], .gd-scrim[hidden] { display: none; }
+.gd-body { padding-top: 1rem; }
+.gd-name { margin-right: 2.8rem; }
+.turn:first-child .q { padding-right: 2.8rem; }
+.gd-x { top: .7rem; right: .7rem; }
+.gd-form { bottom: calc(1.4rem + env(safe-area-inset-bottom)); }
+.guide-drawer::after { height: 7.5rem; }
+.gd-body { padding-bottom: 9rem; }
+.askbar { padding: 0 .25rem 0 1.2rem; }
+.askbar-send { background: transparent; color: var(--ink); width: 2.6rem; height: 2.6rem; }
+.askbar-send svg { width: 22px; height: 22px; }
+.askbar-send:hover { background: var(--surface-3); }
+.askbar-send:disabled { background: transparent; color: var(--line-strong); }
+[dir="rtl"] .askbar-send svg, .askbar:has(input:dir(rtl)) .askbar-send svg { transform: scaleX(-1); }

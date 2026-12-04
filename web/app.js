@@ -134,7 +134,7 @@ async function viewHome() {
         <h1>Don’t just read the Bible.<br><em>Understand it.</em></h1>
         <p class="lede">Ask anything, in Hebrew or English. The Messenger — <span class="he">מַלְאָךְ</span>, the one sent between heaven and earth — sees every word of Genesis
           in every place it appears, and opens what lies beneath it. Every answer shows you the verses it stands on.</p>
-        <form class="askbar hero-ask" id="hero-ask" autocomplete="off"><input id="hero-q" dir="auto" maxlength="600" enterkeyhint="send" placeholder="Why does Jacob wrestle until dawn?" aria-label="Ask about Genesis"><button class="askbar-send" type="submit" aria-label="Ask">↑</button></form>
+        <form class="askbar hero-ask" id="hero-ask" autocomplete="off"><input id="hero-q" dir="auto" maxlength="600" enterkeyhint="send" placeholder="Why does Jacob wrestle until dawn?" aria-label="Ask about Genesis"><button class="askbar-send" type="submit" aria-label="Ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
         <div class="hero-qs">${pick.map((x) => `<button class="qbtn" data-ask-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
         <button class="btn teach big" data-ask-teach>✦ Teach me something new</button>
       </div>
@@ -396,7 +396,7 @@ async function viewSearch(q) {
   await loadBooks();
   document.getElementById("search-input").value = q;
   if (!q) {
-    app.innerHTML = `<h1>Search</h1><form class="askbar" id="page-search"><input id="page-q" dir="auto" type="search" placeholder="A Hebrew word (with or without vowels) or English…" aria-label="Search"><button class="askbar-send" type="submit" aria-label="Search">→</button></form>`;
+    app.innerHTML = `<h1>Search</h1><form class="askbar" id="page-search"><input id="page-q" dir="auto" type="search" placeholder="A Hebrew word (with or without vowels) or English…" aria-label="Search"><button class="askbar-send" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>`;
     document.getElementById("page-search").addEventListener("submit", (ev) => { ev.preventDefault(); const v = document.getElementById("page-q").value.trim(); if (v) navigate(`/search?q=${encodeURIComponent(v)}`); });
     return;
   }
@@ -518,7 +518,7 @@ function ensureDrawer() {
       <div class="gd-body" id="gd-body"></div>
       <form class="askbar gd-form" id="gd-form" autocomplete="off">
         <input id="gd-input" dir="auto" maxlength="600" enterkeyhint="send" placeholder="Ask anything…" aria-label="Your question">
-        <button class="askbar-send" type="submit" id="gd-send" aria-label="Ask">↑</button>
+        <button class="askbar-send" type="submit" id="gd-send" aria-label="Ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </form>
     </aside>`);
   document.getElementById("gd-close").addEventListener("click", closeAsk);
@@ -529,7 +529,7 @@ function ensureDrawer() {
     const b = ev.target.closest("[data-q]");
     if (b) { ev.preventDefault(); runAsk(b.dataset.q, "ask"); }
     if (ev.target.closest("[data-teach]")) { ev.preventDefault(); runAsk(null, "teach"); }
-    if (ev.target.closest("a[href]") && matchMedia("(max-width: 900px)").matches) closeAsk();
+    if (ev.target.closest("a[href]") && matchMedia("(max-width: 1299px)").matches) closeAsk();
   });
   document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !document.getElementById("guide").hidden) closeAsk(); });
 }
@@ -539,11 +539,12 @@ function closeAsk() { document.getElementById("guide").hidden = true; document.g
 async function openAsk({ scope = CURRENT.scope, label = CURRENT.label, question = null, mode = null, display = null } = {}) {
   ensureDrawer();
   const key = scopeKey(scope);
-  if (key !== ASK.key) { ASK.ctrl?.abort(); ASK.turns = []; ASK.key = key; ASK.scope = scope; ASK.label = label; ASK.suggestions = await suggestionsFor(scope); }
+  const reopen = !question && mode !== "teach" && ASK.turns.length;
+  if (key !== ASK.key && !reopen) { ASK.ctrl?.abort(); ASK.turns = []; ASK.key = key; ASK.scope = scope; ASK.label = label; ASK.suggestions = await suggestionsFor(scope); }
   document.getElementById("guide").hidden = false;
   document.getElementById("gd-scrim").hidden = false;
   document.body.classList.add("gd-open");
-  document.getElementById("gd-input").placeholder = `Ask about ${label}…`;
+  document.getElementById("gd-input").placeholder = `Ask about ${ASK.label}…`;
   loadText(scope.book).catch(() => {});
   loadGraph(scope.book).catch(() => {});
   renderDrawer();
