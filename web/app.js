@@ -116,7 +116,7 @@ function bindControls(rerender) {
 async function viewHome() {
   await loadBooks();
   const [g, q] = await Promise.all([loadGraph("Gen"), loadQuestions("Gen")]);
-  setScope({ kind: "book", book: "Gen" }, "Genesis");
+  setScope({ kind: "book", book: "Gen" }, "Genesis", false);
   graphIndex(g);
   for (const e of g.entities) e._book = "genesis";
   const card = (b) => `<a class="card${b.graph ? " featured" : ""}" href="#/book/${b.slug}">
@@ -132,18 +132,18 @@ async function viewHome() {
       <div class="hh-text">
         <div class="eyebrow">Genesis · בְּרֵאשִׁית · the first book of the Tanakh</div>
         <h1>Don’t just read the Bible.<br><em>Understand it.</em></h1>
-        <p class="lede">Ask anything about Genesis. The Witness answers only from the text, in Hebrew and English, shows you every verse it stands on,
-          and traces the threads between the people and places it names.</p>
-        <form class="hero-ask" id="hero-ask"><input id="hero-q" dir="auto" maxlength="600" autocomplete="off" placeholder="Why does Jacob wrestle until dawn?" aria-label="Ask about Genesis"><button class="btn primary" type="submit">Ask</button></form>
+        <p class="lede">Ask anything, in Hebrew or English. The Messenger — <span class="he">מַלְאָךְ</span>, the one sent between heaven and earth — sees every word of Genesis
+          in every place it appears, and opens what lies beneath it. Every answer shows you the verses it stands on.</p>
+        <form class="askbar hero-ask" id="hero-ask" autocomplete="off"><input id="hero-q" dir="auto" maxlength="600" enterkeyhint="send" placeholder="Why does Jacob wrestle until dawn?" aria-label="Ask about Genesis"><button class="askbar-send" type="submit" aria-label="Ask">↑</button></form>
         <div class="hero-qs">${pick.map((x) => `<button class="qbtn" data-ask-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
-        <button class="btn teach big" data-ask-teach>✦ Teach me something new about Genesis</button>
+        <button class="btn teach big" data-ask-teach>✦ Teach me something new</button>
       </div>
       <div class="hh-verse" aria-hidden="true"><div class="he">${esc(he1)}</div><div class="hh-ref">Genesis 1:1</div></div>
     </section>
     <section class="paths">
       <a class="path" href="#/book/genesis/1"><div class="eyebrow">Read</div><h3>Verse by verse</h3><p>The Leningrad Codex with vowels and cantillation beside the JPS 1917 English. Every name is a doorway.</p><span class="go">Open chapter 1 →</span></a>
       <a class="path" href="#/entities/genesis"><div class="eyebrow">Walk the graph</div><h3>${g.entities.length} people, places and things</h3><p>${g.relations.length} relations and ${g.events.length} events, each tied to the verse that says so.</p><span class="go">Explore →</span></a>
-      <button class="path" type="button" data-ask-open><div class="eyebrow">Understand</div><h3>Ask the Witness</h3><p>A voice that has watched every verse unfold. It cites everything, and stays inside the text.</p><span class="go">Ask a question →</span></button>
+      <button class="path" type="button" data-ask-open><div class="eyebrow">Understand</div><h3>Ask the Messenger</h3><p>A mind that holds every word of the book at once. It cites everything, and stays inside the text.</p><span class="go">Ask a question →</span></button>
     </section>
     <section>
       <div class="section-head"><h2>The arc of Genesis</h2><span class="he muted">${esc(BOOKS.books[0].he)}</span></div>
@@ -229,7 +229,7 @@ async function viewChapter(slug, chapter, verse) {
       </div>
       <aside class="side">${g ? `
         ${askPanelHtml(`Understand chapter ${chapter}`, qs, 4)}
-        <div class="panel tip">Tap a verse number to ask about that verse.</div>
+        <div class="panel tip">Tap any verse to select it, then <strong>Explain</strong> at the bottom opens it for you.</div>
         <div class="panel"><h3>People</h3>${chips(group(["person", "deity", "heavenly_being"]))}</div>
         <div class="panel"><h3>Places &amp; peoples</h3>${chips(group(["place", "people"]))}</div>
         <div class="panel"><h3>Things</h3>${chips(group(["object", "animal"]))}</div>
@@ -238,13 +238,19 @@ async function viewChapter(slug, chapter, verse) {
       </aside></div>`;
     bindControls(render);
     bindAskButtons();
-    if (g) app.querySelectorAll(".verses .vnum").forEach((n) => {
-      const v = Number(n.closest(".verse").id.split("-")[1]);
-      n.setAttribute("role", "button"); n.setAttribute("tabindex", "0"); n.title = "Ask about this verse";
-      const go = () => openAsk({ scope: { kind: "verse", book: book.osis, ref: `${book.osis}.${chapter}.${v}` }, label: `${book.en} ${chapter}:${v}` });
-      n.addEventListener("click", go);
-      n.addEventListener("keydown", (ev) => { if (ev.key === "Enter") go(); });
-    });
+    if (g) {
+      const chapterScope = () => setScope({ kind: "chapter", book: book.osis, chapter }, `${book.en} ${chapter}`);
+      clearVerse = () => { app.querySelectorAll(".verse.selected").forEach((x) => x.classList.remove("selected")); chapterScope(); };
+      app.querySelectorAll(".verses .verse").forEach((el) => el.addEventListener("click", (ev) => {
+        if (ev.target.closest("a") || getSelection().toString()) return;
+        const v = Number(el.id.split("-")[1]);
+        const was = el.classList.contains("selected");
+        app.querySelectorAll(".verse.selected").forEach((x) => x.classList.remove("selected"));
+        if (was) return chapterScope();
+        el.classList.add("selected");
+        setScope({ kind: "verse", book: book.osis, ref: `${book.osis}.${chapter}.${v}` }, `${book.en} ${chapter}:${v}`);
+      }));
+    }
     fixLinks(app);
   };
   render();
@@ -389,7 +395,11 @@ async function viewEntities(slug, params) {
 async function viewSearch(q) {
   await loadBooks();
   document.getElementById("search-input").value = q;
-  if (!q) { app.innerHTML = "<h1>Search</h1><p class='muted'>Type a Hebrew word (with or without vowel points) or English.</p>"; return; }
+  if (!q) {
+    app.innerHTML = `<h1>Search</h1><form class="askbar" id="page-search"><input id="page-q" dir="auto" type="search" placeholder="A Hebrew word (with or without vowels) or English…" aria-label="Search"><button class="askbar-send" type="submit" aria-label="Search">→</button></form>`;
+    document.getElementById("page-search").addEventListener("submit", (ev) => { ev.preventDefault(); const v = document.getElementById("page-q").value.trim(); if (v) navigate(`/search?q=${encodeURIComponent(v)}`); });
+    return;
+  }
   app.innerHTML = `<h1>Search: ${esc(q)}</h1><p class="loading">Searching…</p>`;
   const isHe = /[א-ת]/.test(q);
   const needle = isHe ? q.replace(/[֑-ׇ]/g, "").trim() : q.toLowerCase();
@@ -439,7 +449,7 @@ function viewAbout() {
   <h2>Graph</h2><p>Each passage was read by a language model that listed the people, places, peoples, objects, relations and events it names, with an exact Hebrew quote for each relation.
   Quotes that do not occur in the verse were rejected. Mentions were joined into individuals using the Hebrew lexicon entry of each name and a second model pass
   (two Lamechs stay two; Abram and Abraham become one). Summaries and chapter guides are generated from the text and are not reviewed scholarship.</p>
-  <h2>The Witness</h2><p>The guide answers questions about Genesis in the voice of a witness who has watched the whole book unfold. It is given the passages
+  <h2>The Messenger</h2><p>The guide answers questions about Genesis in the voice of a <span class="he">מַלְאָךְ</span> — a messenger, the Bible's own word for one sent between heaven and earth. Besides the passages, it sees every rare Hebrew word of the passage and every other place the book uses it. It is given the passages
   relevant to your question, the chapter guides and the graph, and is told that the text is the only ground: it cites every claim as a verse,
   marks people and places as links into the graph, and declines anything that is not about the text. It is a language model, not a teacher or a tradition:
   read the verses it shows you and judge for yourself. Each answer costs the site a few cents; questions are rate-limited.</p>`;
@@ -453,9 +463,15 @@ const hebNum = (n) => {
   return s + tens[Math.floor(n / 10)] + ones[n % 10];
 };
 
-// ---------- the guide ("Ask the Witness")
+// ---------- the guide: "the Messenger" (המלאך — the Bible's own word for one sent between heaven and earth)
 // A drawer that streams grounded answers from /api/ask (Worker only), renders {{refs}} as passage chips and
 // [[id|Name]] as graph links, then shows the cited passages, the graph threads between the people it named, and follow-ups.
+const GUIDE_EN = "The Messenger", GUIDE_HE = "הַמַּלְאָךְ";
+// Questions asked in Hebrew make the Explain button ask in Hebrew too.
+let askHe = /^he\b/.test(navigator.language || "");
+try { const v = localStorage.getItem("tanakh-ask-he"); if (v !== null) askHe = v === "1"; } catch { /* storage unavailable */ }
+const noteLang = (q) => { if (!q) return; askHe = /[א-ת]/.test(q); try { localStorage.setItem("tanakh-ask-he", askHe ? "1" : "0"); } catch { /* storage unavailable */ } };
+const explainQ = () => askHe ? "הסבר לי את זה: מה כתוב כאן, ומה זה באמת אומר." : "Explain this to me: what it says, and what it truly means.";
 const ASK = { status: null, scope: null, key: "", label: "", turns: [], busy: false, ctrl: null, suggestions: [] };
 let CURRENT = { scope: { kind: "book", book: "Gen" }, label: "Genesis" };
 let seenLenses = [];
@@ -476,30 +492,39 @@ async function suggestionsFor(scope) {
   if (scope.kind === "verse") return VERSE_QS;
   return (q?.book_questions || []).slice(0, 8);
 }
-function setScope(scope, label) { CURRENT = { scope, label }; const el = document.getElementById("ask-open"); if (el) el.title = `Ask about ${label}`; }
+let EXPLAIN = false; // the floating "Explain" button shows on book, chapter and entity pages
+function setScope(scope, label, explain = true) { CURRENT = { scope, label }; EXPLAIN = explain; updateExplain(); }
+function updateExplain() {
+  let el = document.getElementById("explain");
+  if (!el) {
+    document.body.insertAdjacentHTML("beforeend", `<div class="explain-wrap" id="explain-wrap"><button class="explain" id="explain" type="button"></button><button class="explain-clear" id="explain-clear" type="button" aria-label="Clear selection" hidden>✕</button></div>`);
+    el = document.getElementById("explain");
+    el.addEventListener("click", () => openAsk({ question: explainQ(), display: `${askHe ? "הסבר לי" : "Explain"} ${CURRENT.label}` }));
+    document.getElementById("explain-clear").addEventListener("click", () => clearVerse());
+  }
+  const open = !document.getElementById("guide")?.hidden && document.getElementById("guide");
+  document.getElementById("explain-wrap").hidden = !EXPLAIN || Boolean(open);
+  el.innerHTML = `<span class="gd-mark">✦</span> ${askHe ? "הסבר לי" : "Explain"} <strong dir="auto">${esc(CURRENT.label)}</strong>`;
+  document.getElementById("explain-clear").hidden = CURRENT.scope.kind !== "verse";
+}
+let clearVerse = () => {};
 
 function ensureDrawer() {
   if (document.getElementById("guide")) return;
   document.body.insertAdjacentHTML("beforeend", `
     <div class="gd-scrim" id="gd-scrim" hidden></div>
-    <aside class="guide-drawer" id="guide" aria-label="Ask the Witness" hidden>
-      <div class="gd-head">
-        <div><div class="gd-title"><span class="gd-mark">✦</span> Ask the Witness</div><div class="gd-scope" id="gd-scope"></div></div>
-        <div class="gd-head-actions"><button class="gd-icon" id="gd-new" title="New conversation">New</button><button class="gd-icon" id="gd-close" aria-label="Close">✕</button></div>
-      </div>
+    <aside class="guide-drawer" id="guide" aria-label="${GUIDE_EN}" hidden>
+      <button class="gd-x" id="gd-close" type="button" aria-label="Close">✕</button>
       <div class="gd-body" id="gd-body"></div>
-      <form class="gd-form" id="gd-form">
-        <textarea id="gd-input" dir="auto" rows="2" maxlength="600" placeholder="Ask anything about the text…"></textarea>
-        <div class="gd-actions"><button type="button" class="btn teach" id="gd-teach">✦ Teach me something new</button><button class="btn primary" type="submit" id="gd-send">Ask</button></div>
+      <form class="askbar gd-form" id="gd-form" autocomplete="off">
+        <input id="gd-input" dir="auto" maxlength="600" enterkeyhint="send" placeholder="Ask anything…" aria-label="Your question">
+        <button class="askbar-send" type="submit" id="gd-send" aria-label="Ask">↑</button>
       </form>
     </aside>`);
   document.getElementById("gd-close").addEventListener("click", closeAsk);
   document.getElementById("gd-scrim").addEventListener("click", closeAsk);
-  document.getElementById("gd-new").addEventListener("click", () => { ASK.ctrl?.abort(); ASK.turns = []; renderDrawer(); });
-  document.getElementById("gd-teach").addEventListener("click", () => runAsk(null, "teach"));
   const input = document.getElementById("gd-input");
-  document.getElementById("gd-form").addEventListener("submit", (ev) => { ev.preventDefault(); const q = input.value.trim(); if (q) { input.value = ""; runAsk(q, "ask"); } });
-  input.addEventListener("keydown", (ev) => { if (ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); document.getElementById("gd-form").requestSubmit(); } });
+  document.getElementById("gd-form").addEventListener("submit", (ev) => { ev.preventDefault(); const q = input.value.trim(); if (q) { input.value = ""; input.blur(); runAsk(q, "ask"); } });
   document.getElementById("gd-body").addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-q]");
     if (b) { ev.preventDefault(); runAsk(b.dataset.q, "ask"); }
@@ -508,29 +533,30 @@ function ensureDrawer() {
   });
   document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !document.getElementById("guide").hidden) closeAsk(); });
 }
-function closeAsk() { document.getElementById("guide").hidden = true; document.getElementById("gd-scrim").hidden = true; document.body.classList.remove("gd-open"); }
+function closeAsk() { document.getElementById("guide").hidden = true; document.getElementById("gd-scrim").hidden = true; document.body.classList.remove("gd-open"); updateExplain(); }
 
 // openAsk({ scope, label, question?, mode? }) — opens the drawer on a scope; a new scope starts a new conversation.
-async function openAsk({ scope = CURRENT.scope, label = CURRENT.label, question = null, mode = null } = {}) {
+async function openAsk({ scope = CURRENT.scope, label = CURRENT.label, question = null, mode = null, display = null } = {}) {
   ensureDrawer();
   const key = scopeKey(scope);
   if (key !== ASK.key) { ASK.ctrl?.abort(); ASK.turns = []; ASK.key = key; ASK.scope = scope; ASK.label = label; ASK.suggestions = await suggestionsFor(scope); }
   document.getElementById("guide").hidden = false;
   document.getElementById("gd-scrim").hidden = false;
   document.body.classList.add("gd-open");
-  document.getElementById("gd-scope").textContent = `About ${label}`;
-  document.getElementById("gd-input").placeholder = `Ask anything about ${label}…`;
+  document.getElementById("gd-input").placeholder = `Ask about ${label}…`;
   loadText(scope.book).catch(() => {});
   loadGraph(scope.book).catch(() => {});
   renderDrawer();
-  if (question || mode === "teach") runAsk(question, mode || "ask");
+  if (question || mode === "teach") runAsk(question, mode || "ask", display);
   else if (!matchMedia("(max-width: 900px)").matches) document.getElementById("gd-input").focus();
+  updateExplain();
 }
 
-async function runAsk(question, mode) {
+async function runAsk(question, mode, display = null) {
   if (ASK.busy) return;
   const status = await askStatus();
-  const turn = { q: question, mode, a: "", meta: null, state: "streaming", error: null };
+  if (!display) noteLang(question);
+  const turn = { q: question, display, mode, a: "", meta: null, state: "streaming", error: null };
   if (!status.ask) {
     turn.state = "error";
     turn.error = status.offline ? "The guide answers on the live site (biblegpt.alontest.workers.dev); this copy is read-only." : "The guide is not switched on yet: the site needs its OpenAI key.";
@@ -676,7 +702,7 @@ function threadsHtml(named, osis, cited) {
 }
 function turnHtml(t, osis) {
   const lens = t.meta?.lens ? `<div class="lens">Lens: ${esc(t.meta.lens.split(":")[0])}</div>` : "";
-  const q = t.mode === "teach" ? `<div class="q teach">✦ Teach me something new${lens}</div>` : `<div class="q" dir="auto">${esc(t.q)}</div>`;
+  const q = t.mode === "teach" ? `<div class="q teach">✦ Teach me something new${lens}</div>` : t.display ? `<div class="q teach" dir="auto">✦ ${esc(t.display)}</div>` : `<div class="q" dir="auto">${esc(t.q)}</div>`;
   if (t.state === "error" && !t.a) return `${q}<div class="a error">${esc(t.error)}</div>`;
   const streaming = t.state === "streaming";
   const { body, follow } = splitAnswer(t.a, streaming);
@@ -693,14 +719,15 @@ function renderDrawer(scrollEnd = false) {
   if (!body) return;
   const osis = ASK.scope?.book || "Gen";
   const intro = `<div class="gd-intro">
-      <p>I have watched every verse of this book unfold. Ask me anything about <strong>${esc(ASK.label)}</strong> — I answer only from the text, and I will show you where it says so.</p>
+      <div class="gd-name"><span class="gd-mark">✦</span> ${GUIDE_EN} <span class="he">${GUIDE_HE}</span></div>
+      <div class="gd-about">${esc(ASK.label)}</div>
+      <p>I was sent to open this text for you — every word of it, in every place it appears. Ask me anything about <strong>${esc(ASK.label)}</strong>. I speak only from the text, and I will show you where it says so.</p>
       ${ASK.suggestions.length ? `<div class="eyebrow">Begin with a question</div>${ASK.suggestions.map((s) => `<button class="qbtn" data-q="${esc(s)}">${esc(s)}</button>`).join("")}` : ""}
       <button class="qbtn teach" data-teach>✦ Teach me something new about ${esc(ASK.label)}</button>
     </div>`;
   body.innerHTML = ASK.turns.length ? ASK.turns.map((t) => `<div class="turn">${turnHtml(t, osis)}</div>`).join("") : intro;
   fixLinks(body);
   document.getElementById("gd-send").disabled = ASK.busy;
-  document.getElementById("gd-teach").disabled = ASK.busy;
   // Only when a question is asked: bring it to the top. While the answer streams, the reader keeps control of the scroll.
   if (scrollEnd) { const last = body.querySelector(".turn:last-child"); if (last) body.scrollTop = last.offsetTop - 8; }
 }
@@ -728,7 +755,8 @@ function navigate(to) {
   else location.hash = `#${to}`;
 }
 async function route() {
-  setScope({ kind: "book", book: "Gen" }, "Genesis");
+  clearVerse = () => {};
+  setScope({ kind: "book", book: "Gen" }, "Genesis", false);
   const here = PATH_MODE && !location.hash.startsWith("#/") ? location.pathname + location.search : location.hash.replace(/^#/, "") || "/";
   const [pathPart, query = ""] = here.split("?");
   const parts = pathPart.split("/").filter(Boolean);
@@ -752,6 +780,7 @@ async function route() {
   if (!params.get("v")) window.scrollTo(0, 0);
 }
 document.getElementById("ask-open")?.addEventListener("click", () => openAsk());
+document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && EXPLAIN && CURRENT.scope.kind === "verse") clearVerse(); });
 document.getElementById("search-form").addEventListener("submit", (ev) => {
   ev.preventDefault();
   navigate(`/search?q=${encodeURIComponent(document.getElementById("search-input").value.trim())}`);
