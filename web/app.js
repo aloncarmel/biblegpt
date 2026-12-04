@@ -134,7 +134,7 @@ async function viewHome() {
         <h1>Don’t just read the Bible.<br><em>Understand it.</em></h1>
         <p class="lede">Ask anything about Genesis. The Witness answers only from the text, in Hebrew and English, shows you every verse it stands on,
           and traces the threads between the people and places it names.</p>
-        <form class="hero-ask" id="hero-ask"><input id="hero-q" maxlength="600" autocomplete="off" placeholder="Why does Jacob wrestle until dawn?" aria-label="Ask about Genesis"><button class="btn primary" type="submit">Ask</button></form>
+        <form class="hero-ask" id="hero-ask"><input id="hero-q" dir="auto" maxlength="600" autocomplete="off" placeholder="Why does Jacob wrestle until dawn?" aria-label="Ask about Genesis"><button class="btn primary" type="submit">Ask</button></form>
         <div class="hero-qs">${pick.map((x) => `<button class="qbtn" data-ask-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
         <button class="btn teach big" data-ask-teach>✦ Teach me something new about Genesis</button>
       </div>
@@ -489,7 +489,7 @@ function ensureDrawer() {
       </div>
       <div class="gd-body" id="gd-body"></div>
       <form class="gd-form" id="gd-form">
-        <textarea id="gd-input" rows="2" maxlength="600" placeholder="Ask anything about the text…"></textarea>
+        <textarea id="gd-input" dir="auto" rows="2" maxlength="600" placeholder="Ask anything about the text…"></textarea>
         <div class="gd-actions"><button type="button" class="btn teach" id="gd-teach">✦ Teach me something new</button><button class="btn primary" type="submit" id="gd-send">Ask</button></div>
       </form>
     </aside>`);
@@ -582,10 +582,11 @@ async function runAsk(question, mode) {
 const REF_RE = /\{\{([^{}]{3,80})\}\}/g;
 const ONE_REF = /^([1-3]?[A-Z][A-Za-z]{1,4})\.(\d+)\.(\d+)(?:\s*[-–]\s*(?:[1-3]?[A-Z][A-Za-z]{1,4}\.)?(?:\d+\.)?(\d+))?$/;
 const ENT_RE = /\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g;
+let CITE_HE = false; // set per answer: Hebrew answers get Hebrew book names on their citation chips
 const verseAt = (osis, c, v) => cache.text[osis]?.chapters?.[c - 1]?.[v - 1] || null;
 function refInfo(osis, c, v, v2) {
   const b = bookByOsis(osis);
-  return { osis, c, v, v2: v2 && v2 > v ? v2 : v, ok: Boolean(b && verseAt(osis, c, v)), label: `${b?.en || osis} ${c}:${v}${v2 && v2 > v ? `–${v2}` : ""}`, href: b ? `#/book/${b.slug}/${c}?v=${v}` : "#/" };
+  return { osis, c, v, v2: v2 && v2 > v ? v2 : v, ok: Boolean(b && verseAt(osis, c, v)), label: `${(CITE_HE ? b?.he : b?.en) || osis} ${c}:${v}${v2 && v2 > v ? `–${v2}` : ""}`, href: b ? `#/book/${b.slug}/${c}?v=${v}` : "#/" };
 }
 function splitAnswer(raw, streaming) {
   let body = raw;
@@ -622,9 +623,9 @@ function answerHtml(body, osis, cited, named) {
     p = p.trim();
     if (!p) return "";
     const h = /^#{1,4}\s+(.*)$/.exec(p);
-    if (h) return `<h4>${inlineAnswer(h[1], osis, cited, named)}</h4>`;
-    if (/^[-•] /m.test(p) && p.split("\n").every((l) => /^[-•] /.test(l))) return `<ul>${p.split("\n").map((l) => `<li>${inlineAnswer(l.slice(2), osis, cited, named)}</li>`).join("")}</ul>`;
-    return `<p>${inlineAnswer(p, osis, cited, named).replace(/\n/g, "<br>")}</p>`;
+    if (h) return `<h4 dir="auto">${inlineAnswer(h[1], osis, cited, named)}</h4>`;
+    if (/^[-•] /m.test(p) && p.split("\n").every((l) => /^[-•] /.test(l))) return `<ul>${p.split("\n").map((l) => `<li dir="auto">${inlineAnswer(l.slice(2), osis, cited, named)}</li>`).join("")}</ul>`;
+    return `<p dir="auto">${inlineAnswer(p, osis, cited, named).replace(/\n/g, "<br>")}</p>`;
   }).join("");
 }
 function passagesHtml(all) {
@@ -675,22 +676,22 @@ function threadsHtml(named, osis, cited) {
 }
 function turnHtml(t, osis) {
   const lens = t.meta?.lens ? `<div class="lens">Lens: ${esc(t.meta.lens.split(":")[0])}</div>` : "";
-  const q = t.mode === "teach" ? `<div class="q teach">✦ Teach me something new${lens}</div>` : `<div class="q">${esc(t.q)}</div>`;
+  const q = t.mode === "teach" ? `<div class="q teach">✦ Teach me something new${lens}</div>` : `<div class="q" dir="auto">${esc(t.q)}</div>`;
   if (t.state === "error" && !t.a) return `${q}<div class="a error">${esc(t.error)}</div>`;
   const streaming = t.state === "streaming";
   const { body, follow } = splitAnswer(t.a, streaming);
   const cited = [], named = [];
+  CITE_HE = (body.match(/[א-ת]/g) || []).length > body.length / 4;
   const html = body ? answerHtml(body, osis, cited, named) : `<p class="thinking"><span></span><span></span><span></span> ${t.mode === "teach" ? "Looking for something you have not seen…" : "Reading the whole book for you…"}</p>`;
   return `${q}<div class="a${streaming ? " streaming" : ""}">${html}</div>
     ${t.state === "error" ? `<div class="a error">${esc(t.error)}</div>` : ""}
     ${!streaming ? passagesHtml(cited) + threadsHtml(named, osis, cited) : ""}
-    ${follow.length ? `<div class="follow"><div class="eyebrow">Go further</div>${follow.map((f) => `<button class="qbtn" data-q="${esc(f)}">${esc(f)}</button>`).join("")}</div>` : ""}`;
+    ${follow.length ? `<div class="follow"><div class="eyebrow">Go further</div>${follow.map((f) => `<button class="qbtn" dir="auto" data-q="${esc(f)}">${esc(f)}</button>`).join("")}</div>` : ""}`;
 }
 function renderDrawer(scrollEnd = false) {
   const body = document.getElementById("gd-body");
   if (!body) return;
   const osis = ASK.scope?.book || "Gen";
-  const nearEnd = body.scrollHeight - body.scrollTop - body.clientHeight < 80;
   const intro = `<div class="gd-intro">
       <p>I have watched every verse of this book unfold. Ask me anything about <strong>${esc(ASK.label)}</strong> — I answer only from the text, and I will show you where it says so.</p>
       ${ASK.suggestions.length ? `<div class="eyebrow">Begin with a question</div>${ASK.suggestions.map((s) => `<button class="qbtn" data-q="${esc(s)}">${esc(s)}</button>`).join("")}` : ""}
@@ -700,8 +701,8 @@ function renderDrawer(scrollEnd = false) {
   fixLinks(body);
   document.getElementById("gd-send").disabled = ASK.busy;
   document.getElementById("gd-teach").disabled = ASK.busy;
+  // Only when a question is asked: bring it to the top. While the answer streams, the reader keeps control of the scroll.
   if (scrollEnd) { const last = body.querySelector(".turn:last-child"); if (last) body.scrollTop = last.offsetTop - 8; }
-  else if (ASK.busy && nearEnd) body.scrollTop = body.scrollHeight;
 }
 
 // Inline panel used on book, chapter and entity pages.

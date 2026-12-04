@@ -270,3 +270,5 @@ a.ent-link:hover { background: var(--accent-tint); }
 }
 .threads { max-height: 230px; }
 .turn .a.streaming p.thinking::after { content: none; }
+.qbtn[dir="auto"] { text-align: start; }
+.turn .a p[dir="auto"], .turn .q { text-align: start; }
