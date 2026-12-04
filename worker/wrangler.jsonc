@@ -1,0 +1,14 @@
+// Cloudflare Worker for the Tanakh reader. Deploy: scripts/deploy-worker.sh (Cloudflare API) or `npx wrangler deploy -c worker/wrangler.jsonc`.
+{
+  "name": "biblegpt",
+  "main": "index.mjs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "vars": {
+    "GITHUB_REPO": "aloncarmel/biblegpt",
+    // Branch, tag or commit the site reads. Switch to "main" once the pilot branch is merged.
+    "DATA_REF": "claude/beautiful-pasteur-3anmj9",
+    "CACHE_SECONDS": "300"
+  },
+  "observability": { "enabled": true }
+}

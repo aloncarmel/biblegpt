@@ -78,7 +78,7 @@ export async function callJson(opts) {
     return { ...hit, cached: true };
   }
   let lastError;
-  for (let attempt = 1; attempt <= 6; attempt++) {
+  for (let attempt = 1; attempt <= 8; attempt++) {
     if (BUDGET > 0 && spent() >= BUDGET) throw new Error(`refused: budget $${BUDGET} reached ($${spent().toFixed(4)} spent)`);
     try {
       const res = await fetch("https://api.openai.com/v1/responses", {

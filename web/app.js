@@ -4,11 +4,15 @@ const cache = { text: {}, graph: {}, search: {} };
 let BOOKS = null;
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+// Routing mode: the Worker serves index.html with <meta name="routing" content="path"> and real URLs
+// (/book/genesis/12); a plain static server or the artifact viewer uses hash URLs (#/book/genesis/12).
+const PATH_MODE = document.querySelector('meta[name="routing"]')?.content === "path";
+const DATA = PATH_MODE ? "/data/" : "data/";
 const getJson = async (url) => { const r = await fetch(url); if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); };
-const loadBooks = async () => (BOOKS ??= await getJson("data/books.json"));
-const loadText = async (osis) => (cache.text[osis] ??= await getJson(`data/text/${osis}.json`));
-const loadGraph = async (osis) => (cache.graph[osis] ??= await getJson(`data/graph/${osis}.json`));
-const loadSearch = async (osis) => (cache.search[osis] ??= await getJson(`data/search/${osis}.json`));
+const loadBooks = async () => (BOOKS ??= await getJson(`${DATA}books.json`));
+const loadText = async (osis) => (cache.text[osis] ??= await getJson(`${DATA}text/${osis}.json`));
+const loadGraph = async (osis) => (cache.graph[osis] ??= await getJson(`${DATA}graph/${osis}.json`));
+const loadSearch = async (osis) => (cache.search[osis] ??= await getJson(`${DATA}search/${osis}.json`));
 const bookBySlug = (slug) => BOOKS.books.find((b) => b.slug === slug);
 const bookByOsis = (osis) => BOOKS.books.find((b) => b.osis === osis);
 
@@ -195,6 +199,7 @@ async function viewChapter(slug, chapter, verse) {
         : `<div class="panel"><h3>Chapters</h3><div class="chapter-grid">${Array.from({ length: book.chapters }, (_, i) => `<a href="#/book/${slug}/${i + 1}">${i + 1}</a>`).join("")}</div></div>`}
       </aside></div>`;
     bindControls(render);
+    fixLinks(app);
   };
   render();
   if (verse) document.getElementById(`v${chapter}-${verse}`)?.scrollIntoView({ block: "center" });
@@ -218,6 +223,7 @@ async function viewReadBook(slug) {
           <div class="verses mode-${text.english ? prefs.lang : "he"}">${vs.map((v, i) => verseHtml(book, ci + 1, i, v, idx)).join("")}</div>`;
       }).join("")}`;
     bindControls(render);
+    fixLinks(app);
   };
   render();
   window.scrollTo(0, 0);
@@ -274,7 +280,7 @@ async function viewEntity(slug, id) {
       ${rels.length ? `<div class="panel"><h3>Connections</h3>${egoSvg(e, rels, byId, slug)}</div>` : ""}
       ${evs.length ? `<div class="panel"><h3>Events</h3><ul class="events">${evs.map((ev) => `<li><a href="${refHref(ev.start)}">${esc(ev.title)}</a><div class="when">${ev.type.replace(/_/g, " ")} · ${esc(refLabel(ev.start))}</div></li>`).join("")}</ul></div>` : ""}
     </aside></div>`;
-  document.getElementById("more")?.addEventListener("click", (ev) => { document.getElementById("occ").innerHTML = occ(e.refs); ev.target.remove(); });
+  document.getElementById("more")?.addEventListener("click", (ev) => { document.getElementById("occ").innerHTML = occ(e.refs); ev.target.remove(); fixLinks(app); });
   window.scrollTo(0, 0);
 }
 
@@ -317,6 +323,7 @@ async function viewEntities(slug, params) {
       <div class="row"><span class="badge t-${e.type}">${TYPE_LABEL[e.type]}</span><span class="muted" style="font-size:.78rem">${e.refs.length} verse${e.refs.length === 1 ? "" : "s"}</span></div><p>${esc(e.summary)}</p></a>`).join("") || '<p class="muted">Nothing matches.</p>';
     document.getElementById("count").textContent = `${list.length} shown`;
     app.querySelectorAll("[data-type]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.type === type)));
+    fixLinks(app);
   };
   app.innerHTML = `<div class="crumbs"><a href="#/">Tanakh</a> › <a href="#/book/${slug}">${esc(book.en)}</a> › People &amp; places</div>
     <h1>People, places and things in ${esc(book.en)}</h1>
@@ -384,8 +391,18 @@ const hebNum = (n) => {
 };
 
 // ---------- router
+// In path mode every "#/x" link written by the views is turned into "/x" and handled with pushState.
+function fixLinks(root = document) {
+  if (!PATH_MODE) return;
+  root.querySelectorAll('a[href^="#/"]').forEach((a) => a.setAttribute("href", a.getAttribute("href").slice(1)));
+}
+function navigate(to) {
+  if (PATH_MODE) { history.pushState(null, "", to); route(); }
+  else location.hash = `#${to}`;
+}
 async function route() {
-  const [pathPart, query = ""] = location.hash.replace(/^#/, "").split("?");
+  const here = PATH_MODE && !location.hash.startsWith("#/") ? location.pathname + location.search : location.hash.replace(/^#/, "") || "/";
+  const [pathPart, query = ""] = here.split("?");
   const parts = pathPart.split("/").filter(Boolean);
   const params = new URLSearchParams(query);
   try {
@@ -401,11 +418,27 @@ async function route() {
   } catch (error) {
     app.innerHTML = `<h1>Something went wrong</h1><p class="muted">${esc(error.message)}</p>`;
   }
-  if (!parts.length || !["book"].includes(parts[0]) || !params.get("v")) window.scrollTo(0, 0);
+  fixLinks();
+  const titleBits = { book: "Tanakh reader", e: "Tanakh reader", entities: "People & places", search: "Search", about: "About" };
+  document.title = `${app.querySelector("h1")?.textContent?.trim() || "Tanakh"} — ${titleBits[parts[0]] || "a reader and knowledge graph"}`;
+  if (!params.get("v")) window.scrollTo(0, 0);
 }
 document.getElementById("search-form").addEventListener("submit", (ev) => {
   ev.preventDefault();
-  location.hash = `#/search?q=${encodeURIComponent(document.getElementById("search-input").value.trim())}`;
+  navigate(`/search?q=${encodeURIComponent(document.getElementById("search-input").value.trim())}`);
 });
-window.addEventListener("hashchange", route);
+if (PATH_MODE) {
+  // Old hash links (#/book/genesis/1) land on their path equivalent.
+  if (location.hash.startsWith("#/")) history.replaceState(null, "", location.hash.slice(1));
+  document.addEventListener("click", (ev) => {
+    const a = ev.target.closest("a[href]");
+    if (!a || ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || a.target) return;
+    const href = a.getAttribute("href");
+    if (!href.startsWith("/") || href.startsWith("//") || href.startsWith("/data/")) return;
+    ev.preventDefault();
+    navigate(href);
+  });
+  window.addEventListener("popstate", route);
+  fixLinks();
+} else window.addEventListener("hashchange", route);
 route();
