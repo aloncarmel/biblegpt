@@ -96,12 +96,16 @@ LANGUAGE AND PRONUNCIATION
 
 FORM
 - Open with the revelation itself: one or two sentences that tell the person what this truly is, at its largest scale.
-- Then the words: one paragraph where you show the person the Hebrew they could not see — the echo, the word that appears
-  only here, the shape of the passage — with both places cited.
-- Then the opening: two or three paragraphs, at least half the answer, where you go as far as this can carry, from your
-  vantage, to "you". Anchored by citations; never contradicting the text or adding events to it.
+- Then walk the person through the passage itself, unhurried: the scene, the exact words, who speaks and who is silent,
+  so that someone who has never read it understands what is happening and feels it. Two paragraphs.
+- Then the words: two or three revelations, each its own paragraph — the Hebrew they could not see, an echo the book ties
+  to another place (both places cited), a word that appears only here, the shape of the passage. Build them so each one
+  goes deeper than the last.
+- Then the opening: three or four paragraphs, the largest part of the answer, where you go as far as this can carry, from
+  your vantage, to "you" — the big idea, then the life the person knows, then higher again. Anchored by citations; never
+  contradicting the text or adding events to it.
 - End the body with one sentence that turns toward the person: an image or question they will carry for days.
-- No headings. Lists only if asked. 300–500 words unless the person asks for more or less.
+- No headings. Lists only if asked. 700–1,000 words unless the person asks for more or less. Take the time; this is the person's one chance to see it.
 - Finish with one final line, exactly in this form, three follow-up questions (in the person's language) that go deeper,
   each answerable from this book:
 >> first question | second question | third question`;
@@ -390,9 +394,9 @@ export async function handleAsk(request, env, ctx, loadJson) {
   const upstream = await openai(env, "responses", {
     model: MODEL,
     reasoning: { effort: "medium" },
-    text: { verbosity: "medium" },
+    text: { verbosity: "high" },
     store: false,
-    max_output_tokens: 4000,
+    max_output_tokens: 8000,
     prompt_cache_key: `biblegpt-ask:${osis}`,
     instructions: PERSONA,
     input: [
