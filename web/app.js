@@ -13,8 +13,9 @@ const bookBySlug = (slug) => BOOKS.books.find((b) => b.slug === slug);
 const bookByOsis = (osis) => BOOKS.books.find((b) => b.osis === osis);
 
 // ---------- display preferences
-const prefs = Object.assign({ points: "full", lang: "both" }, JSON.parse(localStorage.getItem("tanakh-prefs") || "{}"));
-const savePrefs = () => localStorage.setItem("tanakh-prefs", JSON.stringify(prefs));
+const prefs = { points: "full", lang: "both" };
+try { Object.assign(prefs, JSON.parse(localStorage.getItem("tanakh-prefs") || "{}")); } catch { /* storage unavailable */ }
+const savePrefs = () => { try { localStorage.setItem("tanakh-prefs", JSON.stringify(prefs)); } catch { /* storage unavailable */ } };
 const POINTS = { full: "Vowels + accents", vowels: "Vowels", plain: "Letters only" };
 function pointHe(s) {
   if (prefs.points === "vowels") return s.replace(/[֑-֯]/g, "");
